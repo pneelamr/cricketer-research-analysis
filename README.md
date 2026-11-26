@@ -79,6 +79,7 @@ The default page size is US Letter. The script needs the reportlab Python librar
 |---|---|---|
 | Sachin Tendulkar | [PDF](profiles/sachin-tendulkar.pdf) · [Markdown](profiles/sachin-tendulkar.md) | Final career figures; records checked 17 November 2026 |
 | Rahul Dravid | [PDF](profiles/rahul-dravid.pdf) · [Markdown](profiles/rahul-dravid.md) | Final career figures; records and post-playing roles checked 17 November 2026 |
+| Krunal Pandya | [PDF](profiles/krunal-pandya.pdf) · [Markdown](profiles/krunal-pandya.md) | Active player; IPL figures to the end of the 2026 season, List A and T20 to 3 January 2026, checked 25 November 2026 |
 
 ## Testing
 
