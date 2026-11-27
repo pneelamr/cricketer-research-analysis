@@ -83,6 +83,7 @@ The default page size is US Letter. The script needs the reportlab Python librar
 | KL Rahul | [PDF](profiles/kl-rahul.pdf) · [Markdown](profiles/kl-rahul.md) | Active player; international and first-class figures to 23 November 2026 (after the first Test in New Zealand), IPL to the end of the 2026 season |
 | Virat Kohli | [PDF](profiles/virat-kohli.pdf) · [Markdown](profiles/virat-kohli.md) | Active in ODIs and the IPL; ODI figures to 15 November 2026 (end of the New Zealand series), final Test and T20I figures, IPL to the end of the 2026 season; checked 26 November 2026 |
 | Rahul Sharma | [PDF](profiles/rahul-sharma.pdf) · [Markdown](profiles/rahul-sharma.md) | Retired (2022); final career figures, with legends cricket to 2025; checked 26 November 2026 |
+| Rohit Sharma | [PDF](profiles/rohit-sharma.pdf) · [Markdown](profiles/rohit-sharma.md) | Active in ODIs and the IPL; ODI figures to 15 November 2026 (end of the New Zealand series), final Test and T20I figures, IPL to the end of the 2026 season; checked 26 November 2026 |
 
 ## Testing
 
