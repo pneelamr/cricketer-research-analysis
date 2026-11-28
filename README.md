@@ -99,6 +99,20 @@ The default page size is US Letter. The script needs the reportlab Python librar
 | Shreyas Iyer | [PDF](profiles/shreyas-iyer.pdf) · [Markdown](profiles/shreyas-iyer.md) | Active, India T20I captain since June 2026; figures to 15 November 2026 (end of the New Zealand ODI series), IPL to the end of the 2026 season; checked 26 November 2026 |
 | Deepak Chahar | [PDF](profiles/deepak-chahar.pdf) · [Markdown](profiles/deepak-chahar.md) | Active for Rajasthan, released by Mumbai Indians for IPL 2027, no India matches since 2023; international figures final to date, domestic and IPL to 26 November 2026; checked 26 November 2026 |
 | Axar Patel | [PDF](profiles/axar-patel.pdf) · [Markdown](profiles/axar-patel.md) | Active in all formats, India T20I vice-captain; figures to 15 November 2026 (end of the New Zealand ODI series), IPL to the end of the 2026 season; checked 26 November 2026 |
+| Kapil Dev | [PDF](profiles/kapil-dev.pdf) · [Markdown](profiles/kapil-dev.md) | Retired (1994); final career figures; checked 27 November 2026 |
+| Mohinder Amarnath | [PDF](profiles/mohinder-amarnath.pdf) · [Markdown](profiles/mohinder-amarnath.md) | Retired (last international 1989); final career figures; checked 27 November 2026 |
+| Sunil Gavaskar | [PDF](profiles/sunil-gavaskar.pdf) · [Markdown](profiles/sunil-gavaskar.md) | Retired (1987); final career figures; checked 27 November 2026 |
+| Kris Srikkanth | [PDF](profiles/kris-srikkanth.pdf) · [Markdown](profiles/kris-srikkanth.md) | Retired (last international 1992); final career figures; checked 27 November 2026 |
+| Yashpal Sharma | [PDF](profiles/yashpal-sharma.pdf) · [Markdown](profiles/yashpal-sharma.md) | Died 2021 (last international 1985); final career figures; checked 27 November 2026 |
+| Sandeep Patil | [PDF](profiles/sandeep-patil.pdf) · [Markdown](profiles/sandeep-patil.md) | Retired (last international 1986); final career figures; checked 27 November 2026 |
+| Kirti Azad | [PDF](profiles/kirti-azad.pdf) · [Markdown](profiles/kirti-azad.md) | Retired (last international 1986), now a Lok Sabha MP; final career figures, political career to June 2026; checked 27 November 2026 |
+| Roger Binny | [PDF](profiles/roger-binny.pdf) · [Markdown](profiles/roger-binny.md) | Retired (last international 1987); final career figures; checked 27 November 2026 |
+| Madan Lal | [PDF](profiles/madan-lal.pdf) · [Markdown](profiles/madan-lal.md) | Retired (last international 1987); final career figures; checked 27 November 2026 |
+| Syed Kirmani | [PDF](profiles/syed-kirmani.pdf) · [Markdown](profiles/syed-kirmani.md) | Retired (last international 1986); final career figures; checked 27 November 2026 |
+| Balwinder Sandhu | [PDF](profiles/balwinder-sandhu.pdf) · [Markdown](profiles/balwinder-sandhu.md) | Retired (last international 1984); final career figures; checked 27 November 2026 |
+| Ravi Shastri | [PDF](profiles/ravi-shastri.pdf) · [Markdown](profiles/ravi-shastri.md) | Retired (last international 1992); final career figures; checked 27 November 2026 |
+| Dilip Vengsarkar | [PDF](profiles/dilip-vengsarkar.pdf) · [Markdown](profiles/dilip-vengsarkar.md) | Retired (last international 1992); final career figures; checked 27 November 2026 |
+| Sunil Valson | [PDF](profiles/sunil-valson.pdf) · [Markdown](profiles/sunil-valson.md) | Never capped; first-class career 1977–1988, final figures; checked 27 November 2026 |
 
 ## Testing
 
