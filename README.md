@@ -113,6 +113,29 @@ The default page size is US Letter. The script needs the reportlab Python librar
 | Ravi Shastri | [PDF](profiles/ravi-shastri.pdf) · [Markdown](profiles/ravi-shastri.md) | Retired (last international 1992); final career figures; checked 27 November 2026 |
 | Dilip Vengsarkar | [PDF](profiles/dilip-vengsarkar.pdf) · [Markdown](profiles/dilip-vengsarkar.md) | Retired (last international 1992); final career figures; checked 27 November 2026 |
 | Sunil Valson | [PDF](profiles/sunil-valson.pdf) · [Markdown](profiles/sunil-valson.md) | Never capped; first-class career 1977–1988, final figures; checked 27 November 2026 |
+| Mohammad Azharuddin | [PDF](profiles/mohammad-azharuddin.pdf) · [Markdown](profiles/mohammad-azharuddin.md) | Retired (last international 2000), now a Telangana minister; final career figures, political career to April 2026; checked 2 December 2026 |
+| Subroto Banerjee | [PDF](profiles/subroto-banerjee.pdf) · [Markdown](profiles/subroto-banerjee.md) | Retired (last international 1992); final career figures, national selector until September 2025; checked 2 December 2026 |
+| Ajay Jadeja | [PDF](profiles/ajay-jadeja.pdf) · [Markdown](profiles/ajay-jadeja.md) | Retired (last international 2000); final career figures; checked 2 December 2026 |
+| Vinod Kambli | [PDF](profiles/vinod-kambli.pdf) · [Markdown](profiles/vinod-kambli.md) | Retired (last international 2000); final career figures, health reports to September 2026; checked 2 December 2026 |
+| Sanjay Manjrekar | [PDF](profiles/sanjay-manjrekar.pdf) · [Markdown](profiles/sanjay-manjrekar.md) | Retired (last international 1996), now a broadcaster; final career figures; checked 2 December 2026 |
+| Kiran More | [PDF](profiles/kiran-more.pdf) · [Markdown](profiles/kiran-more.md) | Retired (last international 1993); final career figures from Wikipedia and CricketArchive (no cricketweb.net page); checked 2 December 2026 |
+| Manoj Prabhakar | [PDF](profiles/manoj-prabhakar.pdf) · [Markdown](profiles/manoj-prabhakar.md) | Retired (last international 1996); final career figures; checked 2 December 2026 |
+| Venkatapathy Raju | [PDF](profiles/venkatapathy-raju.pdf) · [Markdown](profiles/venkatapathy-raju.md) | Retired (last international 2001); final career figures; checked 2 December 2026 |
+| Javagal Srinath | [PDF](profiles/javagal-srinath.pdf) · [Markdown](profiles/javagal-srinath.md) | Retired (2003), ICC elite-panel match referee; final career figures, refereeing to November 2026; checked 2 December 2026 |
+| Pravin Amre | [PDF](profiles/pravin-amre.pdf) · [Markdown](profiles/pravin-amre.md) | Retired (last international 1994); final career figures; checked 2 December 2026 |
+| Aashish Kapoor | [PDF](profiles/aashish-kapoor.pdf) · [Markdown](profiles/aashish-kapoor.md) | Retired (last international 2000); final career figures; checked 2 December 2026 |
+| Anil Kumble | [PDF](profiles/anil-kumble.pdf) · [Markdown](profiles/anil-kumble.md) | Retired (2008); final career figures, all-time wicket ranking checked 2 December 2026 |
+| Nayan Mongia | [PDF](profiles/nayan-mongia.pdf) · [Markdown](profiles/nayan-mongia.md) | Retired (last international 2001); final career figures; checked 2 December 2026 |
+| Venkatesh Prasad | [PDF](profiles/venkatesh-prasad.pdf) · [Markdown](profiles/venkatesh-prasad.md) | Retired (last international 2001), Karnataka State Cricket Association president since December 2025; final career figures; checked 2 December 2026 |
+| Navjot Sidhu | [PDF](profiles/navjot-sidhu.pdf) · [Markdown](profiles/navjot-sidhu.md) | Retired (last international 1999); final career figures, politics and broadcasting to 2025; checked 2 December 2026 |
+| Salil Ankola | [PDF](profiles/salil-ankola.pdf) · [Markdown](profiles/salil-ankola.md) | Retired (1997); final career figures, national selector until 2024; checked 2 December 2026 |
+| Sourav Ganguly | [PDF](profiles/sourav-ganguly.pdf) · [Markdown](profiles/sourav-ganguly.md) | Retired (2008), Delhi Capitals head coach for IPL 2027; final career figures; checked 2 December 2026 |
+| Sadagoppan Ramesh | [PDF](profiles/sadagoppan-ramesh.pdf) · [Markdown](profiles/sadagoppan-ramesh.md) | Retired (last international 2001); final career figures; checked 2 December 2026 |
+| Robin Singh | [PDF](profiles/robin-singh.pdf) · [Markdown](profiles/robin-singh.md) | Retired (last international 2001); final career figures, coaching career to May 2026; checked 2 December 2026 |
+| Ajit Agarkar | [PDF](profiles/ajit-agarkar.pdf) · [Markdown](profiles/ajit-agarkar.md) | Retired (2013), India chief selector July 2023 to October 2026; final career figures; checked 2 December 2026 |
+| Nikhil Chopra | [PDF](profiles/nikhil-chopra.pdf) · [Markdown](profiles/nikhil-chopra.md) | Retired (last international 2000); final career figures; checked 2 December 2026 |
+| Debasis Mohanty | [PDF](profiles/debasis-mohanty.pdf) · [Markdown](profiles/debasis-mohanty.md) | Retired (last international 2001); final career figures; checked 2 December 2026 |
+| Amay Khurasiya | [PDF](profiles/amay-khurasiya.pdf) · [Markdown](profiles/amay-khurasiya.md) | Retired (last international 2001); final career figures, coaching to 2026; checked 2 December 2026 |
 
 ## Testing
 
