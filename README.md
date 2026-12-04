@@ -136,6 +136,49 @@ The default page size is US Letter. The script needs the reportlab Python librar
 | Nikhil Chopra | [PDF](profiles/nikhil-chopra.pdf) · [Markdown](profiles/nikhil-chopra.md) | Retired (last international 2000); final career figures; checked 2 December 2026 |
 | Debasis Mohanty | [PDF](profiles/debasis-mohanty.pdf) · [Markdown](profiles/debasis-mohanty.md) | Retired (last international 2001); final career figures; checked 2 December 2026 |
 | Amay Khurasiya | [PDF](profiles/amay-khurasiya.pdf) · [Markdown](profiles/amay-khurasiya.md) | Retired (last international 2001); final career figures, coaching to 2026; checked 2 December 2026 |
+| Imran Khan | [PDF](profiles/imran-khan.pdf) · [Markdown](profiles/imran-khan.md) | Retired (1992), prime minister 2018–2022, held in Adiala Jail since August 2023; final career figures, politics to August 2026; checked 3 December 2026 |
+| Asif Iqbal | [PDF](profiles/asif-iqbal.pdf) · [Markdown](profiles/asif-iqbal.md) | Retired (last international 1980); final career figures; checked 3 December 2026 |
+| Asif Masood | [PDF](profiles/asif-masood.pdf) · [Markdown](profiles/asif-masood.md) | Retired (last international 1977); final career figures; checked 3 December 2026 |
+| Naseer Malik | [PDF](profiles/naseer-malik.pdf) · [Markdown](profiles/naseer-malik.md) | Died 1999 (last international 1975); final career figures; checked 3 December 2026 |
+| Pervez Mir | [PDF](profiles/pervez-mir.pdf) · [Markdown](profiles/pervez-mir.md) | Retired (last international 1977), now a broadcaster; final career figures; checked 3 December 2026 |
+| Majid Khan | [PDF](profiles/majid-khan.pdf) · [Markdown](profiles/majid-khan.md) | Retired (last international 1983); final career figures; checked 3 December 2026 |
+| Mushtaq Mohammad | [PDF](profiles/mushtaq-mohammad.pdf) · [Markdown](profiles/mushtaq-mohammad.md) | Retired (last international 1979); final career figures; checked 3 December 2026 |
+| Sadiq Mohammad | [PDF](profiles/sadiq-mohammad.pdf) · [Markdown](profiles/sadiq-mohammad.md) | Retired (last international 1981); final career figures; checked 3 December 2026 |
+| Sarfraz Nawaz | [PDF](profiles/sarfraz-nawaz.pdf) · [Markdown](profiles/sarfraz-nawaz.md) | Retired (last international 1984); final career figures; checked 3 December 2026 |
+| Shafiq Ahmed | [PDF](profiles/shafiq-ahmed.pdf) · [Markdown](profiles/shafiq-ahmed.md) | Retired (last international 1980); final career figures; checked 3 December 2026 |
+| Wasim Bari | [PDF](profiles/wasim-bari.pdf) · [Markdown](profiles/wasim-bari.md) | Retired (last international 1984); final career figures; checked 3 December 2026 |
+| Javed Miandad | [PDF](profiles/javed-miandad.pdf) · [Markdown](profiles/javed-miandad.md) | Retired (last international 1996); final career figures; checked 3 December 2026 |
+| Zaheer Abbas | [PDF](profiles/zaheer-abbas.pdf) · [Markdown](profiles/zaheer-abbas.md) | Retired (last international 1985), ICC president 2015–16; final career figures; checked 3 December 2026 |
+| Wasim Raja | [PDF](profiles/wasim-raja.pdf) · [Markdown](profiles/wasim-raja.md) | Died 2006 (last international 1985); final career figures; checked 3 December 2026 |
+| Sikander Bakht | [PDF](profiles/sikander-bakht.pdf) · [Markdown](profiles/sikander-bakht.md) | Retired (last international 1989), now a broadcaster; final career figures; checked 3 December 2026 |
+| Mudassar Nazar | [PDF](profiles/mudassar-nazar.pdf) · [Markdown](profiles/mudassar-nazar.md) | Retired (last international 1989); final career figures; checked 3 December 2026 |
+| Haroon Rasheed | [PDF](profiles/haroon-rasheed.pdf) · [Markdown](profiles/haroon-rasheed.md) | Retired (last international 1983), chief selector 2015–16 and 2023; final career figures; checked 3 December 2026 |
+| Iqbal Qasim | [PDF](profiles/iqbal-qasim.pdf) · [Markdown](profiles/iqbal-qasim.md) | Retired (last international 1988); final career figures; checked 3 December 2026 |
+| Hasan Jamil | [PDF](profiles/hasan-jamil.pdf) · [Markdown](profiles/hasan-jamil.md) | Died 2015 (last international 1978); final career figures; checked 3 December 2026 |
+| Abdul Qadir | [PDF](profiles/abdul-qadir.pdf) · [Markdown](profiles/abdul-qadir.md) | Died 2019 (last international 1993); final career figures; checked 3 December 2026 |
+| Ijaz Faqih | [PDF](profiles/ijaz-faqih.pdf) · [Markdown](profiles/ijaz-faqih.md) | Retired (last international 1988); final career figures; checked 3 December 2026 |
+| Mansoor Akhtar | [PDF](profiles/mansoor-akhtar.pdf) · [Markdown](profiles/mansoor-akhtar.md) | Retired (last international 1990); final career figures; checked 3 December 2026 |
+| Mohsin Khan | [PDF](profiles/mohsin-khan.pdf) · [Markdown](profiles/mohsin-khan.md) | Retired (last international 1986); final career figures; checked 3 December 2026 |
+| Rashid Khan (Pakistan, born 1959) | [PDF](profiles/rashid-khan-pakistan.pdf) · [Markdown](profiles/rashid-khan-pakistan.md) | Retired (last international 1985); final career figures; checked 3 December 2026 |
+| Shahid Mahboob | [PDF](profiles/shahid-mahboob.pdf) · [Markdown](profiles/shahid-mahboob.md) | Retired (last international 1984), now a coach; final career figures; checked 3 December 2026 |
+| Tahir Naqqash | [PDF](profiles/tahir-naqqash.pdf) · [Markdown](profiles/tahir-naqqash.md) | Retired (last international 1985); final career figures; checked 3 December 2026 |
+| Ijaz Ahmed | [PDF](profiles/ijaz-ahmed.pdf) · [Markdown](profiles/ijaz-ahmed.md) | Retired (last international 2001); final career figures; checked 3 December 2026 |
+| Manzoor Elahi | [PDF](profiles/manzoor-elahi.pdf) · [Markdown](profiles/manzoor-elahi.md) | Retired (last international 1995); final career figures; checked 3 December 2026 |
+| Rameez Raja | [PDF](profiles/rameez-raja.pdf) · [Markdown](profiles/rameez-raja.md) | Retired (last international 1997), PCB chairman 2021–22, now a broadcaster; final career figures; checked 3 December 2026 |
+| Saleem Jaffar | [PDF](profiles/saleem-jaffar.pdf) · [Markdown](profiles/saleem-jaffar.md) | Retired (last international 1992); final career figures; checked 3 December 2026 |
+| Saleem Malik | [PDF](profiles/saleem-malik.pdf) · [Markdown](profiles/saleem-malik.md) | Banned for life in 2000 (last international 1999); final career figures; checked 3 December 2026 |
+| Saleem Yousuf | [PDF](profiles/saleem-yousuf.pdf) · [Markdown](profiles/saleem-yousuf.md) | Retired (last international 1990); final career figures; checked 3 December 2026 |
+| Shoaib Mohammad | [PDF](profiles/shoaib-mohammad.pdf) · [Markdown](profiles/shoaib-mohammad.md) | Retired (last international 1995); final career figures; checked 3 December 2026 |
+| Tauseef Ahmed | [PDF](profiles/tauseef-ahmed.pdf) · [Markdown](profiles/tauseef-ahmed.md) | Retired (last international 1993); final career figures; checked 3 December 2026 |
+| Wasim Akram | [PDF](profiles/wasim-akram.pdf) · [Markdown](profiles/wasim-akram.md) | Retired (2003), now a broadcaster; final career figures; checked 3 December 2026 |
+| Aamer Sohail | [PDF](profiles/aamer-sohail.pdf) · [Markdown](profiles/aamer-sohail.md) | Retired (last international 2000); final career figures; checked 3 December 2026 |
+| Aaqib Javed | [PDF](profiles/aaqib-javed.pdf) · [Markdown](profiles/aaqib-javed.md) | Retired (last international 1998), PCB Director of High Performance since May 2025; final career figures; checked 3 December 2026 |
+| Inzamam-ul-Haq | [PDF](profiles/inzamam-ul-haq.pdf) · [Markdown](profiles/inzamam-ul-haq.md) | Retired (2007), chief selector until October 2023; final career figures from Wikipedia and CricketArchive (no cricketweb.net page); checked 3 December 2026 |
+| Iqbal Sikander | [PDF](profiles/iqbal-sikander.pdf) · [Markdown](profiles/iqbal-sikander.md) | Retired (last international 1992); final career figures; checked 3 December 2026 |
+| Moin Khan | [PDF](profiles/moin-khan.pdf) · [Markdown](profiles/moin-khan.md) | Retired (2004), Quetta Gladiators head coach for PSL 11; final career figures; checked 3 December 2026 |
+| Mushtaq Ahmed | [PDF](profiles/mushtaq-ahmed.pdf) · [Markdown](profiles/mushtaq-ahmed.md) | Retired (2008), Bangladesh spin coach from 2024; final career figures; checked 3 December 2026 |
+| Wasim Haider | [PDF](profiles/wasim-haider.pdf) · [Markdown](profiles/wasim-haider.md) | Retired (last international 1992); final career figures; checked 3 December 2026 |
+| Zahid Fazal | [PDF](profiles/zahid-fazal.pdf) · [Markdown](profiles/zahid-fazal.md) | Retired (last international 1995); final career figures; checked 3 December 2026 |
 
 ## Testing
 
