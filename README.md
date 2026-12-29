@@ -179,6 +179,58 @@ The default page size is US Letter. The script needs the reportlab Python librar
 | Mushtaq Ahmed | [PDF](profiles/mushtaq-ahmed.pdf) · [Markdown](profiles/mushtaq-ahmed.md) | Retired (2008), Bangladesh spin coach from 2024; final career figures; checked 3 December 2026 |
 | Wasim Haider | [PDF](profiles/wasim-haider.pdf) · [Markdown](profiles/wasim-haider.md) | Retired (last international 1992); final career figures; checked 3 December 2026 |
 | Zahid Fazal | [PDF](profiles/zahid-fazal.pdf) · [Markdown](profiles/zahid-fazal.md) | Retired (last international 1995); final career figures; checked 3 December 2026 |
+| Younis Khan | [PDF](profiles/younis-khan.pdf) · [Markdown](profiles/younis-khan.md) | Retired (last international 2017); final career figures; checked 25 December 2026 |
+| Mohammad Yousuf | [PDF](profiles/mohammad-yousuf.pdf) · [Markdown](profiles/mohammad-yousuf.md) | Retired (last international 2010); final career figures; checked 25 December 2026 |
+| Shahid Afridi | [PDF](profiles/shahid-afridi.pdf) · [Markdown](profiles/shahid-afridi.md) | Retired (last international 2018); final career figures; checked 25 December 2026 |
+| Kamran Akmal | [PDF](profiles/kamran-akmal.pdf) · [Markdown](profiles/kamran-akmal.md) | Retired from all cricket in 2023 (last international 2017); final career figures; checked 25 December 2026 |
+| Imran Nazir | [PDF](profiles/imran-nazir.pdf) · [Markdown](profiles/imran-nazir.md) | Retired from international cricket (last international 2012); final career figures; checked 25 December 2026 |
+| Mohammad Hafeez | [PDF](profiles/mohammad-hafeez.pdf) · [Markdown](profiles/mohammad-hafeez.md) | Retired (2022; last international 2021); final career figures; checked 25 December 2026 |
+| Shoaib Malik | [PDF](profiles/shoaib-malik.pdf) · [Markdown](profiles/shoaib-malik.md) | Retired from international cricket (last international 2021), left the PSL in 2026; final career figures; checked 25 December 2026 |
+| Umar Gul | [PDF](profiles/umar-gul.pdf) · [Markdown](profiles/umar-gul.md) | Retired from all cricket (2020); final career figures; checked 25 December 2026 |
+| Danish Kaneria | [PDF](profiles/danish-kaneria.pdf) · [Markdown](profiles/danish-kaneria.md) | Banned for life by the ECB in 2012 (last international 2010); final career figures; checked 25 December 2026 |
+| Azhar Mahmood | [PDF](profiles/azhar-mahmood.pdf) · [Markdown](profiles/azhar-mahmood.md) | Retired (last international 2007); final career figures; checked 25 December 2026 |
+| Mohammad Sami | [PDF](profiles/mohammad-sami.pdf) · [Markdown](profiles/mohammad-sami.md) | No longer playing (last international 2016); final career figures; checked 25 December 2026 |
+| Rana Naved-ul-Hasan | [PDF](profiles/rana-naved-ul-hasan.pdf) · [Markdown](profiles/rana-naved-ul-hasan.md) | No longer playing (last international 2010); final career figures; checked 25 December 2026 |
+| Iftikhar Anjum | [PDF](profiles/iftikhar-anjum.pdf) · [Markdown](profiles/iftikhar-anjum.md) | No longer playing (last international 2009); final career figures; checked 25 December 2026 |
+| Yasir Arafat | [PDF](profiles/yasir-arafat.pdf) · [Markdown](profiles/yasir-arafat.md) | Retired (last international 2012), now a coach; final career figures; checked 25 December 2026 |
+| Misbah-ul-Haq | [PDF](profiles/misbah-ul-haq.pdf) · [Markdown](profiles/misbah-ul-haq.md) | Retired (last international 2017); final career figures; checked 25 December 2026 |
+| Abdul Razzaq | [PDF](profiles/abdul-razzaq.pdf) · [Markdown](profiles/abdul-razzaq.md) | Retired (last international 2013); final career figures; checked 25 December 2026 |
+| Abdur Rehman | [PDF](profiles/abdur-rehman.pdf) · [Markdown](profiles/abdur-rehman.md) | Retired from international cricket (2018; last international 2014); final career figures; checked 25 December 2026 |
+| Ahmed Shehzad | [PDF](profiles/ahmed-shehzad.pdf) · [Markdown](profiles/ahmed-shehzad.md) | Out of the Pakistan side since 2019; figures unchanged since his last international; checked 25 December 2026 |
+| Asad Shafiq | [PDF](profiles/asad-shafiq.pdf) · [Markdown](profiles/asad-shafiq.md) | Retired from all cricket (2023; last international 2020); final career figures; checked 25 December 2026 |
+| Saeed Ajmal | [PDF](profiles/saeed-ajmal.pdf) · [Markdown](profiles/saeed-ajmal.md) | Retired (2017; last international 2015); final career figures; checked 25 December 2026 |
+| Shoaib Akhtar | [PDF](profiles/shoaib-akhtar.pdf) · [Markdown](profiles/shoaib-akhtar.md) | Retired (last international 2011); final career figures; checked 25 December 2026 |
+| Umar Akmal | [PDF](profiles/umar-akmal.pdf) · [Markdown](profiles/umar-akmal.md) | Out of the Pakistan side since 2019; figures unchanged since his last international; checked 25 December 2026 |
+| Wahab Riaz | [PDF](profiles/wahab-riaz.pdf) · [Markdown](profiles/wahab-riaz.md) | Retired from international cricket (2023; last international 2020); final career figures; checked 25 December 2026 |
+| Junaid Khan | [PDF](profiles/junaid-khan.pdf) · [Markdown](profiles/junaid-khan.md) | Out of the Pakistan side since 2019, now a coach; final career figures; checked 25 December 2026 |
+| Ehsan Adil | [PDF](profiles/ehsan-adil.pdf) · [Markdown](profiles/ehsan-adil.md) | Active, with the United States (last match for Pakistan 2015); figures to 15 February 2026; checked 25 December 2026 |
+| Sarfaraz Ahmed | [PDF](profiles/sarfaraz-ahmed.pdf) · [Markdown](profiles/sarfaraz-ahmed.md) | Retired from international cricket on 15 March 2026 (last international 2023); final career figures; checked 25 December 2026 |
+| Rahat Ali | [PDF](profiles/rahat-ali.pdf) · [Markdown](profiles/rahat-ali.md) | Out of the Pakistan side since 2018; final international figures; checked 25 December 2026 |
+| Mohammad Irfan | [PDF](profiles/mohammad-irfan.pdf) · [Markdown](profiles/mohammad-irfan.md) | Retired from international cricket (2024; last international 2019); final career figures; checked 25 December 2026 |
+| Nasir Jamshed | [PDF](profiles/nasir-jamshed.pdf) · [Markdown](profiles/nasir-jamshed.md) | Banned by the PCB for ten years in 2018 (last international 2015); final career figures; checked 25 December 2026 |
+| Sohail Khan | [PDF](profiles/sohail-khan.pdf) · [Markdown](profiles/sohail-khan.md) | Retired from international and first-class cricket (2023); final international figures; checked 25 December 2026 |
+| Sohaib Maqsood | [PDF](profiles/sohaib-maqsood.pdf) · [Markdown](profiles/sohaib-maqsood.md) | Out of the Pakistan side since 2021; final international figures; checked 25 December 2026 |
+| Yasir Shah | [PDF](profiles/yasir-shah.pdf) · [Markdown](profiles/yasir-shah.md) | Out of the Pakistan side since 2022; final international figures; checked 25 December 2026 |
+| Haris Sohail | [PDF](profiles/haris-sohail.pdf) · [Markdown](profiles/haris-sohail.md) | Not picked since January 2023; figures unchanged since his last international; checked 25 December 2026 |
+| Mohammad Amir | [PDF](profiles/mohammad-amir.pdf) · [Markdown](profiles/mohammad-amir.md) | Retired from international cricket for the second time (December 2024); final career figures; checked 25 December 2026 |
+| Imad Wasim | [PDF](profiles/imad-wasim.pdf) · [Markdown](profiles/imad-wasim.md) | Retired from international cricket for the second time (December 2024); final international figures; checked 25 December 2026 |
+| Babar Azam | [PDF](profiles/babar-azam.pdf) · [Markdown](profiles/babar-azam.md) | Active, Test captain since July 2026; figures to 18 October 2026; checked 25 December 2026 |
+| Fakhar Zaman | [PDF](profiles/fakhar-zaman.pdf) · [Markdown](profiles/fakhar-zaman.md) | Active in white-ball cricket; infobox figures to 8 March 2026, ODI totals to 31 October 2026 from a news report; checked 25 December 2026 |
+| Imam-ul-Haq | [PDF](profiles/imam-ul-haq.pdf) · [Markdown](profiles/imam-ul-haq.md) | Active; figures to 31 August 2026, T20I figures unconfirmed; checked 25 December 2026 |
+| Shadab Khan | [PDF](profiles/shadab-khan.pdf) · [Markdown](profiles/shadab-khan.md) | Active in white-ball cricket; figures to 25 October 2026; checked 25 December 2026 |
+| Hasan Ali | [PDF](profiles/hasan-ali.pdf) · [Markdown](profiles/hasan-ali.md) | Active; figures to 9 July 2026; checked 25 December 2026 |
+| Shaheen Afridi | [PDF](profiles/shaheen-afridi.pdf) · [Markdown](profiles/shaheen-afridi.md) | Active, ODI captain since October 2025; figures to 18 October 2026; checked 25 December 2026 |
+| Asif Ali | [PDF](profiles/asif-ali.pdf) · [Markdown](profiles/asif-ali.md) | Retired from international cricket (September 2025; last international 2023); final international figures; checked 25 December 2026 |
+| Mohammad Hasnain | [PDF](profiles/mohammad-hasnain.pdf) · [Markdown](profiles/mohammad-hasnain.md) | Not picked since February 2025; in the 2019 squad but played no match; figures unchanged since his last international; checked 25 December 2026 |
+| Mohammad Rizwan | [PDF](profiles/mohammad-rizwan.pdf) · [Markdown](profiles/mohammad-rizwan.md) | Active in Tests and ODIs; figures to 31 August 2026, T20Is from ESPNcricinfo via search results; checked 25 December 2026 |
+| Haris Rauf | [PDF](profiles/haris-rauf.pdf) · [Markdown](profiles/haris-rauf.md) | Active; figures to 1 September 2026, before the October 2026 tri-series; checked 25 December 2026 |
+| Iftikhar Ahmed | [PDF](profiles/iftikhar-ahmed.pdf) · [Markdown](profiles/iftikhar-ahmed.md) | Not picked since June 2024; figures unchanged since his last international; checked 25 December 2026 |
+| Salman Ali Agha | [PDF](profiles/salman-ali-agha.pdf) · [Markdown](profiles/salman-ali-agha.md) | Active in Tests and ODIs, replaced as T20I captain in October 2026; figures to 21 October 2026; checked 25 December 2026 |
+| Usama Mir | [PDF](profiles/usama-mir.pdf) · [Markdown](profiles/usama-mir.md) | Not picked since January 2024, active in leagues; figures to 27 September 2026; checked 25 December 2026 |
+| Mohammad Nawaz | [PDF](profiles/mohammad-nawaz.pdf) · [Markdown](profiles/mohammad-nawaz.md) | Active, served an ICC doping suspension in 2026; figures to 8 March 2026, after his last international; checked 25 December 2026 |
+| Abdullah Shafique | [PDF](profiles/abdullah-shafique.pdf) · [Markdown](profiles/abdullah-shafique.md) | Active in Tests; figures to 12 September 2026; checked 25 December 2026 |
+| Saud Shakeel | [PDF](profiles/saud-shakeel.pdf) · [Markdown](profiles/saud-shakeel.md) | Active, Test vice-captain; figures to 12 September 2026; checked 25 December 2026 |
+| Mohammad Wasim Jr | [PDF](profiles/mohammad-wasim-jr.pdf) · [Markdown](profiles/mohammad-wasim-jr.md) | Active; figures to 4 April 2025, missing his matches since; checked 25 December 2026 |
 
 ## Testing
 
