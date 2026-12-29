@@ -147,6 +147,36 @@ Notes on the tables:
 | Big-match impact | 9/10 | 7/57 in a World Cup semi-final, a World Cup hat-trick, 5/53 to open the 2025 Champions Trophy |
 | Batting and fielding | 3/10 | Test batting average 12.09; 49 international catches |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **57** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **53** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [9]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 24,830 views a month, December 2025 to November 2026 | 45% | 65 | 29.3 |
+| Sustained attention | 28,124 views in the median month since July 2015 | 30% | 67 | 20.0 |
+| Global reach | 19 Wikipedia language editions | 25% | 32 | 7.9 |
+| **Total** |  | 100% |  | **57** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Wicket-taking threat 9, Big-match impact 9, Variation and skill range 7, Versatility across formats and conditions 7 | 35% | 80 | 28.0 |
+| Career weight | 64 Tests, 108 ODIs, 25 T20Is | 25% | 86 | 21.6 |
+| Honours | Arjuna Award (5); winner's squad, 2025 Champions Trophy (10) | 25% | 15 | 3.8 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **53** |
+
+- **Not counted against the player:** the match-fixing allegation of 2018, of which the BCCI cleared him, and the related family court case, in which no finding of wrongdoing was found.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **India's best ODI figures:** 7 for 57 against New Zealand, 2023 World Cup semi-final [1].
@@ -178,13 +208,18 @@ Notes on the tables:
 
 ## Off-field and context
 
+- **Mental health.** In 2020 he spoke about the toll that injuries and the allegations had taken, and credited his family [1].
+- **Personal:** he married Hasin Jahan in 2014, and they have a daughter [1]. In November 2023 he helped rescue the victim of a road accident near Nainital [1].
+
+## Controversies
+
 - **Legal dispute with Hasin Jahan.**
   - His estranged wife filed a police complaint in March 2018 alleging domestic violence and adultery. He was charged with several offences and has denied them [1].
   - In September 2019 an Alipore court issued an arrest warrant, which a district court stayed on 9 September 2019 [1].
   - In July 2025 the Calcutta High Court ordered interim maintenance of Rs 4 lakh a month: Rs 1.5 lakh to his estranged wife and Rs 2.5 lakh to their daughter [1].
+- **Match-fixing allegation, March 2018.** The BCCI held back his contract while it looked into allegations made during the dispute, then cleared him of match-fixing and reinstated the contract on 22 March [1].
 - **Abuse after the 2021 defeat by Pakistan.** The online abuse he received led to public statements of support from his captain and teammates [1].
-- **Mental health.** In 2020 he spoke about the toll that injuries and the allegations had taken, and credited his family [1].
-- **Personal:** he married Hasin Jahan in 2014, and they have a daughter [1]. In November 2023 he helped rescue the victim of a road accident near Nainital [1].
+- **Dispute with Ajit Agarkar, October 2025.** He publicly rejected the chief selector's explanation that fitness had kept him out of the squads for Australia [8].
 
 ## Sources
 
@@ -197,3 +232,5 @@ All accessed 26 November 2026. "Snippet" means the page refused automated access
 5. ESPNcricinfo, "Shami to return to competitive cricket with Ranji Trophy clash against MP", November 2024; ICC, "Shami wins praise for making successful return from injury" and "Shami highlights comeback struggles ahead of Champions Trophy return"; Tribune India, "Champions Trophy: Shami makes dream return", February 2025 (snippets). https://www.espncricinfo.com/ci/content/story/1459314.html and https://www.icc-cricket.com/news/shami-wins-praise-for-making-successful-return-from-injury and https://www.icc-cricket.com/tournaments/champions-trophy-2025/news/shami-highlights-comeback-struggles-ahead-of-champions-trophy-return and https://www.tribuneindia.com/news/sports/champions-trophy-shami-makes-dream-return/amp
 6. MyKhel, "IPL 2026: Mohammed Shami gets KL Rahul in first ball on LSG debut, creates new record"; NewsX, "IPL 2026, LSG vs DC: Mohammed Shami creates history"; Gulf News, "IPL 2026: Mohammed Shami leans on variations to script LSG win"; CricTracker, "IPL 2026: 'I am not a machine' - Mohammed Shami"; Outlook India, "Cheteshwar Pujara hails Mohammed Shami's spell against DC"; Khaleej Times, "IPL: unstoppable Shami sends warning to Indian selectors", 2026 (snippets). https://www.mykhel.com/cricket/ipl-2026-mohammed-shami-gets-kl-rahul-in-first-ball-on-lsg-debut-creates-new-record-422953.html and https://www.newsx.com/sports/ipl-2026-lsg-vs-dc-mohammed-shami-creates-history-becomes-1st-bowler-to-192441 and https://gulfnews.com/sport/cricket/ipl/ipl-2026-mohammed-shami-leans-on-variations-to-script-lsg-win-1.500497712 and https://www.crictracker.com/cricket-news/ipl-2026-i-am-not-a-machine-mohammed-shami-makes-grounded-remark-after-match-winning-spell/ and https://www.outlookindia.com/sports/cricket/mohammed-shami-future-ipl-2026-cheteshwar-pujara-comments and https://www.khaleejtimes.com/sports/cricket/ipl-unstoppable-shami-sends-warning-to-indian-selectors
 7. IPLT20.com, "Mohammad Shami" player profile (snippet). https://www.iplt20.com/players/mohammad-shami/94
+8. CricTracker, "There are no issues with my fitness: Mohammed Shami refutes Agarkar's claim for India snub", October 2025 (via search results). https://www.crictracker.com/cricket-news/there-are-no-issues-with-my-fitness-mohammed-shami-refutes-agarkars-claim-for-india-snub. Accessed 29 December 2026.
+9. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Mohammed Shami", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Mohammed_Shami and https://en.wikipedia.org/wiki/Mohammed_Shami. Measured 2026-12-29.

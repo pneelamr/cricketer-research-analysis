@@ -89,6 +89,35 @@ The legacy and comparison rows are inferences from the dates of his career; no s
 | Big-match impact | 6/10 | 9 for 160 at Edgbaston and man of the match in an ODI series win in England [1]. |
 | Batting and fielding contribution | 2/10 | Test batting average 10.33 [2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **12** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **33** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [5]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 269 views a month, December 2025 to November 2026 | 45% | 13 | 5.6 |
+| Sustained attention | 218 views in the median month since July 2015 | 30% | 10 | 3.0 |
+| Global reach | 7 Wikipedia language editions | 25% | 12 | 2.9 |
+| **Total** |  | 100% |  | **12** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Big-match impact 6, Wicket-taking threat 5, Control and economy 5, Variation and skill range 5 | 35% | 52 | 18.4 |
+| Career weight | 16 Tests, 7 ODIs | 25% | 58 | 14.4 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **33** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Pakistan's first ODI**, 11 February 1973 [2].
@@ -100,9 +129,14 @@ The legacy and comparison rows are inferences from the dates of his career; no s
 
 - He married in England and became a businessman, owning first a travel agency and then a post office in Bury, Lancashire, where Wikipedia says he lives with his wife and four children. That line may be out of date [1].
 
+## Controversies
+
+No notable controversy, sanction or disciplinary case was found, either in the sources used for this dossier or in a web search on 29 December 2026.
+
 ## Sources
 
 1. Wikipedia, "Asif Masood". https://en.wikipedia.org/wiki/Asif_Masood. Accessed 3 December 2026.
 2. cricketweb.net StatsSpider, Asif Masood. https://www.cricketweb.net/statsspider/player/530155.php. Accessed 3 December 2026.
 3. ESPNcricinfo, Asif Masood profile; Wisden player page; Cricket Pakistan profile (via search results). https://www.espncricinfo.com/cricketers/asif-masood-39012 ; https://wisden.com/players/syed-shah-458 ; https://cricketpakistan.com.pk/en/player/profile/asif-masood. Accessed 3 December 2026.
 4. Cricinfo archive scorecards, 1975 World Cup: Australia v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC75/AUS_PAK_WC75_ODI3_07JUN1975.html ; Pakistan v West Indies, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC75/PAK_WI_WC75_ODI8_11JUN1975.html ; Pakistan v Sri Lanka, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC75/PAK_SL_WC75_ODI12_14JUN1975.html. Accessed 3 December 2026.
+5. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Asif Masood", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Asif_Masood and https://en.wikipedia.org/wiki/Asif_Masood. Measured 2026-12-29.

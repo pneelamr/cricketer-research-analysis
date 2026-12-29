@@ -94,6 +94,36 @@ Total: 5 + 32 = 37 runs [5][6].
 | Longevity and durability | 8/10 | 116 Tests over 16 years [1]. |
 | Leadership | 4/10 | Won the 1988 Asia Cup but lost the captaincy after one year [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **45** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **76** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [11]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 8,753 views a month, December 2025 to November 2026 | 45% | 53 | 23.8 |
+| Sustained attention | 7,751 views in the median month since July 2015 | 30% | 52 | 15.5 |
+| Global reach | 13 Wikipedia language editions | 25% | 22 | 5.4 |
+| **Total** |  | 100% |  | **45** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Batting against pace 9, Technique and shot range 8, Longevity and durability 8, Consistency 7 | 35% | 80 | 28.0 |
+| Career weight | 116 Tests, 129 ODIs | 25% | 92 | 23.0 |
+| Honours | Wisden Cricketer of the Year (20); Padma Shri (10); Arjuna Award (5); C K Nayudu Award (10); winner's squad, 1983 World Cup (10) | 25% | 55 | 13.8 |
+| Leadership and service | Regular India captain 1987-1989; won the 1988 Asia Cup | 15% | 75 | 11.2 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **76** |
+
+- **Not counted against the player:** the BCCI's 1989 ban over exhibition matches, which was lifted.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **No. 1 in the Coopers & Lybrand Test batting ratings**, for 21 months to 2 March 1989 [1].
@@ -109,9 +139,11 @@ Total: 5 + 32 = 37 runs [5][6].
   - He has said that he lost the job because he backed the 19-year-old Virat Kohli over S Badrinath for the August 2008 ODI series in Sri Lanka, against the wishes of captain MS Dhoni and coach Gary Kirsten, and that this angered N Srinivasan, then BCCI treasurer [7]. This is his account; no independent confirmation was found [7].
 - **Recognition:** the Mumbai Cricket Association has decided to install a life-size statue of him at the Wankhede Stadium; the date of the decision could not be confirmed [8].
 
-## Off-field and context
+## Controversies
 
 - **The 1989 dispute** with the BCCI that ended his captaincy is linked by ESPNcricinfo to a controversial tour of the USA [3].
+- **BCCI ban, 1989.** After the West Indies tour, six India players were banned for playing exhibition matches in North America against the board's wishes; he led the side. A challenge went to the Supreme Court, and the BCCI lifted the ban unconditionally. Sources give its length variously as one year and six [9].
+- **Conflict-of-interest complaint.** He and Pravin Amre were the subject of a complaint to the BCCI ombudsman over roles at the Mumbai Cricket Association; he was reported to have been cleared [10].
 
 ## Sources
 
@@ -123,3 +155,6 @@ Total: 5 + 32 = 37 runs [5][6].
 6. Cricinfo archive, scorecards: Australia v India, Trent Bridge (https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-B/AUS_IND_WC83_ODI11_13JUN1983.html), West Indies v India, The Oval (https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-B/WI_IND_WC83_ODI14_15JUN1983.html) and the semi-final (https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/ENG_IND_WC83_ODI-SEMI1_22JUN1983.html). Accessed 27 November 2026.
 7. India TV News, "Lost job as chief selector because I backed Virat Kohli in 2008: Dilip Vengsarkar" (https://www.indiatvnews.com/sports/cricket-lost-job-as-chief-selector-because-i-backed-virat-kohli-in-2008-dilip-vengsarkar-431530); Sportskeeda, "Dilip Vengsarkar reveals that MS Dhoni and Gary Kirsten did not want Virat Kohli on the team in 2008" (https://sportskeeda.com/cricket/dilip-vengsarkar-reveals-that-ms-dhoni-and-gary-kirsten-did-not-want-virat-kohli-on-the-team-in-2008). Accessed 27 November 2026.
 8. Navbharat Live, "Mumbai Cricket Association to install Dilip Vengsarkar's statue at Wankhede Stadium" (via search results). https://navbharatlive.com/sports/cricket/mumbai-cricket-association-to-install-dilip-vengsarkars-statue-at-wankhede-stadium-1385069. Accessed 27 November 2026.
+9. The Asian Age, "Cricket & courts: coming full circle"; CricketThrills, on the 1989 ban (via search results). https://www.asianage.com/columnists/cricket-courts-coming-full-circle-267 ; https://cricketthrills.com/?p=6478. Accessed 29 December 2026.
+10. Sportskeeda, "Pravin Amre in trouble, Dilip Vengsarkar given clean chit in conflict of interest issue" (via search results). https://www.sportskeeda.com/cricket/reports-pravin-amre-trouble-dilip-vengsarkar-given-clean-chit-conflict-of-interest-issue. Accessed 29 December 2026.
+11. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Dilip Vengsarkar", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Dilip_Vengsarkar and https://en.wikipedia.org/wiki/Dilip_Vengsarkar. Measured 2026-12-29.

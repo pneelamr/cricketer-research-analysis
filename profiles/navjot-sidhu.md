@@ -96,6 +96,36 @@ Total: 178 runs at 35.60 [3]. He missed the group matches against Australia and 
 | Fielding | 4/10 | 29 catches in 187 internationals [2]. |
 | Leadership or influence | 4/10 | Walked out of the 1996 tour of England [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **58** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **16** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [6]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 27,832 views a month, December 2025 to November 2026 | 45% | 66 | 29.9 |
+| Sustained attention | 34,650 views in the median month since July 2015 | 30% | 69 | 20.7 |
+| Global reach | 18 Wikipedia language editions | 25% | 30 | 7.5 |
+| **Total** |  | 100% |  | **58** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Big-match impact 8, Technique and shot range 7, Consistency 7, Versatility across formats and conditions 7 | 35% | 72 | 25.4 |
+| Career weight | 51 Tests, 136 ODIs | 25% | 86 | 21.4 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | None in cricket documented | 15% | 0 | 0.0 |
+| Conduct | One-year prison sentence over a 1988 road-rage death, 2022 (-25); ten-Test BCCI ban for leaving the 1996 tour (-6) | deduction | - | -31 |
+| **Total** |  | 100% |  | **16** |
+
+- **Reading the popularity score:** much of this traffic comes from his political and television careers, not cricket.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Fifties in each of his first four ODI innings**, 1987 World Cup, recorded by Wikipedia as a first [1].
@@ -109,9 +139,12 @@ Total: 178 runs at 35.60 [3]. He missed the group matches against Australia and 
 - **Television:** a permanent guest on *Comedy Nights with Kapil* and *The Kapil Sharma Show* until February 2019, when he was removed after comments on the Pulwama attack; Wikipedia lists him on *The Great Indian Kapil Show* from 2025 [1].
 - **Politics:** BJP MP for Amritsar from 2004, re-elected in a 2007 by-election and in 2009; nominated to the Rajya Sabha in April 2016 and resigned that July [1]. He joined the Congress in January 2017, won Amritsar East, and was a Punjab minister from March 2017 until his resignation was accepted in July 2019 [1]. He was president of the Punjab Pradesh Congress Committee from July 2021 to April 2022, and lost Amritsar East in the 2022 election [1].
 
-## Off-field and context
+## Controversies
 
 - **1988 road-rage case:** on 27 December 1988 in Patiala, Gurnam Singh, 65, died after an altercation in which Sidhu struck him [1]. A trial court acquitted Sidhu in 1999; the Punjab and Haryana High Court convicted him of culpable homicide in 2006; the Supreme Court reduced this to a fine in 2018, and on review, on 19 May 2022, sentenced him to one year's rigorous imprisonment for voluntarily causing hurt [1]. He was released from Patiala jail on 1 April 2023 [1].
+- **Walk-out, 1996.** He left the tour of England, citing differences with Mohammad Azharuddin, and the BCCI banned him for ten Tests [1].
+- **The Bajwa embrace, 2018.** He was criticised in India for hugging Pakistan's army chief, Qamar Javed Bajwa, at Imran Khan's swearing-in as prime minister [5].
+- **Pulwama remarks, February 2019.** His comments after the Pulwama attack were taken as excusing Pakistan, and he was dropped from *The Kapil Sharma Show*. He said the media had distorted his words [5].
 
 ## Sources
 
@@ -119,3 +152,5 @@ Total: 178 runs at 35.60 [3]. He missed the group matches against Australia and 
 2. cricketweb.net StatsSpider, Navjot Sidhu. https://www.cricketweb.net/statsspider/player/819689.php. Accessed 2 December 2026.
 3. Cricinfo archive scorecards of India's matches at the 1996 World Cup, for example the quarter-final: https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC96/WC96-MATCHES/IND_PAK_WC96_ODI-QF2_09MAR1996.html ; India v Zimbabwe, Kanpur: https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC96/WC96-MATCHES/GROUP-A/IND_ZIM_WC96_ODI29_06MAR1996.html. Accessed 2 December 2026.
 4. Wikipedia, "1992 Cricket World Cup squads" and "1999 Cricket World Cup squads". https://en.wikipedia.org/wiki/1992_Cricket_World_Cup_squads ; https://en.wikipedia.org/wiki/1999_Cricket_World_Cup_squads. Accessed 2 December 2026.
+5. Dawn, "Sidhu sacked from 'The Kapil Sharma Show' over remarks about Kashmir attack", February 2019; Outlook India (via search results). https://www.dawn.com/news/1464328 ; https://www.outlookindia.com/amp/story/national/india-news-navjot-singh-sidhu-dropped-from-kapil-sharma-show-after-pulwama-comments-news-325597. Accessed 29 December 2026.
+6. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Navjot Singh Sidhu", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Navjot_Singh_Sidhu and https://en.wikipedia.org/wiki/Navjot_Singh_Sidhu. Measured 2026-12-29.

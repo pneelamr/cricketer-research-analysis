@@ -101,6 +101,35 @@ Totals: 241 runs at 34.43, strike rate 97.97, two fifties; 3 catches [2].
 | Fielding | 4/10 | 21 international catches [1]. |
 | Leadership or influence | 5/10 | Test vice-captain; captain at youth and A level [1][3]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **31** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **41** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [5]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 3,762 views a month, December 2025 to November 2026 | 45% | 43 | 19.4 |
+| Sustained attention | 745 views in the median month since July 2015 | 30% | 24 | 7.3 |
+| Global reach | 10 Wikipedia language editions | 25% | 17 | 4.2 |
+| **Total** |  | 100% |  | **31** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Technique and shot range 7, Consistency 7, Big-match impact 6, Longevity and durability 5 | 35% | 62 | 21.9 |
+| Career weight | 26 Tests, 19 ODIs | 25% | 67 | 16.7 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | Test vice-captain | 15% | 25 | 3.8 |
+| Conduct | ICC fine, 2025 (-1) | deduction | - | -1 |
+| **Total** |  | 100% |  | **41** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **208* v Sri Lanka**, Galle, July 2023, the first Test double hundred by a Pakistani in Sri Lanka [1].
@@ -115,10 +144,15 @@ Totals: 241 runs at 34.43, strike rate 97.97, two fifties; 3 catches [2].
 ## Off-field and context
 
 - **Injury, March 2021:** ruled out of the ODI series against South Africa [1].
-- No sanctions are recorded in the sources consulted.
+
+## Controversies
+
+- **ICC fine, February 2025.** He was fined 10% of his match fee and given a demerit point for celebrating too close to Temba Bavuma after the South Africa captain was run out at Karachi [4].
 
 ## Sources
 
 1. Wikipedia, "Saud Shakeel" (infobox cites ESPNcricinfo, 12 September 2026; page last edited 3 December 2026). https://en.wikipedia.org/wiki/Saud_Shakeel. Accessed 25 December 2026.
 2. ESPN scorecards of Pakistan's 2023 World Cup matches. https://www.espn.com/cricket/series/8039/scorecard/1384393/utils , /1384399/utils , /1384403/utils , /1384409/utils , /1384413/utils , /1384417/utils , /1384422/utils , /1384426/utils , /1384435/utils. Accessed 25 December 2026.
 3. ICC, "New vice-captain named as Pakistan reveal Test squad to face Bangladesh", August 2024; Dawn (via search results). https://www.icc-cricket.com/tournaments/world-test-championship/news/new-vice-captain-named-as-pakistan-reveal-test-squad-to-face-bangladesh ; https://www.dawn.com/news/1850750. Accessed 25 December 2026.
+4. ICC, "Three Pakistan players fined for breaching ICC Code of Conduct", 13 February 2025 (via search results). https://www.icc-cricket.com/media-releases/three-pakistan-players-fined-for-breaching-icc-code-of-conduct. Accessed 29 December 2026.
+5. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Saud Shakeel", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Saud_Shakeel and https://en.wikipedia.org/wiki/Saud_Shakeel. Measured 2026-12-29.

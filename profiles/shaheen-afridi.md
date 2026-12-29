@@ -129,6 +129,35 @@ Across both: 34 wickets at 21.03 (economy 5.58) in 14 matches, with two five-wic
 | Batting and fielding contribution | 3/10 | Batting averages under 15 [1]. |
 | Leadership | 7/10 | Three PSL titles; a first home ODI series win over South Africa [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **53** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **63** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [11]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 18,869 views a month, December 2025 to November 2026 | 45% | 62 | 27.9 |
+| Sustained attention | 24,149 views in the median month since July 2015 | 30% | 65 | 19.4 |
+| Global reach | 14 Wikipedia language editions | 25% | 23 | 5.8 |
+| **Total** |  | 100% |  | **53** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Wicket-taking threat 9, Versatility across formats and conditions 8, Big-match impact 8, Control and economy 7 | 35% | 80 | 28.0 |
+| Career weight | 34 Tests, 78 ODIs, 103 T20Is | 25% | 83 | 20.7 |
+| Honours | ICC annual or decade award (20) | 25% | 20 | 5.0 |
+| Leadership and service | T20I captain from November 2023; ODI captain since October 2025; three PSL titles as captain | 15% | 75 | 11.2 |
+| Conduct | ICC fine (2025) and PSL fine (2026) (-2) | deduction | - | -2 |
+| **Total** |  | 100% |  | **63** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **ICC Men's Cricketer of the Year**, 2021, the first Pakistani to win the Sobers Trophy [1].
@@ -148,7 +177,12 @@ Across both: 34 wickets at 21.03 (economy 5.58) in 14 matches, with two five-wic
 ## Off-field and context
 
 - **Police role, July 2022:** made an honorary DSP in the Khyber Pakhtunkhwa Police as a goodwill ambassador [1].
-- No sanctions or disputes are recorded in the sources consulted.
+
+## Controversies
+
+- **Reported row with a coach, 2024.** Pakistani media, citing unnamed sources, said he had argued with the batting coach Mohammad Yousuf at a practice session at Headingley and later apologised [8]. No sanction was found.
+- **ICC fine, February 2025.** He was fined 25% of his match fee and given a demerit point for deliberately obstructing Matthew Breetzke in an ODI against South Africa at Karachi [9].
+- **Hotel security, PSL 2026.** Lahore Qalandars fined him Rs 1 million on 30 March 2026 after a police letter said he and Sikandar Raza had taken four visitors to Raza's room against security staff's instructions. Raza said the visitors were his family and that he, not Shaheen, was to blame. The franchise called it a misunderstanding [10].
 
 ## Sources
 
@@ -159,3 +193,7 @@ Across both: 34 wickets at 21.03 (economy 5.58) in 14 matches, with two five-wic
 5. Dawn, "Experts fear Shaheen Afridi's career in jeopardy, criticise PCB's medical panel", November 2022; Flashscore (via search results). https://www.dawn.com/news/1720775 ; https://www.flashscore.com/news/pakistan-s-afridi-cleared-of-serious-knee-injury-after-breakdown-in-t20-world-cup-final/ptxHIvwp. Accessed 25 December 2026.
 6. Wikipedia, "Babar Azam". https://en.wikipedia.org/wiki/Babar_Azam. Accessed 25 December 2026.
 7. ICC, "Pakistan pacer appointed as new ODI captain", October 2025; Geo News (via search results). https://www.icc-cricket.com/news/pakistan-pacer-appointed-as-new-odi-captain ; https://www.geo.tv/latest/629622-shaheen-shah-afridi-appointed-pakistan-odi-captain-pcb. Accessed 25 December 2026.
+8. Geo News, "Inside story of Shaheen Afridi's 'heated argument' with coach revealed", July 2024 (via search results). https://www.geo.tv/latest/553763-inside-story-of-shaheen-afridis-heated-argument-with-coach-revealed. Accessed 29 December 2026.
+9. ICC, "Three Pakistan players fined for breaching ICC Code of Conduct", 13 February 2025 (via search results). https://www.icc-cricket.com/media-releases/three-pakistan-players-fined-for-breaching-icc-code-of-conduct. Accessed 29 December 2026.
+10. Dawn, "Lahore Qalandars imposes 'voluntary' fine of Rs1m on captain Shaheen Afridi over security protocol breach", 30 March 2026; The Statesman (via search results). https://www.dawn.com/news/1986905 ; https://www.thestatesman.com/sports/shaheen-afridi-fined-pkr-1-million-despite-raza-saying-the-culprit-is-me-in-psl-hotel-row-1503576220.html. Accessed 29 December 2026.
+11. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Shaheen Shah Afridi", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Shaheen_Shah_Afridi and https://en.wikipedia.org/wiki/Shaheen_Shah_Afridi. Measured 2026-12-29.

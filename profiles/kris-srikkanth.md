@@ -108,6 +108,35 @@ Total: 14 + 20 + 39 + 2 + 0 + 24 + 19 + 38 = 156 runs [4][5].
 | Fielding | 7/10 | 82 international catches, five in one Test innings [1][2]. |
 | Leadership | 4/10 | Four drawn Tests and 4 wins in 13 ODIs before losing the job [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **49** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **59** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [11]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 14,404 views a month, December 2025 to November 2026 | 45% | 59 | 26.4 |
+| Sustained attention | 14,702 views in the median month since July 2015 | 30% | 59 | 17.7 |
+| Global reach | 12 Wikipedia language editions | 25% | 20 | 5.0 |
+| **Total** |  | 100% |  | **49** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Scoring tempo 8, Big-match impact 8, Fielding 7, Technique and shot range 6 | 35% | 72 | 25.4 |
+| Career weight | 43 Tests, 146 ODIs | 25% | 85 | 21.3 |
+| Honours | C K Nayudu Award (10); winner's squad, 1983 World Cup (10) | 25% | 20 | 5.0 |
+| Leadership and service | India captain in 1989-90; chief selector 2008-2012 | 15% | 50 | 7.5 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **59** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Top scorer in the 1983 World Cup final**, 38 [6].
@@ -129,6 +158,10 @@ Total: 14 + 20 + 39 + 2 + 0 + 24 + 19 + 38 = 156 runs [4][5].
 - **Personal:** he studied electrical engineering at the College of Engineering, Guindy. He married Vidya on 30 March 1983, three months before the World Cup; their sons Adityaa and Anirudha are both cricketers [1].
 - **Popular culture:** he finished 15th on the dance show *Jhalak Dikhhla Jaa* in 2013, and the actor Jiiva played him in the 2021 film *83* [1].
 
+## Controversies
+
+- **Harshit Rana and Gautam Gambhir, October 2025.** On his YouTube show he said Harshit Rana was picked for Australia because he was a "yes-man" to the head coach, Gautam Gambhir. Gambhir called it shameful to target a 23-year-old for the sake of a YouTube channel. Srikkanth later praised Rana's bowling at Sydney [10].
+
 ## Sources
 
 1. Wikipedia, "Krishnamachari Srikkanth". https://en.wikipedia.org/wiki/Kris_Srikkanth. Accessed 27 November 2026.
@@ -140,3 +173,5 @@ Total: 14 + 20 + 39 + 2 + 0 + 24 + 19 + 38 = 156 runs [4][5].
 7. Onmanorama, "India World Cup 1983 final" infographic, and ESPNcricinfo final scorecard (both via search results). https://specials.manoramaonline.com/Onmanorama/2019/world-cup-infographics/india-world-cup-1983-final/index.html ; https://www.espncricinfo.com/ci/engine/match/65090.html. Accessed 27 November 2026.
 8. cricketweb.net StatsSpider, Sunil Gavaskar. https://www.cricketweb.net/statsspider/player/145114.php. Accessed 27 November 2026.
 9. The Express Tribune (AFP), "Cricket: Patil named India's new chief selector", 2012 (via search results), https://tribune.com.pk/story/443563/entertainment ; Dawn, on Srikkanth replacing Vengsarkar in 2008, https://www.dawn.com/news/323054. Accessed 27 November 2026.
+10. Deccan Herald, "Gambhir lashes out at Srikkanth over Harshit Rana jibe", October 2025; Cricket.com, "Harshit Rana deserves all the praise", 26 October 2025 (via search results). https://www.deccanherald.com/sports/cricket/gambhir-lashes-out-at-srikkanth-over-harshit-rana-jibe-3763948 ; https://www.cricket.com/news/harshit-rana-deserves-all-the-praise-former-india-opener-applauds-him-after-scg-performance-india-vs-australia-10262025-1761464637452. Accessed 29 December 2026.
+11. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Krishnamachari Srikkanth", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Krishnamachari_Srikkanth and https://en.wikipedia.org/wiki/Krishnamachari_Srikkanth. Measured 2026-12-29.

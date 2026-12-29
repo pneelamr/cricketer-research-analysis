@@ -142,6 +142,35 @@ Notes on the tables:
 | Big-match impact | 10/10 | Player of the Tournament in 2024, Player of the Match in the 2026 final |
 | Batting and fielding | 3/10 | Test batting average 6.69; 52 international catches |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **67** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **87** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [15]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 83,496 views a month, December 2025 to November 2026 | 45% | 79 | 35.6 |
+| Sustained attention | 51,266 views in the median month since July 2015 | 30% | 74 | 22.1 |
+| Global reach | 23 Wikipedia language editions | 25% | 38 | 9.6 |
+| **Total** |  | 100% |  | **67** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Wicket-taking threat 10, Control and economy 10, Versatility across formats and conditions 10, Big-match impact 10 | 35% | 100 | 35.0 |
+| Career weight | 53 Tests, 91 ODIs, 102 T20Is | 25% | 86 | 21.6 |
+| Honours | ICC annual or decade award x2 (30); Wisden Leading Cricketer in the World (25); Wisden Cricketer of the Year (20); player of the tournament at a world event (15); ICC Team of the Decade (15); winner's squad, 2024 T20 World Cup, 2026 T20 World Cup (20); 125 in all, capped at 100 | 25% | 100 | 25.0 |
+| Leadership and service | Stand-in Test captain and T20I captain in Ireland | 15% | 50 | 7.5 |
+| Conduct | Two ICC demerit points or reprimands, 2024 and 2025 (-2) | deduction | - | -2 |
+| **Total** |  | 100% |  | **87** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Best Test bowling average of anyone with 200 wickets** [1].
@@ -162,6 +191,7 @@ Notes on the tables:
   - T20 World Cup 2024 and 2026
   - Asia Cup 2023
   - IPL 2013, 2015, 2017, 2019 and 2020 with Mumbai Indians
+- **Also listed** in Wikipedia's award categories: Wisden's Leading Cricketer in the World [15].
 
 ## Recent form and current context
 
@@ -178,10 +208,15 @@ Notes on the tables:
 
 ## Off-field and context
 
-- **Asia Cup 2025.** He was given an ICC demerit point for his conduct during the tournament, in the same proceedings that fined Suryakumar Yadav and banned Haris Rauf [12].
 - **Personal** [1]:
   - He married the presenter Sanjana Ganesan in Goa on 15 March 2021.
   - Their son, Angad, was born on 4 September 2023.
+
+## Controversies
+
+- **Hyderabad, January 2024.** The ICC reprimanded him and gave him a demerit point for stepping into Ollie Pope's path, causing physical contact, in the first Test against England [13].
+- **Asia Cup 2025.** He was given an ICC demerit point for his conduct during the tournament, in the same proceedings that fined Suryakumar Yadav and banned Haris Rauf [12].
+- **Remark about Temba Bavuma, November 2025.** During the Kolkata Test a stump microphone picked up Bumrah calling the South Africa captain "bauna", a Hindi word for a short person, while discussing a review. South Africa's batting coach, Ashwell Prince, said it would not be an issue, and Bumrah was seen talking to Bavuma after the match [14]. No ICC sanction was found.
 
 ## Sources
 
@@ -199,3 +234,6 @@ All accessed 26 November 2026. "Snippet" means the page refused automated access
 10. Onmanorama, "Jadeja returns as India name Test squad for Sri Lanka series; Bumrah awaits BCCI clearance", 28 July 2026 (snippet). https://www.onmanorama.com/sports/cricket/2026/07/28/jadeja-returns-as-india-name-test-squad-for-sri-lanka-bumrah-awaits-bcci-clearance.amp.html
 11. Tribune India, "India, New Zealand play out draw in Wellington Test after tough fightback from Mitchell, Phillips", 23 November 2026 (snippet). https://www.tribuneindia.com/news/basin-reserve/india-new-zealand-play-out-draw-in-wellington-test-after-tough-fightback-from-mitchell-phillips
 12. Daily Excelsior, "Asia Cup skirmishes: Haris Rauf gets two-match ban, Surya fined, Bumrah handed demerit point", 2025 (snippet). https://www.dailyexcelsior.com/asia-cup-skirmishes-haris-rauf-gets-two-match-ban-surya-fined-bumrah-handed-demerit-point/
+13. ESPNcricinfo, "Jasprit Bumrah reprimanded for physical contact with Ollie Pope in Hyderabad", 29 January 2024 (via search results). https://espncricinfo.com/story/jasprit-bumrah-reprimanded-for-physical-contact-with-ollie-pope-in-hyderabad-1418870. Accessed 29 December 2026.
+14. Wisden, "Could Bumrah be sanctioned for Bavuma short height comment?"; ThePrint, "SA not complaining about 'bauna' remark", November 2025 (via search results). https://www.wisden.com/series/india-vs-south-africa-m-2025/cricket-news/could-bumrah-be-sanctioned-for-bavuma-short-height-comment-heres-what-the-laws-say ; https://theprint.in/sport/no-discussion-at-all-sa-not-complaining-about-bauna-remark-at-temba-bavuma/2784498. Accessed 29 December 2026.
+15. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Jasprit Bumrah", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Jasprit_Bumrah and https://en.wikipedia.org/wiki/Jasprit_Bumrah. Measured 2026-12-29.

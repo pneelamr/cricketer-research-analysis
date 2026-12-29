@@ -123,6 +123,36 @@ Across both: 598 runs at 49.83 (strike rate 74.56) with seven fifties in 15 matc
 | Fielding | 5/10 | 130 international catches [1]. |
 | Leadership or influence | 9/10 | 26 Test wins and the number one ranking after the 2010 crisis [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **46** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **84** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [10]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 5,724 views a month, December 2025 to November 2026 | 45% | 48 | 21.6 |
+| Sustained attention | 10,153 views in the median month since July 2015 | 30% | 55 | 16.4 |
+| Global reach | 19 Wikipedia language editions | 25% | 32 | 7.9 |
+| **Total** |  | 100% |  | **46** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Consistency 9, Technique and shot range 7, Versatility across formats and conditions 7, Longevity and durability 7 | 35% | 75 | 26.2 |
+| Career weight | 75 Tests, 162 ODIs, 39 T20Is | 25% | 91 | 22.7 |
+| Honours | Wisden Cricketer of the Year (20); ICC annual or decade award (20); Pride of Performance (10); Sitara-i-Imtiaz (10); PCB Hall of Fame (10); winner's squad, 2009 World Twenty20 (10) | 25% | 80 | 20.0 |
+| Leadership and service | Captained Pakistan in 56 Tests, their most successful Test captain; head coach | 15% | 100 | 15.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **84** |
+
+- **Not counted against the player:** a one-Test suspension for a slow over-rate in 2016.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Most successful Pakistan Test captain:** 56 Tests, 26 won, 19 lost, 11 drawn [1].
@@ -132,6 +162,7 @@ Across both: 598 runs at 49.83 (strike rate 74.56) with seven fifties in 15 matc
 - **Oldest captain to score a Test hundred**, at 42 years and 2 months, at Lord's in 2016 [1].
 - **Wisden Cricketer of the Year**, 2017; **ICC Spirit of Cricket award**, 2016; **Pride of Performance**, 2014; **Sitara-i-Imtiaz**, 2018 [1].
 - **ODI captaincy:** 87 matches, 45 won, 39 lost, 2 tied and 1 abandoned, according to Sportskeeda; not confirmed from a primary table [5].
+- **PCB Hall of Fame** member [11].
 
 ## After playing
 
@@ -142,9 +173,12 @@ Across both: 598 runs at 49.83 (strike rate 74.56) with seven fifties in 15 matc
   - Mentor of the Wolves in the PCB's Champions Cup from August 2024 [6].
   - A director of the Pakistan Children's Heart Foundation [1].
 
-## Off-field and context
+## Controversies
 
 - **Over-rate suspension.** Banned for one Test for a slow over-rate at Christchurch in November 2016, he missed the second Test at Hamilton [1].
+- **Conflicts of interest, 2019 and 2026.** In 2019, when he was Pakistan's head coach and chief selector, rival PSL franchises objected to his also working for Islamabad United. In 2026 his consultancy with Peshawar Zalmi while a paid national selector was criticised as inconsistent, because the PCB had barred Sarfaraz Ahmed and Wahab Riaz from similar work. He said the contract predated his selection role [7].
+- **Defamation notice, March 2026.** He sent Ahmed Shehzad a legal notice over a claim that he was to blame for a player's unpaid salary, which he called false [8].
+- **England tour selection, August 2026.** The PCB issued a show-cause notice asking him, Aaqib Javed and Asad Shafiq to justify the choice of Mohammad Rizwan and Imam-ul-Haq [9]. No outcome was found.
 
 ## Sources
 
@@ -154,3 +188,8 @@ Across both: 598 runs at 49.83 (strike rate 74.56) with seven fifties in 15 matc
 4. Dawn, "From tuk, tuk to world record for Misbah", November 2014; cricket.com.au, "Pakistan captain equals Viv Richards' mark"; Guinness World Records, "Fastest Test match fifty (male)" (via search results). https://dawn.com/news/1142008/from-tuk-tuk-to-world-record-for-misbah ; https://www.cricket.com.au/news/3259005/misbah-blazes-fastest-ever-ton ; https://guinnessworldrecords.com/world-records/fastest-test-match-fifty-male. Accessed 25 December 2026.
 5. Sportskeeda, "Imran Khan vs Misbah-ul-Haq: a statistical comparison" (via search results). https://www.sportskeeda.com/cricket/imran-khan-vs-misbah-ul-haq-a-statistical-comparison. Accessed 25 December 2026.
 6. Dawn, report of the PCB's Champions Cup mentors, 26 August 2024 (via search results). https://www.dawn.com/news/amp/1857432. Accessed 25 December 2026.
+7. Yahoo Sports, "PCB, PSL under fire after ex-Pakistan captain Misbah ul Haq's role comes to light", 2026; Geo News, "Misbah's appointment as Islamabad United head coach triggers PSL unrest: report", 2019 (via search results). https://sports.yahoo.com/articles/pcb-psl-under-fire-ex-050000394.html ; https://www.geo.tv/latest/255117-misbahs-appointment-as-islamabad-united-head-coach-triggers-psl-unrest-report. Accessed 29 December 2026.
+8. Daily Times, "Misbah sends legal notice to Ahmed Shehzad over defamation claims", March 2026 (via search results). https://dailytimes.com.pk/1469947/misbah-sends-legal-notice-to-ahmed-shehzad-over-defamation-claims/. Accessed 29 December 2026.
+9. The Tribune (India), "PCB to decide Rizwan, Imam fate after NCCIA probe into alleged dressing-room leaks", September 2026 (via search results). https://www.tribuneindia.com/news/cyber-crime/pcb-to-decide-rizwan-imam-fate-after-nccia-probe-into-alleged-dressing-room-leaks. Accessed 29 December 2026.
+10. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Misbah-ul-Haq", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Misbah-ul-Haq and https://en.wikipedia.org/wiki/Misbah-ul-Haq. Measured 2026-12-29.
+11. The News, "PCB names Inzamam, Misbah, Mushtaq, Saeed Anwar for Hall of Fame 2024"; Wikiwand, "PCB Hall of Fame" (via search results). https://thenews.com.pk/latest/1270648-pcb-names-inzamam-misbah-mushtaq-saeed-anwar-for-hall-of-fame-2024 and https://www.wikiwand.com/en/articles/PCB_Hall_of_Fame. Accessed 29 December 2026.

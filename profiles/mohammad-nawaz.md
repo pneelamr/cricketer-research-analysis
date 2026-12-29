@@ -48,7 +48,7 @@ Notes on the tables:
 - **Debut, February 2016.** Shahid Afridi brought him on to bowl in his first T20I, and he conceded 38 runs from three overs. The coach, Waqar Younis, called that "unfair" and said it "destroyed the youngster's confidence" [1].
 - **PSL, 2016.** 4 for 13 against Islamabad United in Quetta's opening match, and 13 wickets in the season [1].
 - **ODI and Test debuts, 2016.** A fifty on ODI debut in Ireland in August, then Test debut against West Indies in Dubai in October [1].
-- **Ban, 2017.** The PCB suspended him for not reporting an approach during the PSL (see Off-field) [3].
+- **Ban, 2017.** The PCB suspended him for not reporting an approach during the PSL (see Controversies) [3].
 - **BPL, 2019–20.** Wikipedia says he played a part in Rajshahi Royals' run to the final [1].
 - **Test five-for, July 2022:** 5 for 88 against Sri Lanka [1].
 - **Asia Cup, 4 September 2022.** Player of the match in what Wikipedia calls Pakistan's record T20I chase against India [1].
@@ -56,7 +56,7 @@ Notes on the tables:
 - **2023 World Cup.** Five matches, with 81 runs and 2 wickets (see below) [2].
 - **Hat-trick, 7 September 2025.** In the UAE T20I tri-series final against Afghanistan he took his first T20I five-for, including a hat-trick, as Afghanistan were bowled out for 66. He also made 25 off 21 balls, and was player of the match and of the series [1].
 - **Australia, 1 February 2026.** 5 for 18, his best T20I figures, in the third T20I at Lahore. Pakistan won by 111 runs, which Wikipedia calls Australia's heaviest T20I defeat, and took the series 3–0 [1].
-- **Doping case, 2026** (see Off-field) [1].
+- **Doping case, 2026** (see Controversies) [1].
 
 ## Pakistan's World Cups, 2007–2023
 
@@ -104,6 +104,35 @@ Totals: 2 wickets at 111.50, economy 5.89; 81 runs at 20.25; 1 catch [2].
 | Fielding | 6/10 | 68 international catches [1]. |
 | Discipline and availability | 3/10 | Suspended in 2017 and 2026 [1][3]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **33** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **14** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [4]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 3,220 views a month, December 2025 to November 2026 | 45% | 41 | 18.6 |
+| Sustained attention | 1,698 views in the median month since July 2015 | 30% | 34 | 10.2 |
+| Global reach | 11 Wikipedia language editions | 25% | 18 | 4.6 |
+| **Total** |  | 100% |  | **33** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Bowling 7, Match impact and balance 6, Fielding 6, Batting 4 | 35% | 58 | 20.1 |
+| Career weight | 6 Tests, 44 ODIs, 98 T20Is | 25% | 73 | 18.2 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | Two-month ban for failing to report an approach, 2017 (-12); three-month suspension after a positive test for cannabis, 2026 (-12) | deduction | - | -24 |
+| **Total** |  | 100% |  | **14** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **T20I hat-trick**, v Afghanistan, 7 September 2025 [1].
@@ -114,10 +143,10 @@ Totals: 2 wickets at 111.50, economy 5.89; 81 runs at 20.25; 1 catch [2].
 ## Recent form and current context
 
 - **2026 T20 World Cup.** He was in the squad; his last T20I was against Sri Lanka on 28 February 2026 [1].
-- **Suspension:** served by July 2026 (see Off-field) [1].
+- **Suspension:** served by July 2026 (see Controversies) [1].
 - **Leagues:** Sialkot Stallionz in 2026 [1].
 
-## Off-field and context
+## Controversies
 
 - **PCB ban, May 2017.** Charged under Article 2.4.4 of the PCB anti-corruption code for failing to report a bookmaker's approach during the 2017 PSL. He accepted the charge and was banned for two months from 16 May 2017, with one month suspended on conditions, and fined PKR 200,000. He said: "I have made the mistake of reporting with delay the approach that was made to me" [3].
 - **Doping case, 2026.** He tested positive for Carboxy-THC, a cannabis metabolite, after the T20 World Cup match against the Netherlands on 7 February 2026. On 17 July 2026 the ICC announced a three-month suspension, which he had already served provisionally [1].
@@ -127,3 +156,4 @@ Totals: 2 wickets at 111.50, economy 5.89; 81 runs at 20.25; 1 catch [2].
 1. Wikipedia, "Mohammad Nawaz (cricketer)" (infobox cites ESPNcricinfo, 8 March 2026; page last edited 25 November 2026). https://en.wikipedia.org/wiki/Mohammad_Nawaz_(cricketer). Accessed 25 December 2026.
 2. ESPN scorecards of Pakistan's 2023 World Cup matches. https://www.espn.com/cricket/series/8039/scorecard/1384393/utils , /1384399/utils , /1384403/utils , /1384409/utils , /1384417/utils. Accessed 25 December 2026.
 3. ESPNcricinfo, "Mohammad Nawaz given two-month suspension", May 2017; Sky Sports; Express Tribune (via search results). https://www.espncricinfo.com/page2/content/story/1098214.html ; https://www.skysports.com/cricket/news/12343/10881500/pakistans-mohammad-nawaz-banned-for-two-months-after-breaching-anti-corruption-code ; https://tribune.com.pk/story/1412172/entertainment. Accessed 25 December 2026.
+4. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Mohammad Nawaz (cricketer)", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Mohammad_Nawaz_(cricketer) and https://en.wikipedia.org/wiki/Mohammad_Nawaz_(cricketer). Measured 2026-12-29.

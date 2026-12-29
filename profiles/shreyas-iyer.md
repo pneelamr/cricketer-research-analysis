@@ -136,6 +136,35 @@ Notes on the tables:
 | Fielding | 6/10 | 69 international catches |
 | Leadership | 7/10 | Three IPL finals with three teams and a title, but the worst start by an India T20I captain |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **62** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **56** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [10]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 60,616 views a month, December 2025 to November 2026 | 45% | 75 | 34.0 |
+| Sustained attention | 32,917 views in the median month since July 2015 | 30% | 68 | 20.5 |
+| Global reach | 17 Wikipedia language editions | 25% | 28 | 7.1 |
+| **Total** |  | 100% |  | **62** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Consistency 8, Big-match impact 8, Technique and shot range 7, Versatility across formats and conditions 7 | 35% | 75 | 26.2 |
+| Career weight | 14 Tests, 86 ODIs, 77 T20Is | 25% | 79 | 19.7 |
+| Honours | winner's squad, 2025 Champions Trophy (10) | 25% | 10 | 2.5 |
+| Leadership and service | India T20I captain from June 2026; IPL-winning captain | 15% | 50 | 7.5 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **56** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **The only captain to lead three different teams to IPL finals:** Delhi in 2020, Kolkata in 2024 and Punjab in 2025 [1].
@@ -166,8 +195,12 @@ Notes on the tables:
 
 ## Off-field and context
 
-- **Central contract, 2024.** In February 2024 the BCCI left him and Ishan Kishan out of its central contracts, after he missed Mumbai's Ranji quarter-final citing back pain [1][7]. Irfan Pathan questioned the decision, and Ravi Shastri backed both players [7].
 - **Family:** his father, Santosh, is from Thrissur, Kerala, and his mother, Rohini, from Mangalore. He speaks Tamil, Marathi and Hindi [1].
+
+## Controversies
+
+- **Central contract, 2024.** In February 2024 the BCCI left him and Ishan Kishan out of its central contracts, after he missed Mumbai's Ranji quarter-final citing back pain [1][7]. Irfan Pathan questioned the decision, and Ravi Shastri backed both players [7].
+- **Over-rate fines.** As Punjab Kings captain he was fined Rs 12 lakh in IPL 2025 and Rs 24 lakh for a repeat offence in IPL 2026 [9].
 
 ## Sources
 
@@ -181,3 +214,5 @@ All accessed 26 November 2026. "Snippet" means the page refused automated access
 6. News24, "India captain Shreyas Iyer opens up after clinching T20I series win by 3-2 against New Zealand" and "India vs New Zealand: Shreyas Iyer, Rohit Sharma T20I captaincy record"; CricTracker, "'He cannot set the momentum' - Shardul Thakur on Shreyas Iyer's T20I form in New Zealand" and "'He does what he likes' - Ajay Jadeja on Shreyas Iyer's captaincy"; Siasat, "4th T20I: we fell short in our bowling, says Iyer after 87-run loss"; BCCI, "Shreyas Iyer to continue till the end of T20I series", October–November 2026 (snippets). https://news24online.com/sports/india-captain-shreyas-iyer-opens-up-after-clinching-t20i-series-win-by-3-2-against-new-zealand/949326/ and https://news24online.com/sports/india-vs-new-zealand-shreyas-iyer-rohit-sharma-t20i-captaincy-record-2nd-t20i/946343/ and https://crictracker.com/cricket-news/he-cannot-set-the-momentum-shardul-thakur-on-shreyas-iyers-t20i-form-in-new-zealand and https://crictracker.com/cricket-news/he-does-what-he-likes-ajay-jadeja-on-shreyas-iyers-captaincy-in-nz-vs-ind-2026-t20is and https://www.siasat.com/4th-t20i-we-fell-short-in-our-bowling-says-iyer-after-87-run-loss-3567282/amp/ and https://www.bcci.tv/news/article/shreyas-iyer-to-continue-till-the-end-of-t20i-series
 7. Wisden, "Shreyas Iyer, Ishan Kishan lose India central contracts"; ICC, "'You'll conquer once again': Shastri backs Iyer, Kishan", February 2024 (snippets). https://www.wisden.com/cricket-news/shreyas-iyer-ishan-kishan-india-lose-central-contracts and https://www.icc-cricket.com/news/you-ll-conquer-once-again-shastri-backs-iyer-kishan-for-strong-comeback-after-central-contract-snub; Onmanorama, "Irfan Pathan questions BCCI's double standards", 29 February 2024 (snippet) https://www.onmanorama.com/sports/cricket/2024/02/29/irfan-pathan-questions-bccis-double-standards.amp.html
 8. Onmanorama, "India vs New Zealand third ODI washed out as persistent rain reigns supreme", 10 November 2026 (snippet). https://www.onmanorama.com/sports/cricket/2026/11/10/india-vs-new-zealand-3rd-odi-abandoned.html
+9. The Free Press Journal, "Shreyas Iyer fined Rs 24 lakh as Punjab Kings face team-wide reprimand over slow over-rate", 2026; ESPNcricinfo, 2025 (via search results). https://www.freepressjournal.in/sports/ipl-2026-shreyas-iyer-fined-24-lakh-as-punjab-kings-face-team-wide-reprimand-over-slow-over-rate ; https://www.espncricinfo.com/ci/content/story/1483836.html. Accessed 29 December 2026.
+10. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Shreyas Iyer", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Shreyas_Iyer and https://en.wikipedia.org/wiki/Shreyas_Iyer. Measured 2026-12-29.

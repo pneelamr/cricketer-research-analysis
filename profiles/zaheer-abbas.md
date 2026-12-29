@@ -114,6 +114,36 @@ Totals: 597 runs at 49.75 with one hundred and four fifties; 2 wickets for 74; 7
 | Fielding | 5/10 | 34 catches in 78 Tests [2]. |
 | Leadership or influence | 6/10 | 14 Tests as captain; first series win over England; ICC president [3][6]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **42** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **87** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [12]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 6,438 views a month, December 2025 to November 2026 | 45% | 49 | 22.2 |
+| Sustained attention | 6,965 views in the median month since July 2015 | 30% | 50 | 15.1 |
+| Global reach | 11 Wikipedia language editions | 25% | 18 | 4.6 |
+| **Total** |  | 100% |  | **42** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Technique and shot range 9, Versatility across formats and conditions 9, Consistency 8, Big-match impact 8 | 35% | 85 | 29.7 |
+| Career weight | 78 Tests, 62 ODIs | 25% | 84 | 21.1 |
+| Honours | ICC Hall of Fame (50); Wisden Cricketer of the Year (20); Pride of Performance (10); Sitara-i-Imtiaz (10); PCB Hall of Fame (10) | 25% | 100 | 25.0 |
+| Leadership and service | Captained Pakistan in 14 Tests and 13 ODIs; ICC president 2015-16 | 15% | 75 | 11.2 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **87** |
+
+- **Not counted against the player:** the 1977-78 World Series Cricket ban, a contract dispute that the board lifted.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **First batter to score three consecutive ODI hundreds**, v India in 1982–83 [1][3].
@@ -123,6 +153,7 @@ Totals: 597 runs at 49.75 with one hundred and four fifties; 2 wickets for 74; 7
 - **Peak ODI batting rating of 931**, the second-highest of all time as of 2020 [3].
 - **First Pakistan batter to 4,000 and 5,000 Test runs** [3].
 - **Honours:** Pride of Performance 1971; Sitara-e-Imtiaz 2018; ICC Hall of Fame 2020; PCB Hall of Fame 2021 [1].
+- **Also listed** in Wikipedia's award categories: Wisden Cricketer of the Year [12].
 
 ## After playing
 
@@ -130,6 +161,11 @@ Totals: 597 runs at 49.75 with one hundred and four fifties; 2 wickets for 74; 7
 - **ICC president, 2015–16.** The third former Test cricketer in the post after Colin Cowdrey and Clyde Walcott, and the last to hold it before it was abolished in 2016 [1][3].
 - **2026.** In a February 2026 interview with Khaleej Times he criticised the conduct of Indian and Pakistani administrators and players in the feud between the two boards, recalling cricket as a bridge between the countries in his playing days [9].
 - **Autobiography:** *Zed* (1983), with David Foot [1].
+
+## Controversies
+
+- **World Series Cricket, 1977–78.** He was one of five Pakistan players banned after signing for Kerry Packer's competition, with Mushtaq Mohammad, Asif Iqbal, Majid Khan and Imran Khan. They missed the 1978 tour of England; the board then lifted the ban, and they returned for the home series against India later that year [10].
+- **The captaincy revolt, 1982.** According to Dawn he sided with Majid Khan and helped persuade other players to refuse to play under Javed Miandad. The board passed over both and made Imran Khan captain [11].
 
 ## Sources
 
@@ -142,3 +178,6 @@ Totals: 597 runs at 49.75 with one hundred and four fifties; 2 wickets for 74; 7
 7. Cricinfo archive scorecards: 1975 Australia v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC75/AUS_PAK_WC75_ODI3_07JUN1975.html ; Pakistan v West Indies, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC75/PAK_WI_WC75_ODI8_11JUN1975.html ; Pakistan v Sri Lanka, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC75/PAK_SL_WC75_ODI12_14JUN1975.html ; 1979 Canada v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/CAN_PAK_WC79_ODI4_09JUN1979.html ; Pakistan v Australia, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/PAK_AUS_WC79_ODI7_13-14JUN1979.html ; England v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/ENG_PAK_WC79_ODI12_16JUN1979.html ; semi-final, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/WI_PAK_WC79_ODI-SEMI2_20JUN1979.html ; 1983 Pakistan v Sri Lanka, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_SL_WC83_ODI2_09JUN1983.html ; New Zealand v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/NZ_PAK_WC83_ODI6_11-12JUN1983.html ; Pakistan v England, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_ENG_WC83_ODI9_13JUN1983.html ; Pakistan v Sri Lanka, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_SL_WC83_ODI15_16JUN1983.html ; Pakistan v England, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_ENG_WC83_ODI17_18JUN1983.html ; Pakistan v New Zealand, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_NZ_WC83_ODI22_20JUN1983.html ; semi-final, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/PAK_WI_WC83_ODI-SEMI2_22JUN1983.html. Accessed 3 December 2026.
 8. Imran Khan dossier in this set, profiles/imran-khan.md, from the same scorecards.
 9. Khaleej Times, "'Heartbreaking': Zaheer Abbas on ugly feud between India and Pakistan cricket", 4 February 2026 (via search results). https://www.khaleejtimes.com/cricket/heartbreaking-zaheer-abbas-on-ugly-feud-between-india-and-pakistan-cricket. Accessed 3 December 2026.
+10. Dawn, "After the 17-year-itch: The historic 1978 Indo-Pak cricket series"; ESPNcricinfo, "A Packer timeline" (via search results). https://www.dawn.com/news/1222441 ; https://www.espncricinfo.com/story/a-packer-timeline-233643. Accessed 29 December 2026.
+11. Dawn, on the 1981–82 captaincy revolt; The Press (Papers Past), 2 March 1982 (via search results). https://www.dawn.com/news/990996 ; https://dynamic-rsnz.natlib.govt.nz/newspapers/CHP19820302.2.117. Accessed 29 December 2026.
+12. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Zaheer Abbas", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Zaheer_Abbas and https://en.wikipedia.org/wiki/Zaheer_Abbas. Measured 2026-12-29.

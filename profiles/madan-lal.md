@@ -107,12 +107,42 @@ Totals: 1 + 3 + 2 + 1 + 3 + 4 + 0 + 3 = 17 wickets; 34 + 27 + 69 + 47 + 42 + 20 
 | Durability and workload | 7/10 | 625 first-class wickets across more than 20 domestic seasons [1]. |
 | Domestic all-round value | 8/10 | 10,204 first-class runs and 625 wickets [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **40** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **58** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [10]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 4,580 views a month, December 2025 to November 2026 | 45% | 45 | 20.5 |
+| Sustained attention | 5,165 views in the median month since July 2015 | 30% | 47 | 14.1 |
+| Global reach | 13 Wikipedia language editions | 25% | 22 | 5.4 |
+| **Total** |  | 100% |  | **40** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Big-match impact 9, Domestic all-round value 8, Control and economy 7, Durability and workload 7 | 35% | 78 | 27.1 |
+| Career weight | 39 Tests, 67 ODIs | 25% | 78 | 19.5 |
+| Honours | Arjuna Award (5); winner's squad, 1983 World Cup (10) | 25% | 15 | 3.8 |
+| Leadership and service | India coach 1996-97; national selector | 15% | 50 | 7.5 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **58** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Played in India's first ODI**, Headingley, 13 July 1974 [1][2].
 - **Bowled the first ball of the first World Cup**, to Dennis Amiss, Lord's, 1975, according to Wikipedia [1].
 - **17 wickets at the 1983 World Cup**, joint second-most in the tournament [4][7].
 - **Titles:** 1983 World Cup, 1984 Asia Cup, 1985 World Championship of Cricket [1].
+- **Also listed** in Wikipedia's award categories: the Arjuna Award [10].
 
 ## After playing
 
@@ -127,6 +157,10 @@ Totals: 1 + 3 + 2 + 1 + 3 + 4 + 0 + 3 = 17 wickets; 34 + 27 + 69 + 47 + 42 + 20 
 - **Politics:** in March 2009 the Indian National Congress named him its candidate for a Hamirpur (Himachal Pradesh) parliamentary by-election against Anurag Thakur, according to Wikipedia [1].
 - **Film:** the singer and actor Harrdy Sandhu played him in the 2021 film *83* [1].
 
+## Controversies
+
+No notable controversy, sanction or disciplinary case was found, either in the sources used for this dossier or in a web search on 29 December 2026.
+
 ## Sources
 
 1. Wikipedia, "Madan Lal" (infobox source: ESPNcricinfo, 4 August 2014). https://en.wikipedia.org/wiki/Madan_Lal. Accessed 27 November 2026.
@@ -138,3 +172,4 @@ Totals: 1 + 3 + 2 + 1 + 3 + 4 + 0 + 3 = 17 wickets; 34 + 27 + 69 + 47 + 42 + 20 
 7. Wikipedia, "1983 Cricket World Cup" (statistics section). https://en.wikipedia.org/wiki/1983_Cricket_World_Cup. Accessed 27 November 2026.
 8. Scroll.in, "Pause, rewind, play: When Viv Richards hit the ball in the air in 1983 and Kapil Dev ran back". https://scroll.in/field/965624/pause-rewind-play-when-viv-richards-hit-the-ball-in-the-air-in-1983-and-kapil-dev-ran-back. Accessed 27 November 2026.
 9. ESPNcricinfo, "Chetan Sharma, Abey Kuruvilla, Debasis Mohanty appointed to India's selection panel", December 2020 (https://espncricinfo.com/story/chetan-sharma-abey-kuruvilla-debasis-mohanty-appointed-to-india-s-selection-panel-1245087), and "Malhotra, Paranjape and Naik make up the BCCI's new Cricket Advisory Committee" (https://content-usa.cricinfo.com/story/malhotra-paranjape-and-naik-make-up-the-bcci-s-new-cricket-advisory-committee-1347373); both via search results. Accessed 27 November 2026.
+10. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Madan Lal", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Madan_Lal and https://en.wikipedia.org/wiki/Madan_Lal. Measured 2026-12-29.

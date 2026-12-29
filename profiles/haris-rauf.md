@@ -46,9 +46,9 @@ Notes on the table:
 - **Test debut, December 2022**, against England at Rawalpindi [1].
 - **First international five-for, 22 August 2023:** 5 for 18 against Afghanistan [1].
 - **2023 World Cup.** 16 wickets in nine matches (see below) [2].
-- **Contract terminated, February 2024.** The PCB ended his central contract after he did not join the Test tour of Australia (see Off-field) [4].
+- **Contract terminated, February 2024.** The PCB ended his central contract after he did not join the Test tour of Australia (see Controversies) [4].
 - **Australia, November 2024.** 10 wickets in three ODIs, including 5 for 29 at Adelaide, as Pakistan won the series 2–1. He was player of the series [1].
-- **2025.** Nine wickets at the Asia Cup, best 3 for 22 against Sri Lanka. In November he was player of the series against Sri Lanka, with nine wickets in a 3–0 win [1]. The ICC suspended him for two ODIs over his conduct at the Asia Cup (see Off-field) [5].
+- **2025.** Nine wickets at the Asia Cup, best 3 for 22 against Sri Lanka. In November he was player of the series against Sri Lanka, with nine wickets in a 3–0 win [1]. The ICC suspended him for two ODIs over his conduct at the Asia Cup (see Controversies) [5].
 - **October 2026.** He made 7 not out off 19 balls in an unbeaten last-wicket stand of 89 with Shadab Khan, which beat England by one wicket at Lahore [3].
 
 ## Pakistan's World Cups, 2007–2023
@@ -102,6 +102,35 @@ Totals: 16 wickets at 33.31, economy 6.75, best 3/43; 53 runs; 1 catch [2].
 | Big-match impact | 6/10 | 10 wickets in Australia, 2024; 16 at the 2023 World Cup [1][2]. |
 | Batting and fielding contribution | 3/10 | Batting averages under 9; 41 international catches [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **40** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **37** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [8]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 5,683 views a month, December 2025 to November 2026 | 45% | 48 | 21.6 |
+| Sustained attention | 6,382 views in the median month since July 2015 | 30% | 49 | 14.8 |
+| Global reach | 9 Wikipedia language editions | 25% | 15 | 3.8 |
+| **Total** |  | 100% |  | **40** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Pace 9, Wicket-taking threat 8, Durability and workload 6, Big-match impact 6 | 35% | 72 | 25.4 |
+| Career weight | 1 Test, 59 ODIs, 94 T20Is | 25% | 73 | 18.3 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | Two-match ICC suspension after the 2025 Asia Cup (-6); ICC fine, October 2026 (-1) | deduction | - | -7 |
+| **Total** |  | 100% |  | **37** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **First Pakistani to take a BBL hat-trick**, 8 January 2020 [1].
@@ -115,11 +144,12 @@ Totals: 16 wickets at 33.31, economy 6.75, best 3/43; 53 runs; 1 catch [2].
 - **T20Is:** no T20I since the 2025 Asia Cup final, according to the infobox [1].
 - **Leagues:** Lahore Qalandars [1].
 
-## Off-field and context
+## Controversies
 
 - **Central contract terminated, 15 February 2024.** The PCB ended his contract with effect from 1 December 2023 and refused him permission to play in foreign leagues until 30 June 2024. He had not joined the three-Test tour of Australia, citing workload and fitness, and had played for Melbourne Stars instead. The board said he gave no medical report and found his explanations unsatisfactory [4].
 - **Florida, June 2024.** After Pakistan went out of the T20 World Cup, a video showed him confronting a fan while walking with his wife. He said he would not "hesitate to respond" when it came to his family [6].
 - **ICC suspension, November 2025.** He was found guilty of bringing the game into disrepute (Article 2.21) over two incidents during the Asia Cup matches against India. These included gestures towards Indian fans signalling "6-0" and depicting aircraft being shot down. He was fined 30% of his match fee, and his four demerit points brought a two-match suspension, so he missed the ODIs against South Africa on 4 and 6 November 2025. Reports differ on the dates of the incidents [5].
+- **ICC fine, October 2026.** He was fined 20% of his match fee and given a demerit point for conduct contrary to the spirit of the game in the ODI against England at Lahore. It was his third offence in 24 months and took him to five demerit points [7].
 
 ## Sources
 
@@ -129,3 +159,5 @@ Totals: 16 wickets at 33.31, economy 6.75, best 3/43; 53 runs; 1 catch [2].
 4. Al Jazeera, "Pakistan Cricket Board terminates bowler Haris Rauf's contract", 15 February 2024; ESPNcricinfo; Dawn (via search results). https://www.aljazeera.com/sports/2024/2/15/pakistan-cricket-board-terminate-bowler-haris-raufs-contract ; https://www.cricinfo.com/story/haris-rauf-central-contract-terminated-by-pcb-for-not-committing-to-australia-tour-1421275 ; https://www.dawn.com/news/1814448. Accessed 25 December 2026.
 5. Dawn, November 2025; Khaleej Times, "Asia Cup controversy: Haris Rauf gets 2-match suspension, Suryakumar fined"; Geo News (via search results). https://www.dawn.com/news/1953126 ; https://www.khaleejtimes.com/cricket/pakistans-rauf-given-two-match-ban-others-sanctioned-for-asia-cup-behaviour ; https://www.geo.tv/latest/632109-haris-rauf-handed-two-match-suspension-for-breaching-icc-code-of-conduct. Accessed 25 December 2026.
 6. Geo News, "'Won't hesitate to respond when it comes to family,' Haris Rauf on viral video", June 2024; Wisden (via search results). https://www.geo.tv/latest/549942-wont-hesitate-to-respond-when-it-comes-to-family-haris-rauf-on-viral-video ; https://www.wisden.com/cricket-news/watch-haris-rauf-charges-at-fan-during-bitter-argument-usa. Accessed 25 December 2026.
+7. Al Jazeera, "Pakistan's Rauf sanctioned for conduct contrary to 'spirit' of cricket", 28 October 2026 (via search results). https://www.aljazeera.com/sports/2026/10/28/haris-rauf-sanctioned-england-penalised-for-slow-over-rate-in-odi-thriller-pakistan. Accessed 29 December 2026.
+8. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Haris Rauf", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Haris_Rauf and https://en.wikipedia.org/wiki/Haris_Rauf. Measured 2026-12-29.

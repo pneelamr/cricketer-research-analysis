@@ -88,6 +88,35 @@ Totals: 26 runs at 13.00; 1 wicket for 79 runs in 19 overs [3].
 | Durability | 6/10 | 104 first-class matches [1]. |
 | Leadership | 4/10 | Head of a PCB High Performance Centre [4]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **10** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **25** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [5]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 233 views a month, December 2025 to November 2026 | 45% | 11 | 4.9 |
+| Sustained attention | 191 views in the median month since July 2015 | 30% | 9 | 2.6 |
+| Global reach | 6 Wikipedia language editions | 25% | 10 | 2.5 |
+| **Total** |  | 100% |  | **10** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Durability 6, Batting 3, Bowling 3, Match impact and balance 3 | 35% | 38 | 13.1 |
+| Career weight | 3 ODIs | 25% | 22 | 5.4 |
+| Honours | winner's squad, 1992 World Cup (10) | 25% | 10 | 2.5 |
+| Leadership and service | Head of a PCB High Performance Centre | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **25** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **1992 World Cup winner** [1].
@@ -97,9 +126,14 @@ Totals: 26 runs at 13.00; 1 wicket for 79 runs in 19 overs [3].
 
 - **PCB High Performance Centre.** In March 2022 the PCB appointed him head of its High Performance Centre in Multan, with Shahid Mahboob, a member of the 1983 squad, given Karachi [4]. His status after that was not confirmed from a reachable source.
 
+## Controversies
+
+No notable controversy, sanction or disciplinary case was found, either in the sources used for this dossier or in a web search on 29 December 2026.
+
 ## Sources
 
 1. Wikipedia, "Wasim Haider". https://en.wikipedia.org/wiki/Wasim_Haider. Accessed 3 December 2026.
 2. cricketweb.net StatsSpider, Wasim Haider. https://www.cricketweb.net/statsspider/player/498276.php. Accessed 3 December 2026.
 3. Cricinfo archive scorecards, 1992 World Cup: Pakistan v West Indies, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC92/LEAGUE/PAK_WI_WC92_ODI4_23FEB1992.html ; Pakistan v England, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC92/LEAGUE/PAK_ENG_WC92_ODI13_01MAR1992.html ; India v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC92/LEAGUE/IND_PAK_WC92_ODI16_04MAR1992.html. Accessed 3 December 2026.
 4. Cricket Pakistan, "PCB appoints head of high performance centres"; CricExec, "PCB: Shahid Mahboob and Wasim Haider appointed heads of high performance centres" (via search results). https://cricketpakistan.com.pk/en/news/detail/pcb-appoints-head-of-high-performance-centres ; https://cricexec.com/pcb-shahid-mahboob-and-wasim-haider-appointed-heads-of-high-performance-centres. Accessed 3 December 2026.
+5. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Wasim Haider", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Wasim_Haider and https://en.wikipedia.org/wiki/Wasim_Haider. Measured 2026-12-29.

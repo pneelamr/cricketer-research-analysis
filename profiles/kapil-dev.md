@@ -126,6 +126,36 @@ Totals: 6 + 2 + 40 + 36 + 175 + 28 + 1 + 15 = 303 runs; 0 + 1 + 5 + 1 + 1 + 0 + 
 | Durability | 10/10 | 131 Tests across 16 years without missing one through injury; his only absence was a selection decision [10]. |
 | Leadership | 7/10 | Won the 1983 World Cup and 39 of 74 ODIs, but won only 4 of 34 Tests [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **65** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **95** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [19]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 29,448 views a month, December 2025 to November 2026 | 45% | 67 | 30.2 |
+| Sustained attention | 45,200 views in the median month since July 2015 | 30% | 72 | 21.6 |
+| Global reach | 32 Wikipedia language editions | 25% | 53 | 13.3 |
+| **Total** |  | 100% |  | **65** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Durability 10, Match impact and balance 9, Bowling 8, Versatility 8 | 35% | 88 | 30.6 |
+| Career weight | 131 Tests, 225 ODIs | 25% | 97 | 24.2 |
+| Honours | ICC Hall of Fame (50); Wisden national Cricketer of the Century (50); Wisden Leading Cricketer in the World (25); Wisden Cricketer of the Year (20); Padma Bhushan (20); Padma Shri (10); Arjuna Award (5); winner's squad, 1983 World Cup (10); 190 in all, capped at 100 | 25% | 100 | 25.0 |
+| Leadership and service | India captain 1982-1987; won the 1983 World Cup; India coach | 15% | 100 | 15.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **95** |
+
+- **Not counted against the player:** the BCCI's 1989 ban over exhibition matches, which was lifted.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Most Test wickets in the world**, 1994 to 2000: he passed Hadlee's 431 on 8 February 1994 and finished on 434. Courtney Walsh overtook him in March 2000 [5][6].
@@ -136,6 +166,7 @@ Totals: 6 + 2 + 40 + 36 + 175 + 28 + 1 + 15 = 303 runs; 0 + 1 + 5 + 1 + 1 + 0 + 
 - **Ninth-wicket record:** 126* with Kirmani in 1983, the ODI record for 27 years [1].
 - **World Cup winning captain, 1983**, India's first [1].
 - **Awards:** Arjuna Award (1979–80), Padma Shri (1982), Padma Bhushan (1991), Wisden Cricketer of the Year (1983), Wisden Indian Cricketer of the Century (2002), ICC Cricket Hall of Fame (2010) [1].
+- **Also listed** in Wikipedia's award categories: Wisden's Leading Cricketer in the World (from its retrospective list) [19].
 
 ## After playing
 
@@ -148,9 +179,15 @@ Totals: 6 + 2 + 40 + 36 + 175 + 28 + 1 + 15 = 303 runs; 0 + 1 + 5 + 1 + 1 + 0 + 
 
 ## Off-field and context
 
-- **The 1984 omission.** His exclusion from the Calcutta Test prompted crowd banners reading "No Kapil, No Test". Gavaskar, then captain, was widely blamed; he has denied proposing the drop while accepting collective responsibility as a member of the selection meeting [10].
 - **Health:** he had a heart attack on 23 October 2020 and underwent emergency angioplasty [1].
 - **Personal:** married Romi Bhatia in 1980; they have a daughter, Amiya Dev [1].
+
+## Controversies
+
+- **The 1984 omission.** His exclusion from the Calcutta Test prompted crowd banners reading "No Kapil, No Test". Gavaskar, then captain, was widely blamed; he has denied proposing the drop while accepting collective responsibility as a member of the selection meeting [10].
+- **BCCI ban, 1989.** After the West Indies tour, six India players were banned for playing exhibition matches in North America against the board's wishes; he was among those banned. A challenge went to the Supreme Court, and the BCCI lifted the ban unconditionally. Sources give its length variously as one year and six [18].
+- **Match-fixing allegation, 2000.** Manoj Prabhakar alleged that Kapil had asked him to underperform in 1994. The CBI found "no credible evidence" against Kapil, and a BCCI inquiry reached the same conclusion [1].
+- **Indian Cricket League, 2007.** After he became head of the unsanctioned league, the BCCI stopped his pension and removed him from the National Cricket Academy. He left the ICL in July 2012 [1].
 
 ## Sources
 
@@ -171,3 +208,5 @@ Totals: 6 + 2 + 40 + 36 + 175 + 28 + 1 + 15 = 303 runs; 0 + 1 + 5 + 1 + 1 + 0 + 
 15. Mykhel, Kapil Dev profile (https://www.mykhel.com/cricket/players/kapil-dev-o111/), and cricket.com career stats (https://www.cricket.com/players/kapil-dev-1682/career-stats), both via search results. Accessed 27 November 2026.
 16. Telangana Today, Kapil Dev topic page, 2026 coverage. https://telanganatoday.com/tag/kapil-dev. Accessed 27 November 2026.
 17. Zee News, "Why Kapil Dev's historic innings vs Zimbabwe in 1983 World Cup was not recorded". https://zeenews.india.com/cricket/why-kapil-devs-historic-innings-vs-zimbabwe-in-1983-world-cup-was-not-recorded-2623181. Accessed 27 November 2026.
+18. The Asian Age, "Cricket & courts: coming full circle"; CricketThrills, on the 1989 ban (via search results). https://www.asianage.com/columnists/cricket-courts-coming-full-circle-267 ; https://cricketthrills.com/?p=6478. Accessed 29 December 2026.
+19. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Kapil Dev", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Kapil_Dev and https://en.wikipedia.org/wiki/Kapil_Dev. Measured 2026-12-29.

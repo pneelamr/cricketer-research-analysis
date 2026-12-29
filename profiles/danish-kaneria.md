@@ -14,7 +14,7 @@ Taking this as **Danish Kaneria**, the Karachi leg-spinner whose 261 wickets in 
   - Test: 29 November 2000 v England at Faisalabad, aged 19 [1][2].
   - ODI: 31 October 2001 v Zimbabwe at Sharjah [1][2].
   - He played no T20Is [1].
-- **Status:** retired; banned for life by the England and Wales Cricket Board in 2012 (see Off-field). Last ODI 21 March 2007 v Zimbabwe at Kingston, at the World Cup; last Test 29 July–1 August 2010 v England at Trent Bridge [1][2].
+- **Status:** retired; banned for life by the England and Wales Cricket Board in 2012 (see Controversies). Last ODI 21 March 2007 v Zimbabwe at Kingston, at the World Cup; last Test 29 July–1 August 2010 v England at Trent Bridge [1][2].
 - **Stats as of:** final career figures from cricketweb.net, which holds his complete international record, matching the Wikipedia infobox (CricketArchive, 21 February 2014) [1][2]. Retrieved 25 December 2026.
 
 ## Career statistics
@@ -99,6 +99,35 @@ Totals: 3 wickets at 31.00, economy 7.15; 6 runs, unbeaten twice [4].
 | Big-match impact | 5/10 | Match-winning hauls against Bangladesh, South Africa and Sri Lanka; little impact at the 2007 World Cup [1][4]. |
 | Batting and fielding contribution | 2/10 | Test average 7.05; 20 international catches [2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **42** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **3** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [7]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 5,881 views a month, December 2025 to November 2026 | 45% | 48 | 21.8 |
+| Sustained attention | 7,651 views in the median month since July 2015 | 30% | 51 | 15.4 |
+| Global reach | 12 Wikipedia language editions | 25% | 20 | 5.0 |
+| **Total** |  | 100% |  | **42** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Wicket-taking threat 7, Variation and skill range 7, Durability and workload 7, Control and economy 6 | 35% | 68 | 23.6 |
+| Career weight | 61 Tests, 18 ODIs | 25% | 77 | 19.3 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | Life ban by the ECB for spot-fixing, 2012, appeal dismissed; he admitted his part in 2018 (-40) | deduction | - | -40 |
+| **Total** |  | 100% |  | **3** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Most Test wickets by a Pakistan spinner:** 261, still the record; Yasir Shah and Abdul Qadir are next [1][3].
@@ -112,12 +141,13 @@ Totals: 3 wickets at 31.00, economy 7.15; 6 runs, unbeaten twice [4].
 - **Court petition.** The Sindh High Court rejected his appeal to be allowed to play again in January 2022 [6].
 - **Commentary.** He comments regularly on Pakistan cricket and wider matters, often in Indian media; in August 2025, for example, he criticised Shahid Afridi over remarks about the Pahalgam attack [6].
 
-## Off-field and context
+## Controversies
 
 - **Essex inquiry, 2010.** In May 2010 he was drawn into a police inquiry into "match irregularities" in a September 2009 Pro40 match; in September 2010 the police closed the inquiry and he was cleared [1].
 - **Westfield trial, 2012.** At the trial of Mervyn Westfield in February 2012 he was named as the man who had approached Westfield with the spot-fixing proposal [1].
 - **Life ban.** An ECB disciplinary panel found him guilty in June 2012 and banned him from cricket in England and Wales for life; the PCB agreed to apply the ban. His appeal was dismissed in 2013, the ECB noting he had "neither made any admission of guilt nor expressed any remorse" [1].
 - **Admission, October 2018.** After years of denial he admitted his involvement in the 2009 scandal [1].
+- **Discrimination claims, 2019.** Shoaib Akhtar said some teammates had treated Kaneria unfairly because he was Hindu. Kaneria agreed; Inzamam-ul-Haq and Mohammad Yousuf disputed it (see After playing) [5].
 
 ## Sources
 
@@ -127,3 +157,4 @@ Totals: 3 wickets at 31.00, economy 7.15; 6 runs, unbeaten twice [4].
 4. cricketweb.net StatsSpider scorecards of Pakistan's 2007 World Cup matches. https://www.cricketweb.net/statsspider/oneday/2531.php ; https://www.cricketweb.net/statsspider/oneday/2547.php. Accessed 25 December 2026.
 5. Express Tribune, "Kaneria discriminated against for religion: Akhtar"; The Quint, "Comments on Kaneria taken completely out of context: Shoaib Akhtar", December 2019 (via search results). https://tribune.com.pk/story/2125516/kaneria-discriminated-religion-akhtar ; https://www.thequint.com/sports/cricket/comments-on-kaneria-taken-completely-out-of-context-shoaib-akhtar. Accessed 25 December 2026.
 6. ProPakistani, "Sindh High Court rejects Danish Kaneria's appeal to play cricket again", January 2022; ThePrint, Danish Kaneria topic page (August 2025 item) (via search results). https://propakistani.pk/2022/01/12/sindh-high-court-rejects-danish-kanerias-appeal-to-play-cricket-again/ ; https://theprint.in/tag/danish-kaneria. Accessed 25 December 2026.
+7. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Danish Kaneria", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Danish_Kaneria and https://en.wikipedia.org/wiki/Danish_Kaneria. Measured 2026-12-29.

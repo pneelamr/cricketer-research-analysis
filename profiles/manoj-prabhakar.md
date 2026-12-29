@@ -98,6 +98,35 @@ Total wickets: 12 + 3 = 15 [6]. The 1992 line matches the Cricinfo archive's tou
 | Durability | 7/10 | 169 internationals carrying a double workload [2]. |
 | Big-match impact | 7/10 | India's leading wicket-taker at the 1992 World Cup [7]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **44** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **20** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [10]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 8,540 views a month, December 2025 to November 2026 | 45% | 53 | 23.7 |
+| Sustained attention | 10,428 views in the median month since July 2015 | 30% | 55 | 16.5 |
+| Global reach | 10 Wikipedia language editions | 25% | 17 | 4.2 |
+| **Total** |  | 100% |  | **44** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Match impact and balance 7, Durability 7, Big-match impact 7, Batting 6 | 35% | 68 | 23.6 |
+| Career weight | 39 Tests, 130 ODIs | 25% | 83 | 20.9 |
+| Honours | Arjuna Award (5) | 25% | 5 | 1.2 |
+| Leadership and service | Afghanistan bowling coach; Nepal head coach | 15% | 25 | 3.8 |
+| Conduct | Five-year BCCI ban after the CBI match-fixing report, 2000 (-30) | deduction | - | -30 |
+| **Total** |  | 100% |  | **20** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Most matches opening both batting and bowling:** 20 Tests and 45 ODIs, the most in each format [1].
@@ -113,10 +142,14 @@ Total wickets: 12 + 3 = 15 [6]. The 1992 line matches the Cricinfo archive's tou
 
 ## Off-field and context
 
+- **Film:** he is portrayed in *Azhar* (2016) and told The Times of India he was unhappy with the portrayal [1].
+
+## Controversies
+
 - **1994 allegation:** he alleged that a team-mate had offered him Rs 25 lakh to underperform, later naming Kapil Dev; Kapil denied it, and the CBI said it found no credible evidence against Kapil [1].
+- **Kanpur, 1994.** His slow 102 not out in a lost chase against West Indies was widely criticised [1].
 - **Tehelka:** he took part in the magazine Tehelka's match-fixing investigation, secretly recording conversations with other cricketers [1].
 - **2000 ban:** in its penalties of 5 December 2000, after the CBI report, the BCCI gave him a five-year ban [8]. Sources differ on whether it barred him from playing or from holding a post in Indian cricket; he had already retired [8][9].
-- **Film:** he is portrayed in *Azhar* (2016) and told The Times of India he was unhappy with the portrayal [1].
 
 ## Sources
 
@@ -129,3 +162,4 @@ Total wickets: 12 + 3 = 15 [6]. The 1992 line matches the Cricinfo archive's tou
 7. Cricinfo archive, "1991/92 World Cup: India averages". https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC92/AVS/WC92_AVS_IND.html. Accessed 2 December 2026.
 8. Rajya Sabha, answer to question 191, 22 December 2000, and Irish Times, "Indians hand Azharuddin a life ban", December 2000 (via search results). https://rsdebate.nic.in/bitstream/123456789/9455/1/PQ_191_22122000_S481_p1_p10.pdf ; https://www.irishtimes.com/sport/indians-hand-azharuddin-a-life-ban-1.1119751. Accessed 2 December 2026.
 9. ESPNcricinfo, BCCI disciplinary decisions, December 2000 (via search results). https://www.espncricinfo.com/ci/content/story/86063.html. Accessed 2 December 2026.
+10. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Manoj Prabhakar", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Manoj_Prabhakar and https://en.wikipedia.org/wiki/Manoj_Prabhakar. Measured 2026-12-29.

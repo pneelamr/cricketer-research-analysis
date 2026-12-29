@@ -123,6 +123,35 @@ Across both: 303 runs at 43.29 in 11 matches, with 19 catches and 1 stumping [4]
 | Fitness and durability | 6/10 | International cricket across 16 years, though often out of the side [1]. |
 | Leadership and tactical input | 8/10 | Champions Trophy 2017; No. 1 in T20Is; PSL title 2019; Under-19 World Cup 2006 [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **42** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **59** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [9]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 5,741 views a month, December 2025 to November 2026 | 45% | 48 | 21.6 |
+| Sustained attention | 7,488 views in the median month since July 2015 | 30% | 51 | 15.3 |
+| Global reach | 13 Wikipedia language editions | 25% | 22 | 5.4 |
+| **Total** |  | 100% |  | **42** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Glovework 7, Keeping to spin 7, Keeping to pace 7, Batting 6 | 35% | 68 | 23.6 |
+| Career weight | 54 Tests, 117 ODIs, 61 T20Is | 25% | 87 | 21.7 |
+| Honours | Sitara-i-Imtiaz (10); winner's squad, 2017 Champions Trophy (10) | 25% | 20 | 5.0 |
+| Leadership and service | Captained Pakistan in 100 internationals; won the 2017 Champions Trophy; Test head coach since April 2026 | 15% | 100 | 15.0 |
+| Conduct | Four-match ICC ban for a racial remark, 2019 (-6) | deduction | - | -6 |
+| **Total** |  | 100% |  | **59** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Champions Trophy winner as captain**, 2017 [1].
@@ -140,9 +169,13 @@ Across both: 303 runs at 43.29 in 11 matches, with 19 catches and 1 stumping [4]
 
 ## Off-field and context
 
+- **PCB Spirit of Cricket award**, 2018 [1].
+
+## Controversies
+
 - **Phehlukwayo, January 2019.** In the second ODI against South Africa, stump microphones picked up a racial remark he made towards Andile Phehlukwayo. The ICC suspended him for four matches, and Shoaib Malik captained in his place. The PCB confirmed him as World Cup captain in February [1].
 - **Selection, 2015.** He was left out of the T20 series after the Sri Lanka Test, a decision Wikipedia says shocked many fans [1].
-- **PCB Spirit of Cricket award**, 2018 [1].
+- **PSL role blocked, 2026.** The PCB stopped him and Wahab Riaz from working with Quetta Gladiators under its rules on board employees, while Misbah-ul-Haq kept a similar role elsewhere [8].
 
 ## Sources
 
@@ -153,3 +186,5 @@ Across both: 303 runs at 43.29 in 11 matches, with 19 catches and 1 stumping [4]
 5. cricketweb.net StatsSpider, Sarfraz Ahmed (records to 2015). https://www.cricketweb.net/statsspider/player/999885.php. Accessed 25 December 2026.
 6. ICC, "Sarfaraz Ahmed calls Karachi ton his best"; Dawn, "Sarfraz revels in 'special' Test-saving century", January 2023 (via search results). https://www.icc-cricket.com/news/sarfaraz-ahmed-calls-karachi-ton-his-best ; https://dawn.com/news/1730347. Accessed 25 December 2026.
 7. Outlook India, "PCB Hands Former Captain Sarfaraz Ahmed Full Charge Of Pakistan Shaheens, Along With U-19 Setup", November 2025; ESPNcricinfo, report on the Under-19 Asia Cup final; ThePrint (via search results). https://www.outlookindia.com/sports/cricket/pcb-appoint-sarfaraz-ahmed-pakistan-shaheens-under-19-team-director ; https://africa.espn.com/cricket/story/_/id/47397327/mentor-sarfaraz-ahmed-pakistan-u-19s-asia-cup-win-vs-india-celebrate-decorum. Accessed 25 December 2026.
+8. Yahoo Sports, "PCB, PSL under fire after ex-Pakistan captain Misbah ul Haq's role comes to light", 2026 (via search results). https://sports.yahoo.com/articles/pcb-psl-under-fire-ex-050000394.html. Accessed 29 December 2026.
+9. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Sarfaraz Ahmed", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Sarfaraz_Ahmed and https://en.wikipedia.org/wiki/Sarfaraz_Ahmed. Measured 2026-12-29.

@@ -97,6 +97,35 @@ Total: 144 runs at 28.80 (55 + 44 + 5 + 20 + 20), and 1 catch [1][7].
 | Fielding | 5/10 | 21 international catches [2]. |
 | Leadership or influence | 3/10 | No captaincy role recorded. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **37** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **36** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [10]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 4,335 views a month, December 2025 to November 2026 | 45% | 45 | 20.2 |
+| Sustained attention | 5,327 views in the median month since July 2015 | 30% | 47 | 14.2 |
+| Global reach | 7 Wikipedia language editions | 25% | 12 | 2.9 |
+| **Total** |  | 100% |  | **37** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Technique and shot range 6, Consistency 6, Big-match impact 6, Versatility across formats 5 | 35% | 58 | 20.1 |
+| Career weight | 19 Tests, 24 ODIs | 25% | 65 | 16.2 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **36** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Wicket with first ball in ODIs**, v West Indies, Singapore, 5 September 1999, the first Indian to do so [1].
@@ -109,6 +138,10 @@ Total: 144 runs at 28.80 (55 + 44 + 5 + 20 + 20), and 1 catch [1][7].
 - **Commentary:** a commentator for Star Sports Tamil; in 2026 he was quoted on IPL team selections [1][9].
 - **Business:** invested in a karaoke studio, Swaraas, in 2019 [1].
 
+## Controversies
+
+No notable controversy, sanction or disciplinary case was found, either in the sources used for this dossier or in a web search on 29 December 2026.
+
 ## Sources
 
 1. Wikipedia, "Sadagoppan Ramesh". https://en.wikipedia.org/wiki/Sadagoppan_Ramesh. Accessed 2 December 2026.
@@ -120,3 +153,4 @@ Total: 144 runs at 28.80 (55 + 44 + 5 + 20 + 20), and 1 catch [1][7].
 7. Cricinfo archive scorecards of India's matches at the 1999 World Cup, for example India v Zimbabwe, Leicester: https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC99/SCORECARDS/GROUP-A/IND_ZIM_WC99_ODI8_19MAY1999.html ; India v Sri Lanka, Taunton: https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC99/SCORECARDS/GROUP-A/IND_SL_WC99_ODI21_26MAY1999.html. Accessed 2 December 2026.
 8. Sportskeeda, "Sadagoppan Ramesh: a baffling end to a promising career" (via search results). https://www.sportskeeda.com/cricket/sadagoppan-ramesh-a-baffling-end-promising-career. Accessed 2 December 2026.
 9. CricTracker, "IPL 2026: 'They're trusting he'll win 2–3 matches single-handedly': Sadagoppan Ramesh questions SRH gamble" (via search results). https://www.crictracker.com/cricket-players/sadagoppan-ramesh. Accessed 2 December 2026.
+10. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Sadagoppan Ramesh", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Sadagoppan_Ramesh and https://en.wikipedia.org/wiki/Sadagoppan_Ramesh. Measured 2026-12-29.

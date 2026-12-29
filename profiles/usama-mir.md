@@ -90,6 +90,35 @@ Totals: 4 wickets at 62.00, economy 7.09; 0 runs; 5 catches [2].
 | Durability and workload | 5/10 | 192 T20 matches [1]. |
 | Batting and fielding contribution | 4/10 | 77* in first-class cricket; 5 catches at the 2023 World Cup [1][2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **20** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **29** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [4]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 850 views a month, December 2025 to November 2026 | 45% | 26 | 11.6 |
+| Sustained attention | 447 views in the median month since July 2015 | 30% | 18 | 5.5 |
+| Global reach | 7 Wikipedia language editions | 25% | 12 | 2.9 |
+| **Total** |  | 100% |  | **20** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Franchise T20 value 7, Wicket-taking threat 5, Durability and workload 5, Versatility across formats and conditions 4 | 35% | 52 | 18.4 |
+| Career weight | 12 ODIs, 5 T20Is | 25% | 43 | 10.7 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **29** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **First concussion substitute in World Cup history**, October 2023 [1].
@@ -101,11 +130,13 @@ Totals: 4 wickets at 62.00, economy 7.09; 0 runs; 5 catches [2].
 - **2026:** Lahore Qalandars in the PSL and Worcestershire in county cricket [1].
 - **International:** no match since January 2024 [1].
 
-## Off-field and context
+## Controversies
 
-- No sanctions are recorded in the sources consulted.
+- **Withheld permission, May 2024.** The PCB refused him clearance to play for Worcestershire in the T20 Blast because he had used his quota of overseas leagues, and the county cancelled his contract. He said selectors had assured him it would be granted [3].
 
 ## Sources
 
 1. Wikipedia, "Usama Mir" (infobox cites ESPNcricinfo, 27 September 2026; page last edited 6 December 2026). https://en.wikipedia.org/wiki/Usama_Mir. Accessed 25 December 2026.
 2. ESPN scorecards of Pakistan's 2023 World Cup matches. https://www.espn.com/cricket/series/8039/scorecard/1384409/utils , /1384413/utils , /1384417/utils , /1384422/utils. Accessed 25 December 2026.
+3. ESPNcricinfo, "Usama Mir's T20 Blast contract cancelled after PCB deny NOC", May 2024; Wisden, "Selectors said to me, go to England, you will get your NOC" (via search results). https://www.espncricinfo.com/ci/content/story/1435761.html ; https://www.wisden.com/series/vitality-blast-2024/cricket-news/usama-mir-selectors-said-to-me-go-to-england-you-will-get-your-noc. Accessed 29 December 2026.
+4. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Usama Mir", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Usama_Mir and https://en.wikipedia.org/wiki/Usama_Mir. Measured 2026-12-29.

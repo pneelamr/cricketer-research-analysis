@@ -113,6 +113,35 @@ Totals: 21 + 44 + 2 + 80 + 5 + 13 + 46 + 26 = 237 runs; 1 + 1 + 1 + 0 + 2 + 3 = 
 | Versatility across conditions | 8/10 | His best series came away from home, in Pakistan and the West Indies [5]. |
 | Resilience | 9/10 | Came back from a skull fracture and several omissions to play for 20 years [1][5]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **46** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **67** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [17]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 9,895 views a month, December 2025 to November 2026 | 45% | 54 | 24.5 |
+| Sustained attention | 8,972 views in the median month since July 2015 | 30% | 53 | 16.0 |
+| Global reach | 14 Wikipedia language editions | 25% | 23 | 5.8 |
+| **Total** |  | 100% |  | **46** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Batting against pace 9, Big-match impact 9, Resilience 9, Versatility across conditions 8 | 35% | 88 | 30.6 |
+| Career weight | 69 Tests, 85 ODIs | 25% | 85 | 21.1 |
+| Honours | Wisden Cricketer of the Year (20); Arjuna Award (5); C K Nayudu Award (10); winner's squad, 1983 World Cup (10) | 25% | 45 | 11.2 |
+| Leadership and service | National selector; vice-captain at the 1983 World Cup | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **67** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Player of the Match in the 1983 World Cup semi-final and final** [1][9][10].
@@ -132,8 +161,11 @@ Totals: 21 + 44 + 2 + 80 + 5 + 13 + 46 + 26 = 237 runs; 1 + 1 + 1 + 0 + 2 + 3 = 
 
 ## Off-field and context
 
-- **Outspoken about selectors.** He once called the national selectors "a bunch of jokers", a remark his memoir returns to [12].
 - **Family:** second son of Lala Amarnath; brothers Surinder (Test cricketer) and Rajinder (first-class cricketer) [1].
+
+## Controversies
+
+- **Outspoken about selectors.** He once called the national selectors "a bunch of jokers", a remark his memoir returns to [12].
 
 ## Sources
 
@@ -153,3 +185,4 @@ Totals: 21 + 44 + 2 + 80 + 5 + 13 + 46 + 26 = 237 runs; 1 + 1 + 1 + 0 + 2 + 3 = 
 14. Delhi & District Cricket Association, Mohinder Amarnath profile (via search results). https://ddca.in/mohinder-amarnath. Accessed 27 November 2026.
 15. bol.com listing, *Fearless*, "Winner of the Ekamra Sports Award for Cricket Book of the Year, 2025" (via search results). https://www.bol.com/be/fr/p/fearless/9300000198378386/. Accessed 27 November 2026.
 16. cricket.com, "When Gavaskar and co did the unthinkable" (via search results), https://www.cricket.com/news/when-gavaskar-and-co-did-the-unthinkable-1586660788584 ; ESPNcricinfo, "The great chase", https://www.espncricinfo.com/story/the-great-chase-244014. Accessed 27 November 2026.
+17. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Mohinder Amarnath", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Mohinder_Amarnath and https://en.wikipedia.org/wiki/Mohinder_Amarnath. Measured 2026-12-29.

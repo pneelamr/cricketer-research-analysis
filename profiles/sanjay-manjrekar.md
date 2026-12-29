@@ -99,6 +99,35 @@ Total runs: 154 + 141 = 295, in 11 innings [6]. The 1992 line matches the Cricin
 | Fielding | 7/10 | 48 international catches and occasional keeping [2]. |
 | Leadership or influence | 6/10 | Captained Mumbai to the 1996–97 Ranji Trophy [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **41** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **45** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [10]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 4,565 views a month, December 2025 to November 2026 | 45% | 45 | 20.4 |
+| Sustained attention | 7,173 views in the median month since July 2015 | 30% | 51 | 15.2 |
+| Global reach | 12 Wikipedia language editions | 25% | 20 | 5.0 |
+| **Total** |  | 100% |  | **41** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Technique and shot range 7, Fielding 7, Versatility across formats and conditions 6, Consistency 5 | 35% | 62 | 21.9 |
+| Career weight | 37 Tests, 74 ODIs | 25% | 78 | 19.6 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | Ranji Trophy-winning captain of Mumbai | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **45** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Leading run-scorer of the 1989–90 Pakistan series**, 569 runs at 94.83 [3].
@@ -111,9 +140,10 @@ Total runs: 154 + 141 = 295, in 11 innings [6]. The 1992 line matches the Cricin
 - **Commentary:** a television commentator since retiring [1]. The BCCI dropped him from its commentary panel in March 2020; no official reason was given, and reports linked it to his 2019 World Cup remark calling Ravindra Jadeja a "bits and pieces" player. He said he accepted the decision as a professional [8].
 - **Writing:** his memoir *Imperfect* was published in 2018 [5].
 
-## Off-field and context
+## Controversies
 
 - **Commentary disputes:** besides the Jadeja remark, he had an on-air disagreement with Harsha Bhogle over ball visibility in a day-night Test in November 2019, and in 2021 messages shared on Twitter showed him mocking Jadeja's English [1].
+- **Dropped by the BCCI, March 2020.** The board removed him from its commentary panel without giving a public reason; reports linked it to his "bits and pieces" remark about Ravindra Jadeja. He wrote to the board apologising and asking to return, but was left out of the IPL 2020 panel [9].
 
 ## Sources
 
@@ -125,3 +155,5 @@ Total runs: 154 + 141 = 295, in 11 innings [6]. The 1992 line matches the Cricin
 6. Cricinfo archive scorecards of India's World Cup matches, 1992 and 1996, for example Australia v India, Brisbane, 1992: https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC92/LEAGUE/AUS_IND_WC92_ODI12_01MAR1992.html ; India v Australia, Bombay, 1996: https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC96/WC96-MATCHES/GROUP-A/AUS_IND_WC96_ODI19_27FEB1996.html. Accessed 2 December 2026.
 7. Cricinfo archive, "1991/92 World Cup: India averages". https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC92/AVS/WC92_AVS_IND.html. Accessed 2 December 2026.
 8. Wisden, "BCCI remove Sanjay Manjrekar from commentary panel", and Business Standard (ANI), "Sanjay Manjrekar confirms his ousting as commentator", March 2020 (via search results). https://www.wisden.com/stories/international-cricket/bcci-sanjay-manjrekar-reports-axed-commentary-ipl ; https://www.business-standard.com/article/news-ani/sanjay-manjrekar-confirms-his-ousting-as-commentator-120031500685_1.html. Accessed 2 December 2026.
+9. ESPNcricinfo, "Sanjay Manjrekar awaits BCCI decision on reinstatement to commentary panel", 2020; DNA India, "Sanjay Manjrekar's appeal to include him in IPL 2020 commentary panel rejected by BCCI: Report" (via search results). https://www.espncricinfo.com/print/story/1228182 ; https://www.dnaindia.com/cricket/report-sanjay-manjrekar-s-appeal-to-include-him-in-ipl-2020-commentary-panel-rejected-by-bcci-report-2836221. Accessed 29 December 2026.
+10. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Sanjay Manjrekar", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Sanjay_Manjrekar and https://en.wikipedia.org/wiki/Sanjay_Manjrekar. Measured 2026-12-29.

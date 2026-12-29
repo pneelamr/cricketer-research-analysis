@@ -99,6 +99,35 @@ Totals: 9 runs at 9.00; 5 wickets at 42.00, economy 5.29, best 3 for 30 [3].
 | Big-match impact | 4/10 | 3 for 30 v West Indies; 0 for 57 in the semi-final [3]. |
 | Batting and fielding contribution | 2/10 | Test batting average 5.25 [2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **16** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **36** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [8]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 378 views a month, December 2025 to November 2026 | 45% | 16 | 7.4 |
+| Sustained attention | 446 views in the median month since July 2015 | 30% | 18 | 5.5 |
+| Global reach | 7 Wikipedia language editions | 25% | 12 | 2.9 |
+| **Total** |  | 100% |  | **16** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Wicket-taking threat 5, Versatility across formats and conditions 5, Control and economy 4, Variation and skill range 4 | 35% | 45 | 15.7 |
+| Career weight | 14 Tests, 39 ODIs | 25% | 66 | 16.5 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | National selector | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **36** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Best Test figures:** 5 for 40 and 8 for 134 in the match, v New Zealand, Wellington, 1988–89 [1].
@@ -110,6 +139,10 @@ Totals: 9 runs at 9.00; 5 wickets at 42.00, economy 5.29, best 3 for 30 [3].
 - **Selector.** Appointed a national selector in 2007 [1]; Abdul Qadir succeeded him as chief selector in November 2008 [5].
 - **Match referee.** CricketArchive lists him as referee in six List A matches [6].
 
+## Controversies
+
+- **The last over, Lahore, 1987.** He conceded 18 runs in the final over of Australia's innings in the World Cup semi-final, which Pakistan lost by 18 runs. He was widely blamed, though a Dawn account says Imran Khan had miscalculated his bowlers' overs [7].
+
 ## Sources
 
 1. Wikipedia, "Saleem Jaffar". https://en.wikipedia.org/wiki/Saleem_Jaffar. Accessed 3 December 2026.
@@ -118,3 +151,5 @@ Totals: 9 runs at 9.00; 5 wickets at 42.00, economy 5.29, best 3 for 30 [3].
 4. ESPNcricinfo, "The gracious Mr Walsh"; Sportskeeda, "The incredible last over in the West Indies vs Pakistan face-off at the 1987 World Cup" (via search results). https://www.espncricinfo.com/wctimeline/content/story/500463.html ; https://www.sportskeeda.com/cricket/incredible-last-over-west-indies-vs-pakistan-face-off-world-cup-1987. Accessed 3 December 2026.
 5. Wikipedia, "Abdul Qadir (cricketer)". https://en.wikipedia.org/wiki/Abdul_Qadir_(cricketer). Accessed 3 December 2026.
 6. CricketArchive, "Saleem Jaffar as Referee in List A Matches (6)" (via search results). https://cricketarchive.com/Archive/Players/1/1852/Referee_in_List_A_Matches.html. Accessed 3 December 2026.
+7. Dawn, interview with Saleem Jaffar, 2011; Dawn, "How Zaheer's words riled Australia to title" (via search results). https://www.dawn.com/news/605705 ; https://www.dawn.com/news/244149/how-zaheer-s-words-riled-australia-to-title. Accessed 29 December 2026.
+8. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Saleem Jaffar", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Saleem_Jaffar and https://en.wikipedia.org/wiki/Saleem_Jaffar. Measured 2026-12-29.

@@ -105,6 +105,36 @@ Totals: 143 runs at 15.89 with one fifty; 1 wicket for 149 runs in 36 overs; 5 c
 | Longevity and durability | 7/10 | 250 ODIs over 14 years [2]. |
 | Fielding | 7/10 | 90 ODI catches; three in one 1992 World Cup match [2][3]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **32** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **53** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [6]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 2,712 views a month, December 2025 to November 2026 | 45% | 39 | 17.7 |
+| Sustained attention | 2,188 views in the median month since July 2015 | 30% | 37 | 11.1 |
+| Global reach | 8 Wikipedia language editions | 25% | 13 | 3.3 |
+| **Total** |  | 100% |  | **32** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Technique and shot range 7, Longevity and durability 7, Fielding 7, Versatility across formats and conditions 6 | 35% | 68 | 23.6 |
+| Career weight | 60 Tests, 250 ODIs | 25% | 92 | 23.1 |
+| Honours | winner's squad, 1992 World Cup (10) | 25% | 10 | 2.5 |
+| Leadership and service | National assistant and fielding coach, 2011 | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **53** |
+
+- **Not counted against the player:** the forgery case of 2009-2012, for which no outcome was found.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Six Test hundreds against Australia**, a Pakistan record he shares with Javed Miandad, according to Wikipedia [1].
@@ -118,7 +148,7 @@ Totals: 143 runs at 15.89 with one fifty; 1 wicket for 149 runs in 36 overs; 5 c
 - **Under-19 coach.** Appointed coach of Pakistan's Under-19 team on 20 October 2019 [1].
 - **Lahore Qalandars.** Wikipedia says he has been head coach of the PSL franchise; this was not confirmed by another reachable source [1].
 
-## Off-field and context
+## Controversies
 
 - **Fraud case.** In 2009 he was remanded in jail for six weeks over the issuing of fake bank cheques and later granted bail; in 2012 a local court charged him with forgery. No outcome was found in reachable sources [1].
 - **Remarks about Pashtun players, June 2024.** On an ARY talk show after Pakistan's loss to India at the T20 World Cup, he linked the defeat to the number of Pashtun players in the side. Former players and political figures condemned the remarks, and ARY's chief executive distanced the channel from them and asked him to apologise [1][5].
@@ -130,3 +160,4 @@ Totals: 143 runs at 15.89 with one fifty; 1 wicket for 149 runs in 36 overs; 5 c
 3. Cricinfo archive scorecards of Pakistan's 1987 and 1992 World Cup matches, for example Pakistan v England, Rawalpindi 1987, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC87/GROUP-B/PAK_ENG_WC87_ODI5_12-13OCT1987.html , Pakistan v Australia, Perth 1992, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC92/LEAGUE/PAK_AUS_WC92_ODI26_11MAR1992.html , and the 1992 final, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC92/PAK_ENG_WC92_ODI-FINAL_25MAR1992.html ; tournament averages, https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC92/AVS/WC92_AVS_PAK.html. Accessed 3 December 2026.
 4. Imran Khan dossier in this set, profiles/imran-khan.md.
 5. Express Tribune, "Former cricketer Ijaz Ahmed slammed over racist remarks against Pashtuns", June 2024; Cricket Country, "Ex-Pakistan star Ijaz Ahmed's 'uneducated Pathan' comment sparks massive outrage" (via search results). https://tribune.com.pk/story/2471227/former-cricketer-ijaz-ahmed-slammed-over-racist-remarks-against-pashtuns ; https://www.cricketcountry.com/news/ex-pakistan-star-ijaz-ahmeds-uneducated-pathan-comment-sparks-massive-outrage-1157235/. Accessed 3 December 2026.
+6. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Ijaz Ahmed (cricketer, born 1968)", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Ijaz_Ahmed_(cricketer,_born_1968) and https://en.wikipedia.org/wiki/Ijaz_Ahmed_(cricketer,_born_1968). Measured 2026-12-29.

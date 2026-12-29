@@ -143,6 +143,35 @@ Across all three: 35 wickets at 26.46 (economy 5.56) in 20 matches, with 179 run
 | Big-match impact | 8/10 | 5 for 46 in a semi-final; the 2015 quarter-final spell; 35 World Cup wickets [1][3]. |
 | Batting and fielding contribution | 4/10 | Three ODI fifties; 34 Test and ODI catches [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **36** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **52** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [12]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 2,598 views a month, December 2025 to November 2026 | 45% | 39 | 17.5 |
+| Sustained attention | 4,330 views in the median month since July 2015 | 30% | 45 | 13.4 |
+| Global reach | 12 Wikipedia language editions | 25% | 20 | 5.0 |
+| **Total** |  | 100% |  | **36** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Big-match impact 8, Durability and workload 7, Wicket-taking threat 6, Variation and skill range 6 | 35% | 68 | 23.6 |
+| Career weight | 27 Tests, 91 ODIs, 36 T20Is | 25% | 80 | 19.9 |
+| Honours | winner's squad, 2017 Champions Trophy (10) | 25% | 10 | 2.5 |
+| Leadership and service | Chief selector 2023-24; captain of Peshawar Zalmi | 15% | 50 | 7.5 |
+| Conduct | ICC fine (2015) and PSL fine (2016) (-2) | deduction | - | -2 |
+| **Total** |  | 100% |  | **52** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **First to 100 PSL wickets**, 18 February 2022 [1].
@@ -158,9 +187,16 @@ Across all three: 35 wickets at 26.46 (economy 5.56) in 20 matches, with 179 run
 
 ## Off-field and context
 
+- **COVID-19, 2020:** one of seven Pakistan players to test positive before the tour of England in June 2020 [1].
+
+## Controversies
+
 - **Watson, 2015:** fined by the ICC for his send-off of Shane Watson [1].
 - **PSL, 2016:** fined and warned with Ahmed Shehzad after a confrontation between them [1].
-- **COVID-19, 2020:** one of seven Pakistan players to test positive before the tour of England in June 2020 [1].
+- **Ball-tampering accusation, PSL 2020.** Jason Roy accused him of tampering with the ball during a match [9]. No charge was found.
+- **Salman Butt's appointment, December 2023.** As chief selector he named Butt, who had been banned for spot-fixing, as a consultant, then removed him after criticism [10].
+- **Removal as selector, July 2024.** The PCB removed him and Abdul Razzaq after the T20 World Cup [1][8].
+- **PSL role blocked, 2026.** The PCB stopped him and Sarfaraz Ahmed from working with Quetta Gladiators [11].
 
 ## Sources
 
@@ -172,3 +208,7 @@ Across all three: 35 wickets at 26.46 (economy 5.56) in 20 matches, with 179 run
 6. Dawn, "Darren Sammy appointed head coach, Wahab Riaz new captain of Peshawar Zalmi", March 2020 (via search results). https://www.dawn.com/news/1538652. Accessed 25 December 2026.
 7. Dawn, "'Gagged' Junaid Khan shares cryptic photo after being axed from World Cup squad", May 2019 (via search results). https://www.dawn.com/news/1483491. Accessed 25 December 2026.
 8. ESPNcricinfo, "Wahab and Razzaq sacked from PCB selection committee", July 2024 (via search results). https://www.espncricinfo.com/ci/content/story/1442797.html. Accessed 25 December 2026.
+9. Scroll.in, "England's Jason Roy accuses Pakistan pacer Wahab Riaz of ball-tampering during PSL match", 2020 (via search results). https://scroll.in/field/954099/englands-jason-roy-accuses-pakistan-pacer-wahab-riaz-of-ball-tampering-during-psl-match. Accessed 29 December 2026.
+10. Brandsynario, "Why was Salman Butt removed from his role as consultant?", December 2023 (via search results). https://www.brandsynario.com/featured/why-was-salman-butt-removed-from-his-role-as-consultant/. Accessed 29 December 2026.
+11. The Pakistan Connect, "PCB bars Wahab Riaz and Sarfaraz Ahmed from PSL roles", 2026 (via search results). https://thepakistanconnect.com/sarfaraz-ahmed-wahab-riaz/. Accessed 29 December 2026.
+12. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Wahab Riaz", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Wahab_Riaz and https://en.wikipedia.org/wiki/Wahab_Riaz. Measured 2026-12-29.

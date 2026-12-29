@@ -106,6 +106,35 @@ Total: 19 + 4 + 0 + 9 + 25 + 2 = 59 runs [3][4].
 | Fielding | 8/10 | First Indian outfielder to 100 Test catches; 130 international catches [1][2]. |
 | Leadership | 6/10 | 9 wins in 47 Tests, mostly draws; won the 1985 World Championship of Cricket [1][7]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **62** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **95** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [15]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 26,207 views a month, December 2025 to November 2026 | 45% | 66 | 29.6 |
+| Sustained attention | 35,015 views in the median month since July 2015 | 30% | 69 | 20.7 |
+| Global reach | 28 Wikipedia language editions | 25% | 47 | 11.7 |
+| **Total** |  | 100% |  | **62** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Technique and shot range 10, Longevity and durability 10, Consistency 9, Fielding 8 | 35% | 92 | 32.4 |
+| Career weight | 125 Tests, 108 ODIs | 25% | 92 | 23.0 |
+| Honours | ICC Hall of Fame (50); Wisden Cricketer of the Year (20); Padma Bhushan (20); Arjuna Award (5); C K Nayudu Award (10); winner's squad, 1983 World Cup (10); 115 in all, capped at 100 | 25% | 100 | 25.0 |
+| Leadership and service | Captained India in 47 Tests; won the 1985 World Championship of Cricket | 15% | 100 | 15.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **95** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **First to 10,000 Test runs**, 7 March 1987, Ahmedabad [9].
@@ -116,6 +145,7 @@ Total: 19 + 4 + 0 + 9 + 25 + 2 = 59 runs [3][4].
 - **First Indian outfielder to 100 Test catches** [1].
 - **Awards:** Arjuna Award; Padma Bhushan (1980); Wisden Cricketer of the Year (1980); ICC Cricket Hall of Fame (2009); C K Nayudu Lifetime Achievement Award (2012) [1].
 - **Border–Gavaskar Trophy:** the India–Australia Test series has been played for a trophy named after him and Allan Border since 1996 [1].
+- **Captaincy:** led India in 47 Tests [16].
 
 ## After playing
 
@@ -125,9 +155,14 @@ Total: 19 + 4 + 0 + 9 + 25 + 2 = 59 runs [3][4].
 
 ## Off-field and context
 
-- **Kapil Dev and the 1984 omission.** As captain he was blamed by sections of the public for Kapil Dev's omission from the Calcutta Test in December 1984. He denied proposing it, while accepting collective responsibility as a member of the selection meeting [12].
 - **Identity misuse, 2026.** The Delhi High Court ordered Meta and X to remove posts misusing his identity [11]. The date of the order could not be confirmed.
 - **Family:** his uncle Madhav Mantri kept wicket for India; his brother-in-law is Gundappa Viswanath; his son Rohan played 11 ODIs [1].
+
+## Controversies
+
+- **36 not out, Lord's, 7 June 1975.** In the first World Cup match he batted through India's 60 overs for 36 from 174 balls as they lost to England by 202 runs. India's manager, Gulabrai Ramchand, said he could not explain it [13].
+- **Melbourne walk-off, February 1981.** Given out lbw to Dennis Lillee, he told his partner, Chetan Chauhan, to leave with him. The team manager met them at the boundary and sent Chauhan back, avoiding a forfeit. Gavaskar has said a remark by the Australians provoked him, and that walking off was a mistake [14].
+- **Kapil Dev and the 1984 omission.** As captain he was blamed by sections of the public for Kapil Dev's omission from the Calcutta Test in December 1984. He denied proposing it, while accepting collective responsibility as a member of the selection meeting [12].
 
 ## Sources
 
@@ -143,3 +178,7 @@ Total: 19 + 4 + 0 + 9 + 25 + 2 = 59 runs [3][4].
 10. ESPNcricinfo, India v Pakistan 1986–87 match report (via search results), https://www.espncricinfo.com/print/story/153100 ; Sportskeeda, "Top 5 players who have played the most consecutive Tests", https://sportskeeda.com/cricket/top-5-players-who-have-played-the-most-consecutive-tests/2. Accessed 27 November 2026.
 11. Business Standard, Sunil Gavaskar topic page (2026 coverage). https://www.business-standard.com/topic/sunil-gavaskar. Accessed 27 November 2026.
 12. Wisden, "The 1984 Kapil Dev selection snub that puts the Ashwin exclusion in the shade". https://www.wisden.com/cricket-news/the-1984-kapil-dev-selection-snub-that-puts-the-ashwin-exclusion-in-the-shade. Accessed 27 November 2026.
+13. ESPNcricinfo, "Sunil Gavaskar's World Cup go-slow" (via search results). https://www.espncricinfo.com/magazine/content/story/500411.html. Accessed 29 December 2026.
+14. Wisden, "The infamous Sunil Gavaskar walk-off that almost led to India forfeiting the 1981 MCG Test"; Deccan Herald, "It wasn't lbw call but 'get lost' comment from Aussies that made me walk out in 1981: Gavaskar" (via search results). https://www.wisden.com/cricket-news/the-infamous-sunil-gavaskar-walk-off-that-almost-led-to-india-forfeiting-the-1981-mcg-test ; https://www.deccanherald.com/sports/cricket/it-wasnt-lbw-call-but-get-lost-comment-from-aussies-that-made-me-walk-out-in-1981-gavaskar-934053.html. Accessed 29 December 2026.
+15. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Sunil Gavaskar", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Sunil_Gavaskar and https://en.wikipedia.org/wiki/Sunil_Gavaskar. Measured 2026-12-29.
+16. ESPNcricinfo, Sunil Gavaskar articles (via search results). https://www.espncricinfo.com/story/a-class-act-413511. Accessed 29 December 2026.

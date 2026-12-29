@@ -51,7 +51,7 @@ Notes on the tables:
 - **Test debut, October 2014.** 7 for 116 in the first Test against Australia in the UAE, a 221-run win, and 5 for 91 in the second as Pakistan completed a 2–0 whitewash. His 12 wickets were the second-most in the series [1].
 - **2015 World Cup.** He played only the opening match, against India (see below) [2].
 - **Sri Lanka, 2015.** He became the fastest Pakistani to 50 Test wickets, in nine matches. He also took five wickets in three successive innings: 7 for 76 at Galle, 6 for 96 at Colombo and 5 for 78 at Pallekele [1].
-- **Ban, 2015–16.** Banned for three months for a failed doping test (see Off-field) [1].
+- **Ban, 2015–16.** Banned for three months for a failed doping test (see Controversies) [1].
 - **Lord's, July 2016.** 10 for 141 in the match. He was the first leg-spinner to take five wickets in an innings at Lord's since Mushtaq Ahmed in 1996 [1].
 - **No. 1, July 2016.** On 18 July 2016 he became the top-ranked Test bowler, the first Pakistani since Mushtaq Ahmed in December 1996 [1].
 - **West Indies, October 2016.** 12 for 210 in the Abu Dhabi Test [1].
@@ -104,6 +104,36 @@ Totals: no wicket for 60 runs, economy 7.50; 13 runs [2].
 | Big-match impact | 7/10 | 10 wickets at Lord's in 2016; 14 in a Test against New Zealand [1]. |
 | Batting and fielding contribution | 4/10 | A Test hundred; 24 Test catches [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **36** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **37** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [6]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 2,129 views a month, December 2025 to November 2026 | 45% | 37 | 16.4 |
+| Sustained attention | 4,598 views in the median month since July 2015 | 30% | 45 | 13.6 |
+| Global reach | 14 Wikipedia language editions | 25% | 23 | 5.8 |
+| **Total** |  | 100% |  | **36** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Wicket-taking threat 9, Variation and skill range 7, Big-match impact 7, Durability and workload 6 | 35% | 72 | 25.4 |
+| Career weight | 48 Tests, 25 ODIs, 2 T20Is | 25% | 75 | 18.8 |
+| Honours | Sitara-i-Imtiaz (10); ICC Team of the Year (10) | 25% | 20 | 5.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | Three-month ICC doping ban, 2015-16 (-12) | deduction | - | -12 |
+| **Total** |  | 100% |  | **37** |
+
+- **Not counted against the player:** the 2020 police case, dropped in 2022 when police removed his name; and being named in 2026 reports about the unsanctioned Asian Legends League in Zambia, on which no final decision was found.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Fastest to 200 Test wickets:** 33 matches, December 2018, beating Clarrie Grimmett's 82-year-old record [1].
@@ -118,10 +148,11 @@ Totals: no wicket for 60 runs, economy 7.50; 13 runs [2].
 - **Status:** no international since July 2022 [1].
 - No playing record or announcement after 2022 was found in the sources consulted.
 
-## Off-field and context
+## Controversies
 
 - **Doping, 2015.** A sample taken on 13 November 2015 contained chlortalidone, a diuretic on WADA's banned list. The ICC banned him for three months, from 27 December 2015 to 27 March 2016 [1].
 - **Police case, 2020–2022.** In December 2020 an FIR at Islamabad's Shalimar police station named him and a friend in a case over the rape of a 14-year-old girl. The complaint said the friend had committed the assault and that Yasir had threatened the girl's aunt. In January 2022 police removed his name from the FIR after the girl said it had been included through misrepresentation, and the charges against him were dropped [4].
+- **Asian Legends League, July–August 2026.** Reports named him among former Pakistan players who took part in a league in Zambia that the ICC had not sanctioned. The PCB said participants faced a two-year ban from its roles and the PSL [5]. No final decision was found.
 
 ## Sources
 
@@ -129,3 +160,5 @@ Totals: no wicket for 60 runs, economy 7.50; 13 runs [2].
 2. cricketweb.net StatsSpider scorecards of Pakistan's 2015 World Cup matches. https://www.cricketweb.net/statsspider/oneday/3602.php , /3608.php , /3620.php , /3622.php , /3626.php , /3639.php , /3642.php. Accessed 25 December 2026.
 3. cricketweb.net StatsSpider, Yasir Shah (records to 2015). https://www.cricketweb.net/statsspider/player/100290.php. Accessed 25 December 2026.
 4. Dawn, "Islamabad police drop cricketer Yasir Shah's name from FIR of minor girl's rape", January 2022; ESPNcricinfo, "Charges dropped against Yasir Shah in alleged rape case" (via search results). https://www.dawn.com/news/1669050 ; https://www.espncricinfo.com/print/story/1296634. Accessed 25 December 2026.
+5. The Tribune (India), "Former Pak players like Mohd Irfan stare at ban for playing in unauthorised league: PCB"; Yahoo Sports, "Pakistan cricketers face two-year PCB ban after playing in 'unsanctioned' Zambia T20 league", August 2026 (via search results). https://www.tribuneindia.com/news/sports/former-pak-players-like-mohd-irfan-stare-at-ban-for-playing-in-unauthorised-league-pcb ; https://sports.yahoo.com/articles/pakistan-cricketers-face-two-pcb-071200811.html. Accessed 29 December 2026.
+6. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Yasir Shah", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Yasir_Shah and https://en.wikipedia.org/wiki/Yasir_Shah. Measured 2026-12-29.

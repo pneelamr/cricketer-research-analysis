@@ -89,6 +89,35 @@ Iqbal Qasim was a member of Pakistan's squad for the 1979 World Cup in England b
 | Big-match impact | 8/10 | 9 for 121 to win the series in India in 1987 [1]. |
 | Batting and fielding contribution | 4/10 | 42 Test catches; Test batting average 13.07 [2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **16** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **52** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [8]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 413 views a month, December 2025 to November 2026 | 45% | 17 | 7.9 |
+| Sustained attention | 381 views in the median month since July 2015 | 30% | 17 | 5.0 |
+| Global reach | 8 Wikipedia language editions | 25% | 13 | 3.3 |
+| **Total** |  | 100% |  | **16** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Control and economy 8, Big-match impact 8, Durability and workload 7, Wicket-taking threat 6 | 35% | 72 | 25.4 |
+| Career weight | 50 Tests, 15 ODIs | 25% | 74 | 18.6 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | Chief selector; chaired the PCB cricket committee | 15% | 50 | 7.5 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **52** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Pakistan's first Test series win in India**, 1986–87, sealed by his 9 for 121 at Bangalore [1].
@@ -99,6 +128,11 @@ Iqbal Qasim was a member of Pakistan's squad for the 1979 World Cup in England b
 - **Chief selector.** He left the post after Pakistan's 2007 World Cup, was chief selector again from 2012, and resigned in July 2013 [1][6].
 - **PCB cricket committee.** He became chairman of the board's cricket committee in January 2020 and resigned in September 2020, calling the role "toothless" after the board ignored his recommendation to keep departmental cricket [6].
 
+## Controversies
+
+- **Edgbaston, 1978.** He was the batter hit when Bob Willis bowled a bouncer at a tail-ender, which set off a dispute over short-pitched bowling [4].
+- **Resignation from the PCB cricket committee, September 2020.** He called the committee "toothless" after his advice to restore departmental cricket was turned down. The PCB said that decision had been taken before he joined [7].
+
 ## Sources
 
 1. Wikipedia, "Iqbal Qasim". https://en.wikipedia.org/wiki/Iqbal_Qasim. Accessed 3 December 2026.
@@ -107,3 +141,5 @@ Iqbal Qasim was a member of Pakistan's squad for the 1979 World Cup in England b
 4. Wikipedia, "Wasim Bari". https://en.wikipedia.org/wiki/Wasim_Bari. Accessed 3 December 2026.
 5. Cricinfo archive scorecards, 1979 World Cup: Canada v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/CAN_PAK_WC79_ODI4_09JUN1979.html ; Pakistan v Australia, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/PAK_AUS_WC79_ODI7_13-14JUN1979.html ; England v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/ENG_PAK_WC79_ODI12_16JUN1979.html ; semi-final, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/WI_PAK_WC79_ODI-SEMI2_20JUN1979.html. Accessed 3 December 2026.
 6. ESPNcricinfo, "Iqbal Qasim resigns as PCB cricket committee head"; Dawn, "My recommendations as cricket committee head were never considered: Iqbal Qasim"; Express Tribune, "PCB chief selector resigns from post", July 2013; Dawn, "Iqbal Qasim resigns", 2007 (via search results). https://www.espncricinfo.com/story/iqbal-qasim-resigns-as-pcb-cricket-committee-head-1231315 ; https://dawn.com/news/1577970 ; https://tribune.com.pk/story/572379/pcb-chief-selector-resigns-from-post ; https://www.dawn.com/news/238297/iqbal-qasim-resigns. Accessed 3 December 2026.
+7. ESPNcricinfo, "Iqbal Qasim resigns as PCB cricket committee head", September 2020 (via search results). https://www.espncricinfo.com/story/iqbal-qasim-resigns-as-pcb-cricket-committee-head-1231315. Accessed 29 December 2026.
+8. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Iqbal Qasim", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Iqbal_Qasim and https://en.wikipedia.org/wiki/Iqbal_Qasim. Measured 2026-12-29.

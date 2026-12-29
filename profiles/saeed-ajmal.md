@@ -100,6 +100,36 @@ Totals: 5 wickets at 18.60, economy 3.58 [3].
 | Big-match impact | 7/10 | The 2012 whitewash; 2009 World Twenty20 winner; the costly last over of the 2010 semi-final [1]. |
 | Batting and fielding contribution | 2/10 | Averages of 11.00 in Tests and 7.04 in ODIs [2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **39** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **60** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [6]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 3,421 views a month, December 2025 to November 2026 | 45% | 42 | 18.9 |
+| Sustained attention | 5,196 views in the median month since July 2015 | 30% | 47 | 14.1 |
+| Global reach | 14 Wikipedia language editions | 25% | 23 | 5.8 |
+| **Total** |  | 100% |  | **39** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Wicket-taking threat 9, Variation and skill range 9, Versatility across formats and conditions 9, Control and economy 8 | 35% | 88 | 30.6 |
+| Career weight | 35 Tests, 113 ODIs, 64 T20Is | 25% | 84 | 21.0 |
+| Honours | Sitara-i-Imtiaz (10); winner's squad, 2009 World Twenty20 (10) | 25% | 20 | 5.0 |
+| Leadership and service | Pakistan spin-bowling coach | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **60** |
+
+- **Not counted against the player:** the 2014 suspension for an illegal bowling action, which is a technical matter and not misconduct.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Number one ODI bowler** in the ICC rankings from November 2011, and **number one T20I bowler** from October to December 2012 [1].
@@ -114,7 +144,7 @@ Totals: 5 wickets at 18.60, economy 3.58 [3].
 - **Coaching:** assistant coach of Islamabad United (2018); Pakistan's spin-bowling coach after the 2023 World Cup, appointed together with Umar Gul [1][5].
 - **Television and business:** *The Ultimate Muqabla* on ARY Digital (2022–2023), and a clothing brand, Saeed Ajmal Stores [1].
 
-## Off-field and context
+## Controversies
 
 - **Action:** reported in 2009 and cleared; questioned publicly by Michael Vaughan and Stuart Broad in May 2014; banned by the ICC in September 2014; cleared with a remodelled action in February 2015 [1][4].
 - **Mazhar Majeed, 2010.** The alleged fixer later named Ajmal in an interview, saying he was "too religious" to be involved; no case was brought against him [1].
@@ -126,3 +156,4 @@ Totals: 5 wickets at 18.60, economy 3.58 [3].
 3. cricketweb.net StatsSpider scorecards of Pakistan's 2011 World Cup matches. https://www.cricketweb.net/statsspider/oneday/3115.php ; https://www.cricketweb.net/statsspider/oneday/3142.php ; https://www.cricketweb.net/statsspider/oneday/3147.php. Accessed 25 December 2026.
 4. Al Jazeera, "Saeed Ajmal cleared to bowl by the ICC", 7 February 2015; Sky Sports, "Saeed Ajmal's remodelled bowling action has been ruled legal by the ICC" (via search results). https://www.aljazeera.com/sports/2015/2/7/saeed-ajmal-cleared-to-bowl-by-the-icc ; https://www.skysports.com/cricket/news/12341/9703123/saeed-ajmals-remodelled-bowling-action-has-been-ruled-legal-by-the-icc. Accessed 25 December 2026.
 5. Sky Sports, "Pakistan appoint Umar Gul and Saeed Ajmal as new bowling coaches following Cricket World Cup exit", November 2023 (via search results). https://www.skysports.com/cricket/news/12343/13012754/pakistan-appoint-umar-gul-and-saeed-ajmal-as-new-bowling-coaches-following-cricket-world-cup-exit. Accessed 25 December 2026.
+6. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Saeed Ajmal", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Saeed_Ajmal and https://en.wikipedia.org/wiki/Saeed_Ajmal. Measured 2026-12-29.

@@ -103,6 +103,35 @@ Totals: 5 + 17 + 11 + 6 + 1 = 40 runs; 3 + 1 + 0 + 0 = 4 wickets; 26 + 38 + 16 +
 | Big-match impact | 7/10 | Champion of Champions in 1985 [1]; a limited role in the 1983 World Cup, left out of the knockouts [5]. |
 | Durability | 5/10 | A knee injury ended his international career at 30 [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **57** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **62** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [11]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 25,607 views a month, December 2025 to November 2026 | 45% | 65 | 29.5 |
+| Sustained attention | 27,305 views in the median month since July 2015 | 30% | 66 | 19.9 |
+| Global reach | 19 Wikipedia language editions | 25% | 32 | 7.9 |
+| **Total** |  | 100% |  | **57** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Control and economy 8, Versatility 8, Big-match impact 7, Batting 6 | 35% | 72 | 25.4 |
+| Career weight | 80 Tests, 150 ODIs | 25% | 90 | 22.4 |
+| Honours | Arjuna Award (5); C K Nayudu Award (10); winner's squad, 1983 World Cup (10) | 25% | 25 | 6.2 |
+| Leadership and service | Won his only Test as captain; India head coach 2017-2021 | 15% | 50 | 7.5 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **62** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Six sixes in an over**, Bombay v Baroda, January 1985, off Tilak Raj [1].
@@ -124,6 +153,10 @@ Totals: 5 + 17 + 11 + 6 + 1 = 40 runs; 3 + 1 + 0 + 0 = 4 wickets; 26 + 38 + 16 +
 - **Ambassador:** a UNICEF Goodwill Ambassador [1].
 - **Earlier coaching:** he was India's interim coach on the 2007 tour of Bangladesh [1].
 
+## Controversies
+
+- **Dispute with Sourav Ganguly, 2016.** Passed over as India coach for Anil Kumble, he criticised Ganguly, a member of the advisory committee, for being absent from his interview. Ganguly replied that Shastri should have attended in person and was "living in a fool's world" if he blamed him. Shastri later called Ganguly a friend [10].
+
 ## Sources
 
 1. Wikipedia, "Ravi Shastri" (infobox source: Cricinfo, 6 September 2008). https://en.wikipedia.org/wiki/Ravi_Shastri. Accessed 27 November 2026.
@@ -135,3 +168,5 @@ Totals: 5 + 17 + 11 + 6 + 1 = 40 runs; 3 + 1 + 0 + 0 = 4 wickets; 26 + 38 + 16 +
 7. Wikipedia, "1983 Cricket World Cup squads". https://en.wikipedia.org/wiki/1983_Cricket_World_Cup_squads. Accessed 27 November 2026.
 8. ICC, "ICC announce star-studded commentary team and exciting broadcast innovations for ICC Men's T20 World Cup 2026", 6 February 2026. https://www.icc-cricket.com/media-releases/icc-announce-star-studded-commentary-team-and-exciting-broadcast-innovations-for-icc-men-s-t20-world-cup-2026. Accessed 27 November 2026.
 9. ESPNcricinfo, "Ravi Shastri: 'This will go down in history as one of the greatest series ever played'", January 2021 (https://www.espncricinfo.com/print/story/1248537); The Irish Times, "India coach Ravi Shastri hails 'one of the greatest series ever'" (https://www.irishtimes.com/sport/other-sports/india-coach-ravi-shastri-hails-one-of-the-greatest-series-ever-1.4462290); both via search results. Accessed 27 November 2026.
+10. ESPNcricinfo, "What does the Shastri-Ganguly dust-up tell us?", 2016; CricTracker, "He is my buddy" (via search results). https://www.espncricinfo.com/story/_/id/16663918/does-ravi-shastri-sourav-ganguly-dust-tell-us ; https://www.crictracker.com/he-is-my-buddy-ravi-shastri-opens-up-about-relationship-with-sourav-ganguly-after-2016-rift/?amp=1. Accessed 29 December 2026.
+11. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Ravi Shastri", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Ravi_Shastri and https://en.wikipedia.org/wiki/Ravi_Shastri. Measured 2026-12-29.

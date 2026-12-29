@@ -103,12 +103,43 @@ Totals: 182 runs at 45.50 with three fifties; 10 wickets at 21.50, economy 3.64;
 | Durability | 7/10 | 440 first-class matches across 24 seasons [1]. |
 | Leadership | 6/10 | 1979 World Cup semi-final; lost the 1979–80 series in India 2–0 [1][4]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **29** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **58** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [9]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 1,719 views a month, December 2025 to November 2026 | 45% | 34 | 15.3 |
+| Sustained attention | 1,724 views in the median month since July 2015 | 30% | 34 | 10.2 |
+| Global reach | 8 Wikipedia language editions | 25% | 13 | 3.3 |
+| **Total** |  | 100% |  | **29** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Batting 7, Match impact and balance 7, Fielding 7, Durability 7 | 35% | 70 | 24.5 |
+| Career weight | 58 Tests, 10 ODIs | 25% | 76 | 18.9 |
+| Honours | Wisden Cricketer of the Year (20); Pride of Performance (10) | 25% | 30 | 7.5 |
+| Leadership and service | Captained Pakistan at two World Cups and in the 1979-80 Test series in India; Kent captain | 15% | 50 | 7.5 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **58** |
+
+- **Not counted against the player:** the 1977-78 World Series Cricket ban, a contract dispute that the board lifted.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Ninth-wicket record:** his stand with Intikhab Alam at The Oval in 1967 was then the Test record for the ninth wicket. His 146 was the highest score by a number nine in a Test in England until Stuart Broad passed it in 2010 [1].
 - **Wisden Cricketer of the Year 1968** [1].
 - **Pakistan's first ODI**, 11 February 1973 [2].
 - **Kent trophies:** County Championship 1978; Benson and Hedges Cup 1973, 1976 and 1978 [1].
+- **Also listed** in Wikipedia's award categories: the Pride of Performance [9].
 
 ## After playing
 
@@ -116,10 +147,11 @@ Totals: 182 runs at 45.50 with three fifties; 10 wickets at 21.50, economy 3.64;
 - **Match referee:** Wikipedia records that he later worked as a match referee [1].
 - He lives in Kent [1].
 
-## Off-field and context
+## Controversies
 
-- **Qayyum report.** Pakistan's judicial inquiry into match-fixing, the Qayyum report, said gambling in Pakistan cricket had roots in the development of cricket in Sharjah under Bukhatir, with Asif Iqbal's assistance. This was a finding of the inquiry, not a criminal charge [6].
+- **World Series Cricket, 1977–78.** He was one of five Pakistan players banned after signing for Kerry Packer's competition, with Mushtaq Mohammad, Majid Khan, Zaheer Abbas and Imran Khan. They missed the 1978 tour of England; the board then lifted the ban, and they returned for the home series against India later that year [8].
 - **The 1980 allegation.** In his book *Not Just Cricket*, reported in December 2021, Pradeep Magazine wrote that Mansoor Ali Khan Pataudi had told him Asif Iqbal approached India's stand-in captain, Gundappa Viswanath, before the Calcutta Test of 1980 with an offer to fix the match. The claim is secondhand. ThePrint reported that Asif declined to respond to a separate allegation by Sarfraz Nawaz, saying a response "would only give those statements dignity" [7].
+- **Qayyum report.** Pakistan's judicial inquiry into match-fixing, the Qayyum report, said gambling in Pakistan cricket had roots in the development of cricket in Sharjah under Bukhatir, with Asif Iqbal's assistance. This was a finding of the inquiry, not a criminal charge [6].
 
 ## Sources
 
@@ -130,3 +162,5 @@ Totals: 182 runs at 45.50 with three fifties; 10 wickets at 21.50, economy 3.64;
 5. Cricinfo archive scorecards: 1975 Australia v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC75/AUS_PAK_WC75_ODI3_07JUN1975.html ; 1979 Canada v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/CAN_PAK_WC79_ODI4_09JUN1979.html ; Pakistan v Australia, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/PAK_AUS_WC79_ODI7_13-14JUN1979.html ; England v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/ENG_PAK_WC79_ODI12_16JUN1979.html ; semi-final, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/WI_PAK_WC79_ODI-SEMI2_20JUN1979.html. Accessed 3 December 2026.
 6. ESPNcricinfo, "Asif Iqbal quits Cricketers Benefit Fund Series", April 2001 (Cricinfo archive), ESPNcricinfo, "Cricket's turning points: Sharjah", and CricketCountry, "Asif Iqbal: born in India, captain of Pakistan, resident of London, who was once AR Bukhatir's man Friday" (via search results). https://i.imgci.com/link_to_database/ARCHIVE/CRICKET_NEWS/2001/APR/095224_CI_05APR2001.html ; https://www.espncricinfo.com/story/cricket-s-turning-points-sharjah-481989 ; https://www.cricketcountry.com/articles/asif-iqbal-born-in-india-captain-of-pakistan-resident-of-london-who-was-once-ar-bukhatir-s-man-friday-27621. Accessed 3 December 2026.
 7. ThePrint, "New book claims Pakistan's ex-captain Asif Iqbal offered to fix Test against India in 1980", 6 December 2021. https://theprint.in/sport/new-book-claims-pakistans-ex-captain-asif-iqbal-offered-to-fix-test-against-india-in-1980/777478. Accessed 3 December 2026.
+8. Dawn, "After the 17-year-itch: The historic 1978 Indo-Pak cricket series"; ESPNcricinfo, "A Packer timeline" (via search results). https://www.dawn.com/news/1222441 ; https://www.espncricinfo.com/story/a-packer-timeline-233643. Accessed 29 December 2026.
+9. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Asif Iqbal (Pakistani cricketer)", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Asif_Iqbal_(Pakistani_cricketer) and https://en.wikipedia.org/wiki/Asif_Iqbal_(Pakistani_cricketer). Measured 2026-12-29.

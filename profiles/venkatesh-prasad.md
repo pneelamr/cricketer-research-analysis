@@ -97,6 +97,35 @@ Total wickets: 8 + 9 = 17 [3]. He batted five times for 4 runs [3].
 | Big-match impact | 8/10 | Sohail's wicket in the 1996 quarter-final; 5 for 27 v Pakistan in 1999 [1][3]. |
 | Batting and fielding contribution | 3/10 | Test batting average 7.51 [2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **42** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **52** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [7]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 6,294 views a month, December 2025 to November 2026 | 45% | 49 | 22.1 |
+| Sustained attention | 6,404 views in the median month since July 2015 | 30% | 49 | 14.8 |
+| Global reach | 12 Wikipedia language editions | 25% | 20 | 5.0 |
+| **Total** |  | 100% |  | **42** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Variation and skill range 8, Big-match impact 8, Wicket-taking threat 7, Control and economy 7 | 35% | 75 | 26.2 |
+| Career weight | 33 Tests, 161 ODIs | 25% | 85 | 21.2 |
+| Honours | Arjuna Award (5) | 25% | 5 | 1.2 |
+| Leadership and service | India bowling coach; chairman of junior selectors | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **52** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **5 for 27 v Pakistan**, 1999 World Cup, his best ODI figures and only ODI five-wicket haul [2][3].
@@ -111,6 +140,10 @@ Total wickets: 8 + 9 = 17 [3]. He batted five times for 4 runs [3].
 - **Junior selector:** he chaired the All-India Junior Selection Committee and resigned in March 2018 to take the Kings XI Punjab job; Aashish Kapoor replaced him [4].
 - **KSCA president:** elected on 7 December 2025, defeating KN Shanth Kumar by 749 votes to 558. Some reports had earlier said he would be returned unopposed after his rival's nomination was rejected [5]. He had been the association's vice-president from 2010 to 2013 [5].
 
+## Controversies
+
+- **KL Rahul, February 2023.** He repeatedly criticised Rahul's place in the Test side on social media during the series against Australia. Aakash Chopra accused him of using incomplete figures to suit an agenda; Prasad denied any vendetta and later said there was no bitterness between them [6].
+
 ## Sources
 
 1. Wikipedia, "Venkatesh Prasad". https://en.wikipedia.org/wiki/Venkatesh_Prasad. Accessed 2 December 2026.
@@ -118,3 +151,5 @@ Total wickets: 8 + 9 = 17 [3]. He batted five times for 4 runs [3].
 3. Cricinfo archive scorecards of India's World Cup matches, 1996 and 1999: 1996 quarter-final, https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC96/WC96-MATCHES/IND_PAK_WC96_ODI-QF2_09MAR1996.html ; India v Pakistan, Old Trafford, 1999, https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC99/SCORECARDS/SUPSIX/IND_PAK_WC99_ODI-SUPSIX4_08JUN1999.html. Accessed 2 December 2026.
 4. BCCI, "Aashish Kapoor to replace Venkatesh Prasad in All India Junior Selection Committee", April 2018, and CricTracker (via search results). https://www.bcci.tv/news/article/aashish-kapoor-to-replace-venkatesh-prasad-in-all-india-junior-selection-committee ; https://crictracker.com/bcci-announces-replacement-for-venkatesh-prasad-in-junior-selection-committee. Accessed 2 December 2026.
 5. ESPN, "Venkatesh Prasad elected Karnataka State Cricket Association president", December 2025; Tribune India, "Former cricketer Venkatesh Prasad wins KSCA presidential election"; CricTracker, "Venkatesh Prasad appointed unopposed as KSCA President before election" (via search results). https://africa.espn.com/cricket/story/_/id/47242859/venkatesh-prasad-elected-karnataka-state-cricket-association-president-sujith-somasundar-vice-president ; https://www.tribuneindia.com/news/sports/former-cricketer-venkatesh-prasad-wins-ksca-presidential-election ; https://www.crictracker.com/cricket-news/venkatesh-prasad-appointed-unopposed-as-ksca-president-before-election-7717/. Accessed 2 December 2026.
+6. Wisden, report on the Venkatesh Prasad and Aakash Chopra social media feud over KL Rahul; Sportskeeda, "Wants to gag views", February 2023 (via search results). https://www.wisden.com/series/australia-in-india-2022/cricket-news/venkatesh-prasad-aakash-chopra-vile-video-social-media-feud-kl-rahul ; https://sportskeeda.com/cricket/news-wants-gag-views-venkatesh-prasad-hits-back-aakash-chopra-amid-kl-rahul-row. Accessed 29 December 2026.
+7. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Venkatesh Prasad", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Venkatesh_Prasad and https://en.wikipedia.org/wiki/Venkatesh_Prasad. Measured 2026-12-29.

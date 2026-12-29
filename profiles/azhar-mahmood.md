@@ -98,6 +98,36 @@ Azhar Mahmood played one of Pakistan's three matches at the 2007 World Cup [4].
 | Durability | 7/10 | 176 first-class and 319 List A matches; county and franchise cricket until 2016, when he turned 41 [1]. |
 | Leadership | 4/10 | Never captained Pakistan; later a national coach [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **34** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **49** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [8]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 2,906 views a month, December 2025 to November 2026 | 45% | 40 | 18.1 |
+| Sustained attention | 3,340 views in the median month since July 2015 | 30% | 42 | 12.5 |
+| Global reach | 9 Wikipedia language editions | 25% | 15 | 3.8 |
+| **Total** |  | 100% |  | **34** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Durability 7, Match impact and balance 6, Versatility 6, Batting 5 | 35% | 60 | 21.0 |
+| Career weight | 21 Tests, 143 ODIs | 25% | 82 | 20.4 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | Pakistan bowling coach 2016-2019; acting Test head coach from June 2025 | 15% | 50 | 7.5 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **49** |
+
+- **Not counted against the player:** the Indian Cricket League ban, a contract dispute.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Hundred and fifty, both unbeaten, on Test debut**, v South Africa, Rawalpindi, 1997 [3].
@@ -119,7 +149,10 @@ Azhar Mahmood played one of Pakistan's three matches at the 2007 World Cup [4].
 ## Off-field and context
 
 - **Selection:** Wikipedia's account of his omissions cites weight gain and "mediocre performances in ODIs" [1].
-- **ICL:** see Career arc [1].
+
+## Controversies
+
+- **Indian Cricket League.** He signed for the unofficial league and was released from his PCB central contract [1]. In February 2009 the Sindh High Court suspended the ban on Pakistan's ICL players [7].
 
 ## Sources
 
@@ -129,3 +162,5 @@ Azhar Mahmood played one of Pakistan's three matches at the 2007 World Cup [4].
 4. cricketweb.net StatsSpider scorecard, Ireland v Pakistan, Sabina Park, 17 March 2007. https://www.cricketweb.net/statsspider/oneday/2539.php. Accessed 25 December 2026.
 5. Wisden, "Wisden's Test innings of the 1990s, No. 3: Azhar Mahmood's 132" (via search results). https://www.wisden.com/cricket-news/wisdens-test-innings-of-the-1990s-no-3-azhar-mahmoods-132. Accessed 25 December 2026.
 6. Dawn, "Pakistan Cricket Board appoints Azhar Mahmood as acting red-ball head coach", June 2025; ESPN, "Azhar Mahmood ends coaching stint with Pakistan Test side", December 2025 (via search results). https://www.dawn.com/news/1921201 ; https://africa.espn.com/cricket/story/_/id/47322686/azhar-mahmood-ends-coaching-stint-pakistan-test-side. Accessed 25 December 2026.
+7. CricketArchive, reports on the Sindh High Court and the ICL ban, February 2009 (via search results). https://cricketarchive.com/Archive/Articles/9/9367.html. Accessed 29 December 2026.
+8. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Azhar Mahmood", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Azhar_Mahmood and https://en.wikipedia.org/wiki/Azhar_Mahmood. Measured 2026-12-29.

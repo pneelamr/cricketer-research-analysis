@@ -104,6 +104,35 @@ Totals: 1 + 1 + 0 + 1 + 1 + 2 + 0 + 2 = 8 wickets; 36 + 29 + 52 + 42 + 44 + 26 +
 | Batting contribution | 5/10 | Test average 30.57 with 71 on debut, but 51 runs in 22 ODIs [1][2]. |
 | Longevity | 3/10 | An international career of under two years [1][3]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **37** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **43** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [10]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 3,968 views a month, December 2025 to November 2026 | 45% | 44 | 19.7 |
+| Sustained attention | 3,657 views in the median month since July 2015 | 30% | 43 | 12.9 |
+| Global reach | 10 Wikipedia language editions | 25% | 17 | 4.2 |
+| **Total** |  | 100% |  | **37** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Big-match impact 8, Swing and new-ball skill 7, Control and economy 6, Batting contribution 5 | 35% | 65 | 22.8 |
+| Career weight | 8 Tests, 22 ODIs | 25% | 57 | 14.3 |
+| Honours | winner's squad, 1983 World Cup (10) | 25% | 10 | 2.5 |
+| Leadership and service | Coached Mumbai and Punjab | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **43** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Bowled Gordon Greenidge in the 1983 World Cup final**, the first West Indies wicket [6][7].
@@ -120,6 +149,10 @@ Totals: 1 + 1 + 0 + 1 + 1 + 2 + 0 + 2 = 8 wickets; 36 + 29 + 52 + 42 + 44 + 26 +
 
 - **Family:** he has two daughters [1].
 
+## Controversies
+
+- **Claim about his omission, 1984.** In October 2025, criticising debates about religion in team selection, he said that he, Navjot Singh Sidhu and Mohinder Amarnath, whom he described as all Sikhs, had been dropped from the India side just after Indira Gandhi's assassination in 1984 [9]. This is his own account; no independent confirmation of the selectors' reasons was found.
+
 ## Sources
 
 1. Wikipedia, "Balwinder Sandhu" (infobox source: CricketArchive, 30 September 2008). https://en.wikipedia.org/wiki/Balwinder_Sandhu. Accessed 27 November 2026.
@@ -130,3 +163,5 @@ Totals: 1 + 1 + 0 + 1 + 1 + 2 + 0 + 2 = 8 wickets; 36 + 29 + 52 + 42 + 44 + 26 +
 6. Wikipedia, "1983 Cricket World Cup final". https://en.wikipedia.org/wiki/1983_Cricket_World_Cup_final. Accessed 27 November 2026.
 7. ESPNcricinfo, "That catch, that inswinger" (https://www.espncricinfo.com/story/that-catch-that-inswinger-355541) and "Gordon Greenidge loses his off stump to Balwinder Sandhu in the 1983 World Cup final" (https://www.espncricinfo.com/print/story/795085); both via search results. Accessed 27 November 2026.
 8. The Cricket Monthly, "India's endless dream run" (via search results). https://www.thecricketmonthly.com/story/1371805/india-s-endless-dream-run. Accessed 27 November 2026.
+9. News Arena India, "Cricket unites, don't drag religion into game: Sandhu", October 2025 (via search results). https://newsarenaindia.com/sports/cricket-unites-don-t-drag-religion-into-game-sandhu/60006. Accessed 29 December 2026.
+10. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Balwinder Sandhu", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Balwinder_Sandhu and https://en.wikipedia.org/wiki/Balwinder_Sandhu. Measured 2026-12-29.

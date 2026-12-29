@@ -46,7 +46,7 @@ Notes on the table:
 - **PSL, 2016.** The leading run-scorer of the first PSL season, with 335 runs in seven innings for Lahore Qalandars [1].
 - **Fitness, 2017.** He failed a fitness test before the Champions Trophy and was replaced by Haris Sohail. On 12 July 2017 he lost his central contract over persistent fitness problems [1].
 - **Recall and exit, 2019.** He was recalled for the ODIs against Australia in the UAE in March 2019 and fined 20% of his match fee for breaking curfew. In October he made two golden ducks against Sri Lanka, equalling Tillakaratne Dilshan's record of ten T20I ducks, and was dropped [1].
-- **Ban, 2020–2021.** Provisionally suspended on 20 February 2020 (see Off-field) [1][3].
+- **Ban, 2020–2021.** Provisionally suspended on 20 February 2020 (see Controversies) [1][3].
 - **Domestic return, 2024.** 517 runs in seven matches for WAPDA in the President's Trophy Grade-I [5].
 
 ## Pakistan's World Cups, 2007–2023
@@ -118,6 +118,35 @@ Across both: 404 runs at 36.73 (strike rate 84.17) in 14 matches, with 16 catche
 | Fielding and keeping | 7/10 | 139 international catches and 15 stumpings [1]. |
 | Discipline and professionalism | 2/10 | Fitness failures, a curfew fine and an anti-corruption ban [1][3]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **43** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **27** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [6]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 5,664 views a month, December 2025 to November 2026 | 45% | 48 | 21.6 |
+| Sustained attention | 7,626 views in the median month since July 2015 | 30% | 51 | 15.4 |
+| Global reach | 14 Wikipedia language editions | 25% | 23 | 5.8 |
+| **Total** |  | 100% |  | **43** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Fielding and keeping 7, Technique and shot range 6, Big-match impact 6, Consistency 5 | 35% | 60 | 21.0 |
+| Career weight | 16 Tests, 121 ODIs, 84 T20Is | 25% | 82 | 20.6 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | Anti-corruption ban for failing to report approaches, 2020-21 (-12); board suspension and curfew fine, 2015-2019 (-3) | deduction | - | -15 |
+| **Total** |  | 100% |  | **27** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Test hundred on debut:** 129 v New Zealand, Dunedin, 2009 [1].
@@ -133,9 +162,12 @@ Across both: 404 runs at 36.73 (strike rate 84.17) in 14 matches, with 16 catche
 
 ## Off-field and context
 
-- **Anti-corruption ban, 2020–2021.** He was provisionally suspended on 20 February 2020. In April 2020 the PCB banned him for three years for failing to report approaches from a bookmaker. An independent adjudicator cut the ban to 18 months in July 2020. In February 2021 the Court of Arbitration for Sport reduced it to 12 months, already served, and fined him PKR 4.25 million, about US$27,000 [1][3].
 - **Health, 2013.** He had mild seizures while playing for Barbados Tridents in the CPL, and a neurologist cleared him on 6 September 2013 [1].
+
+## Controversies
+
 - **Discipline, 2015–2019.** In 2015 he was suspended for attending a party without PCB permission, then cleared to tour. In 2016 he was dropped from the T20 side and a training camp for disciplinary reasons, and in 2019 he was fined for breaking curfew [1].
+- **Anti-corruption ban, 2020–2021.** He was provisionally suspended on 20 February 2020. In April 2020 the PCB banned him for three years for failing to report approaches from a bookmaker. An independent adjudicator cut the ban to 18 months in July 2020. In February 2021 the Court of Arbitration for Sport reduced it to 12 months, already served, and fined him PKR 4.25 million, about US$27,000 [1][3].
 - **Other incidents.** Wikipedia reports a 2014 traffic arrest in Lahore, a 2017 public dispute with coach Mickey Arthur and a 2018 claim of a spot-fixing offer; these were read only through an automated summary and are unconfirmed [1].
 
 ## Sources
@@ -145,3 +177,4 @@ Across both: 404 runs at 36.73 (strike rate 84.17) in 14 matches, with 16 catche
 3. Dawn, "Umar Akmal's 18-month ban reduced to one year, cricketer fined Rs4.25m", 26 February 2021 (via search results). https://www.dawn.com/news/1609523. Accessed 25 December 2026.
 4. cricketweb.net StatsSpider scorecards of Pakistan's World Cup matches: 2011, https://www.cricketweb.net/statsspider/oneday/3105.php , /3109.php , /3115.php , /3123.php , /3139.php , /3142.php , /3147.php ; 2015, /3602.php , /3608.php , /3620.php , /3622.php , /3626.php , /3639.php , /3642.php. Accessed 25 December 2026.
 5. Geo Super, "'It hurts': Umar Akmal on prolonged absence from Pakistan cricket", March 2026 (via search results). https://www.geosuper.tv/latest/54661-it-hurts-umar-akmal-on-prolonged-absence-from-pakistan-cricket. Accessed 25 December 2026.
+6. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Umar Akmal", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Umar_Akmal and https://en.wikipedia.org/wiki/Umar_Akmal. Measured 2026-12-29.

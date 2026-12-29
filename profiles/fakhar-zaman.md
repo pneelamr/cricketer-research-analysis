@@ -121,6 +121,35 @@ Across both: 406 runs at 36.91 (strike rate 100.00) in 12 matches, with one hund
 | Fielding | 6/10 | 106 international catches to March 2026 [1]. |
 | Leadership or influence | 3/10 | No international captaincy recorded [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **44** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **43** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [9]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 8,251 views a month, December 2025 to November 2026 | 45% | 52 | 23.5 |
+| Sustained attention | 7,941 views in the median month since July 2015 | 30% | 52 | 15.6 |
+| Global reach | 13 Wikipedia language editions | 25% | 22 | 5.4 |
+| **Total** |  | 100% |  | **44** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Big-match impact 9, Technique and shot range 7, Consistency 6, Longevity and durability 6 | 35% | 70 | 24.5 |
+| Career weight | 3 Tests, 92 ODIs, 120 T20Is | 25% | 79 | 19.8 |
+| Honours | ICC Team of the Year (10); winner's squad, 2017 Champions Trophy (10) | 25% | 20 | 5.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | Two-match PSL ban for ball-tampering, 2026 (he denied it; appeal rejected) (-6) | deduction | - | -6 |
+| **Total** |  | 100% |  | **43** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **First Pakistani to score an ODI double hundred:** 210* v Zimbabwe, 2018 [1].
@@ -140,7 +169,11 @@ Across both: 406 runs at 36.91 (strike rate 100.00) in 12 matches, with one hund
 ## Off-field and context
 
 - **Business:** he launched a grooming brand, FZ39, in Lahore in February 2024 and a cricket academy in Melbourne in January 2024 [1].
-- No sanctions are recorded in the sources consulted.
+
+## Controversies
+
+- **Show-cause notice, October 2024.** The PCB served him a notice for a post on X questioning Babar Azam's omission from the Test side against England. The board said it breached his central contract; he replied that he had felt compelled to give his opinion [7].
+- **Ball-tampering ban, PSL 2026.** On 31 March 2026 he was suspended for two matches after being found guilty of a Level 3 ball-tampering offence in Lahore Qalandars' match against Karachi Kings. He denied the charge, and a technical committee rejected his appeal [8].
 
 ## Sources
 
@@ -150,3 +183,6 @@ Across both: 406 runs at 36.91 (strike rate 100.00) in 12 matches, with one hund
 4. Al Jazeera, "ICC Champions Trophy 2025: Blow to Pakistan as Zaman out of tournament", 20 February 2025; ESPNcricinfo (via search results). https://www.aljazeera.com/sports/2025/2/20/icc-champions-trophy-2025-pakistan-blow-as-zaman-ruled-out-of-tournament ; https://www.espncricinfo.com/ci/content/story/1473916.html. Accessed 25 December 2026.
 5. Al Jazeera, "Pakistan beat Sri Lanka as Zaman's century turns thrilling tri-series final", 31 October 2026; CricTracker (via search results). https://www.aljazeera.com/sports/2026/10/31/pakistan-beat-sri-lanka-as-zaman-century-turns-thrilling-tri-series-final ; https://www.crictracker.com/cricket-news/fakhar-zamans-127-overpowers-sri-lanka-as-pakistan-triumph-in-odi-tri-series-7031/. Accessed 25 December 2026.
 6. Wikipedia, "Imam-ul-Haq". https://en.wikipedia.org/wiki/Imam-ul-Haq. Accessed 25 December 2026.
+7. Dawn, "Fakhar served show-cause notice for violating PCB central contract", October 2024; CricTracker, "Fakhar Zaman responds to PCB's show-cause notice" (via search results). https://www.dawn.com/news/1865240 ; https://crictracker.com/cricket-news/fakhar-zaman-responds-to-pcbs-show-cause-notice. Accessed 29 December 2026.
+8. Al Jazeera, "Pakistan cricketer Fakhar Zaman handed two-match PSL ban for ball tampering", 31 March 2026; Outlook India, "Fakhar Zaman ball-tampering ban appeal rejected" (via search results). https://www.aljazeera.com/sports/2026/3/31/pakistan-cricketer-fakhar-zaman-handed-two-match-psl-ban-for-ball-tampering ; https://www.outlookindia.com/amp/story/sports/cricket/pakistan-super-league-2026-fakhar-zaman-ball-tampering-ban-appeal-rejected. Accessed 29 December 2026.
+9. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Fakhar Zaman (cricketer)", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Fakhar_Zaman_(cricketer) and https://en.wikipedia.org/wiki/Fakhar_Zaman_(cricketer). Measured 2026-12-29.

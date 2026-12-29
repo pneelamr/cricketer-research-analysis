@@ -97,6 +97,35 @@ Wikipedia, drawing on ESPNcricinfo commentary from 2025, describes [1]:
 | Big-match impact | 5/10 | 10 wickets in four World Cup matches [2]. |
 | Batting and fielding contribution | 4/10 | 23 international catches [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **32** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **35** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [3]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 2,281 views a month, December 2025 to November 2026 | 45% | 37 | 16.8 |
+| Sustained attention | 2,783 views in the median month since July 2015 | 30% | 40 | 11.9 |
+| Global reach | 7 Wikipedia language editions | 25% | 12 | 2.9 |
+| **Total** |  | 100% |  | **32** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Wicket-taking threat 6, Control and economy 6, Variation and skill range 6, Durability and workload 5 | 35% | 58 | 20.1 |
+| Career weight | 2 Tests, 22 ODIs, 29 T20Is | 25% | 58 | 14.6 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **35** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Player of the match**, third ODI v Sri Lanka, 16 November 2025 [1].
@@ -108,11 +137,12 @@ Wikipedia, drawing on ESPNcricinfo commentary from 2025, describes [1]:
 - **T20Is:** his last T20I listed is against Sri Lanka on 7 January 2026 [1].
 - **Leagues:** Multan Sultans in 2026 [1].
 
-## Off-field and context
+## Controversies
 
-- No sanctions are recorded in the sources consulted.
+No notable controversy, sanction or disciplinary case was found, either in the sources used for this dossier or in a web search on 29 December 2026.
 
 ## Sources
 
 1. Wikipedia, "Mohammad Wasim Jr." (infobox cites ESPNcricinfo, 4 April 2025; the end of the page read only through an automated summary). https://en.wikipedia.org/wiki/Mohammad_Wasim_Jr. Accessed 25 December 2026.
 2. ESPN scorecards of Pakistan's 2023 World Cup matches. https://www.espn.com/cricket/series/8039/scorecard/1384417/utils , /1384422/utils , /1384426/utils , /1384435/utils. Accessed 25 December 2026.
+3. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Mohammad Wasim Jr.", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Mohammad_Wasim_Jr. and https://en.wikipedia.org/wiki/Mohammad_Wasim_Jr.. Measured 2026-12-29.

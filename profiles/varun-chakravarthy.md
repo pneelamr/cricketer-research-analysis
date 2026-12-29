@@ -132,6 +132,35 @@ Notes on the tables:
 | Big-match impact | 8/10 | 5 for 42 and four knockout wickets in the 2025 Champions Trophy; 14 wickets at the 2026 World Cup |
 | Batting and fielding | 2/10 | T20I batting average 1.60; 11 T20I catches |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **50** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **46** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [8]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 40,451 views a month, December 2025 to November 2026 | 45% | 71 | 31.8 |
+| Sustained attention | 6,247 views in the median month since July 2015 | 30% | 49 | 14.7 |
+| Global reach | 9 Wikipedia language editions | 25% | 15 | 3.8 |
+| **Total** |  | 100% |  | **50** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Wicket-taking threat 9, Variation and skill range 8, Durability and workload 8, Big-match impact 8 | 35% | 82 | 28.9 |
+| Career weight | 4 ODIs, 50 T20Is | 25% | 53 | 13.3 |
+| Honours | winner's squad, 2025 Champions Trophy, 2026 T20 World Cup (20) | 25% | 20 | 5.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | IPL fine, 2025 (-1) | deduction | - | -1 |
+| **Total** |  | 100% |  | **46** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **No. 1 in the ICC T20I bowling rankings,** first on 17 September 2025. He was the third Indian to top the list, after Bumrah and Bishnoi [5].
@@ -173,6 +202,10 @@ Notes on the tables:
   - His father, Vinod Chakravarthy, is an Indian Telecommunication Service officer with BSNL, and his mother is Malini.
   - He married Neha Khedekar in Chennai on 11 December 2020.
 
+## Controversies
+
+- **No major controversy was found.** In May 2025 he was fined 25% of his match fee and given a demerit point for his send-off of Dewald Brevis in Kolkata's IPL match against Chennai [7].
+
 ## Sources
 
 All accessed 26 November 2026. "Snippet" means the page refused automated access, or was not opened, and the fact was read from search results.
@@ -183,3 +216,5 @@ All accessed 26 November 2026. "Snippet" means the page refused automated access
 4. ESPNcricinfo, Nagraj Gollapudi, "T20 World Cup 2026, India vs Pakistan: how Varun Chakravarthy became the world's best T20I spinner", 13 February 2026. https://africa.espn.com/cricket/story/_/id/47920392/t20-world-cup-2026-india-vs-pakistan-how-varun-chakravarthy-became-world-best-t20i-spinner
 5. ICC, "India spinner becomes No.1 ranked T20I bowler for first time", 17 September 2025, and "Chakaravarthy is new No. 1 in ICC Men's T20I Bowling Rankings"; Republic World, "Varun Chakaravarthy tightens grip on ICC T20I bowling rankings, becomes highest-rated Indian bowler in T20Is", 17 December 2025 (snippets). https://www.icc-cricket.com/news/india-spinner-becomes-no-1-ranked-t20i-bowler-for-first-time and https://www.icc-cricket.com/media-releases/chakaravarthy-is-new-no-1-in-icc-men-s-t20i-bowling-rankings and https://www.republicworld.com/cricket/varun-chakaravarthy-tightens-grip-on-icc-t20i-bowling-rankings-after-ipl-2026-auction-becomes-highest-rated-indian-bowler-in-t20is and, for his overtaking Rashid Khan, Outlook India, "Varun Chakaravarthy overtakes Rashid Khan to lead ICC T20 bowling rankings" https://www.outlookindia.com/sports/cricket/varun-chakaravarthy-surpasses-rashid-khan-icc-t20-rankings
 6. MyKhel, "Most wickets in T20 World Cup 2026: top 10 bowlers", 8 March 2026; InsideSport, Varun Chakravarthy's 2026 World Cup split; Wisden, "Is Varun Chakaravarthy, the top-ranked bowler in the world, an obvious pick for the T20 World Cup final?"; NewsBytes, "Varun Chakravarthy's 2026 T20 WC in two halves"; CricTracker, "'If Abhishek is backed, why not Varun?' - Virender Sehwag defends mystery spinner ahead of final" (snippets). https://www.mykhel.com/cricket/most-wickets-in-t20-world-cup-2026-top-10-bowlers-team-wise-top-3-on-march-8-latest-numbers-418307.html and https://www.insidesport.in/?p=1204034 and https://www.wisden.com/series/icc-mens-t20-world-cup-2026/cricket-news/t20-world-cup-final-what-can-india-do-about-varun-chakaravarthy-misfiring-no1-bowler-in-the-world and https://www.newsbytesapp.com/news/sports/varun-chakravarthy-s-2026-t20-wc-in-two-halves/story and https://www.crictracker.com/cricket-news/t20-world-cup-2026-if-abhishek-is-backed-why-not-varun-virender-sehwag-defends-mystery-spinner-ahead-of-final/
+7. IPL, "Code of conduct breach: Match 57, KKR vs CSK", May 2025 (via search results). https://www.iplt20.com/news/article/code-of-conduct-breach-match-57-kkr-vs-csk. Accessed 29 December 2026.
+8. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Varun Chakravarthy", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Varun_Chakravarthy and https://en.wikipedia.org/wiki/Varun_Chakravarthy. Measured 2026-12-29.

@@ -82,6 +82,35 @@ Hasan Jamil was a member of Pakistan's squad for the 1979 World Cup in England b
 | Fielding | 3/10 | One ODI catch; no source comments on his fielding [2]. |
 | Durability | 5/10 | 120 first-class matches from 1969–70 to 1984–85 [1][3]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **4** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **26** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [6]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 54 views a month, December 2025 to November 2026 | 45% | 1 | 0.5 |
+| Sustained attention | 74 views in the median month since July 2015 | 30% | 1 | 0.3 |
+| Global reach | 7 Wikipedia language editions | 25% | 12 | 2.9 |
+| **Total** |  | 100% |  | **4** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Durability 5, Batting 4, Bowling 4, Match impact and balance 4 | 35% | 42 | 14.9 |
+| Career weight | 6 ODIs | 25% | 30 | 7.6 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | National selector | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **26** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Man of the Match**, Pakistan v India, 2nd ODI, Sialkot, 12 October 1978 [1].
@@ -92,6 +121,10 @@ Hasan Jamil was a member of Pakistan's squad for the 1979 World Cup in England b
 - **Selector:** he served on Pakistan's national selection committee [1].
 - **Club cricket administration:** general manager of cricket at the Arabian Sea Country Club in Karachi [1].
 
+## Controversies
+
+No notable controversy, sanction or disciplinary case was found, either in the sources used for this dossier or in a web search on 29 December 2026.
+
 ## Sources
 
 1. Wikipedia, "Hasan Jamil". https://en.wikipedia.org/wiki/Hasan_Jamil. Accessed 3 December 2026.
@@ -99,3 +132,4 @@ Hasan Jamil was a member of Pakistan's squad for the 1979 World Cup in England b
 3. CricketArchive, Hasan Jamil; Dawn, October 2015; The News, "Cricketer Hasan Jamil laid to rest" (via search results). https://www.cricketarchive.com/Archive/Players/1/1484/1484.html ; https://www.dawn.com/news/1211549 ; https://thenews.com.pk/print/66602-cricketer-hasan-jamil-laid-to-rest. Accessed 3 December 2026.
 4. Wikipedia, "1979 Cricket World Cup squads". https://en.wikipedia.org/wiki/1979_Cricket_World_Cup_squads. Accessed 3 December 2026.
 5. Cricinfo archive scorecards, 1979 World Cup: Canada v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/CAN_PAK_WC79_ODI4_09JUN1979.html ; Pakistan v Australia, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/PAK_AUS_WC79_ODI7_13-14JUN1979.html ; England v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/ENG_PAK_WC79_ODI12_16JUN1979.html ; semi-final, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/WI_PAK_WC79_ODI-SEMI2_20JUN1979.html. Accessed 3 December 2026.
+6. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Hasan Jamil", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Hasan_Jamil and https://en.wikipedia.org/wiki/Hasan_Jamil. Measured 2026-12-29.

@@ -47,7 +47,7 @@ Taking this as **Shoaib Akhtar**, the Rawalpindi fast bowler known as the "Rawal
 - **2003 World Cup.** He bowled the 161.3 km/h delivery against England at Cape Town (see Records). Pakistan did poorly at the tournament, Wikipedia says, and he was dropped afterwards [1][3].
 - **2003–2004.** Banned for ball tampering in a triangular series in Sri Lanka, and banned again for abusing South Africa's Paul Adams. In 2004 he left the field during the India series citing injury, and Inzamam-ul-Haq questioned his commitment. A PCB medical panel examined the case, and officials dismissed the suspicions [1].
 - **England, 2005.** 17 wickets in three home Tests, the most in the series. Michael Vaughan said he was "a big difference between the two teams" [1].
-- **Doping, 2006.** Suspended with Mohammad Asif in October 2006 after testing positive for nandrolone, he was banned for two years. An appeal tribunal cleared him in December (see Off-field) [1].
+- **Doping, 2006.** Suspended with Mohammad Asif in October 2006 after testing positive for nandrolone, he was banned for two years. An appeal tribunal cleared him in December (see Controversies) [1].
 - **2007.** He was ruled out of the World Cup on 1 March, minutes before the squad left. In September he was sent home from the World Twenty20 squad after hitting Mohammad Asif with a bat in a dressing-room argument [1].
 - **Last Test, December 2007**, against India at Bangalore [2].
 - **Five-year ban, 2008.** Banned in April 2008 for breaching the players' code of conduct; an appeal tribunal suspended the ban in May so he could play in the IPL [1].
@@ -100,6 +100,36 @@ Totals: 3 wickets at 40.67, economy 5.08; no catches [4].
 | Big-match impact | 6/10 | 17 wickets against England in 2005; 3 wickets at 40.67 at the 2011 World Cup [1][4]. |
 | Batting and fielding contribution | 2/10 | Test batting average 10.07; 34 international catches [2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **56** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **23** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [6]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 24,808 views a month, December 2025 to November 2026 | 45% | 65 | 29.3 |
+| Sustained attention | 24,788 views in the median month since July 2015 | 30% | 65 | 19.5 |
+| Global reach | 17 Wikipedia language editions | 25% | 28 | 7.1 |
+| **Total** |  | 100% |  | **56** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Wicket-taking threat 9, Variation and skill range 7, Versatility across formats and conditions 7, Big-match impact 6 | 35% | 72 | 25.4 |
+| Career weight | 46 Tests, 163 ODIs, 15 T20Is | 25% | 87 | 21.8 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | Ball-tampering ban, 2003 (-6); ban for abusing an opponent, 2003 (-6); ban for striking a team-mate with a bat, 2007 (-6); multi-year PCB ban for breaching its code, 2008 (-6) | deduction | - | -24 |
+| **Total** |  | 100% |  | **23** |
+
+- **Not counted against the player:** the 2006 doping ban, which an appeal tribunal overturned.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Fastest recorded delivery: 161.3 km/h (100.23 mph)**, against England at Newlands, Cape Town, on 22 February 2003, according to Guinness World Records. The ICC has said speed guns vary too much for any single reading to be official. Wikipedia counts him as one of three bowlers recorded above 100 mph [1][3].
@@ -113,8 +143,9 @@ Totals: 3 wickets at 40.67, economy 5.08; no catches [4].
 - **Television:** appearances include *22 Qadam* (2024) and the Netflix documentary *The Greatest Rivalry: India vs Pakistan* (2025) [1].
 - **Commentary on players:** criticised in February 2023 for saying Babar Azam was not a "brand" [1].
 
-## Off-field and context
+## Controversies
 
+- **Ball-tampering and abuse bans, 2003–2004.** He was banned for ball-tampering in a triangular series in Sri Lanka, and again for abusing Paul Adams of South Africa [1].
 - **Doping, 2006.** He tested positive for nandrolone with Mohammad Asif. On 1 November 2006 the PCB banned him for two years and Asif for one. On 5 December an appeal tribunal cleared him by two votes to one. In July 2007 the Court of Arbitration for Sport dropped WADA's challenge, ruling that it had no jurisdiction [1].
 - **Bat incident, 2007.** The argument with Mohammad Asif began, Wikipedia says, after Asif and Shahid Afridi mocked him for comparing himself with Imran Khan. He was found at fault, sent home and banned; Wikipedia describes the ban both as five matches and as 13 [1].
 - **Five-year ban, 2008.** Imposed on 1 April 2008 for breaching the code of conduct. PCB chairman Nasim Ashraf brought a Rs 100 million defamation claim, dropped on 5 May after a reconciliation [1].
@@ -128,3 +159,4 @@ Totals: 3 wickets at 40.67, economy 5.08; no catches [4].
 3. Guinness World Records, "Fastest delivery of a cricket ball (male)"; ESPNcricinfo report of the over to Nick Knight, 2003 (via search results). https://www.guinnessworldrecords.com/world-records/fastest-bowl-of-a-cricket-ball.html ; https://www.espncricinfo.com/print/story/126897. Accessed 25 December 2026.
 4. cricketweb.net StatsSpider scorecards of Pakistan's 2011 World Cup matches. https://www.cricketweb.net/statsspider/oneday/3105.php , /3109.php , /3123.php. Accessed 25 December 2026.
 5. ESPNcricinfo, "Shoaib Akhtar to retire after World Cup"; Dawn, "Shoaib Akhtar confirms international retirement", 17 March 2011 (via search results). https://www.espncricinfo.com/ci/content/story/506599.html ; https://dawn.com/2011/03/17/cricket-shoaib-akhtar-confirms-international-retirement. Accessed 25 December 2026.
+6. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Shoaib Akhtar", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Shoaib_Akhtar and https://en.wikipedia.org/wiki/Shoaib_Akhtar. Measured 2026-12-29.

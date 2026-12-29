@@ -56,7 +56,7 @@ Notes on the tables:
 - **Record partnership, 1998.** At Cuttack on 9 April 1998 he and Azharuddin added an unbroken 275 for the fourth wicket against Zimbabwe after India were 26 for 3. Wisden recorded it as the highest ODI partnership for any wicket at the time [6].
 - **Captaincy, 1998–99.** He led India in 13 ODIs when Azharuddin and later Tendulkar were unavailable, winning 8 [5].
 - **1999 World Cup.** He scored a hundred against Australia and 285 runs in the tournament [4].
-- **Ban, 2000.** His international career ended with the match-fixing inquiry of 2000 (see Off-field and context). The Delhi High Court set aside his ban in January 2003 and he went back to Ranji Trophy cricket, but he was never picked for India again [1].
+- **Ban, 2000.** His international career ended with the match-fixing inquiry of 2000 (see Controversies). The Delhi High Court set aside his ban in January 2003 and he went back to Ranji Trophy cricket, but he was never picked for India again [1].
 
 ## Azharuddin's World Cups
 
@@ -109,11 +109,42 @@ Total runs: 93 + 144 + 285 = 522, in 15 completed innings [4]. The 1992 figures 
 | Leadership or influence | 6/10 | 8 wins in 13 ODIs as captain [5]. |
 | Longevity and durability | 5/10 | Eight-year international career ended at 29 by the ban [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **52** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **56** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [10]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 17,626 views a month, December 2025 to November 2026 | 45% | 61 | 27.5 |
+| Sustained attention | 19,613 views in the median month since July 2015 | 30% | 62 | 18.7 |
+| Global reach | 14 Wikipedia language editions | 25% | 23 | 5.8 |
+| **Total** |  | 100% |  | **52** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Fielding 9, Big-match impact 8, Consistency 7, Technique and shot range 6 | 35% | 75 | 26.2 |
+| Career weight | 15 Tests, 196 ODIs | 25% | 85 | 21.2 |
+| Honours | Arjuna Award (5) | 25% | 5 | 1.2 |
+| Leadership and service | Captained India in 13 ODIs | 15% | 50 | 7.5 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **56** |
+
+- **Not counted against the player:** the BCCI's 2000 match-fixing ban, which the Delhi High Court set aside in 2003.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Highest ODI partnership at the time:** 275* for the fourth wicket with Azharuddin v Zimbabwe at Cuttack, 9 April 1998, beating Pakistan's 263 [6]. It has since been passed.
 - **1996 World Cup:** Player of the Match v Zimbabwe at Kanpur [4].
 - **Trophies:** 1995 Asia Cup winner and 1989 Under-19 Asia Cup winner [1].
+- **Also listed** in Wikipedia's award categories: the Arjuna Award [10].
 
 ## After playing
 
@@ -123,8 +154,11 @@ Total runs: 93 + 144 + 285 = 522, in 15 completed innings [4]. The 1992 figures 
 
 ## Off-field and context
 
-- **Match-fixing ban:** after the CBI's report into match-fixing, the BCCI announced its penalties on 5 December 2000: life bans for Azharuddin and Ajay Sharma, and five-year bans from playing for Jadeja and Manoj Prabhakar [8][9]. Wikipedia gives a different sequence, describing a life ban dated 3 June 2000 that was later reduced to five years [1]. He challenged the ban, and on 27 January 2003 the Delhi High Court set it aside, holding the inquiry one-sided and its evidence inadmissible [1].
 - **Personal:** he married Aditi Jaitly, daughter of the politician Jaya Jaitly, in 2001 [1].
+
+## Controversies
+
+- **Match-fixing ban:** after the CBI's report into match-fixing, the BCCI announced its penalties on 5 December 2000: life bans for Azharuddin and Ajay Sharma, and five-year bans from playing for Jadeja and Manoj Prabhakar [8][9]. Wikipedia gives a different sequence, describing a life ban dated 3 June 2000 that was later reduced to five years [1]. He challenged the ban, and on 27 January 2003 the Delhi High Court set it aside, holding the inquiry one-sided and its evidence inadmissible [1].
 
 ## Sources
 
@@ -137,3 +171,4 @@ Total runs: 93 + 144 + 285 = 522, in 15 completed innings [4]. The 1992 figures 
 7. Cricinfo archive, "1991/92 World Cup: India averages". https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC92/AVS/WC92_AVS_IND.html. Accessed 2 December 2026.
 8. Irish Times, "Indians hand Azharuddin a life ban", December 2000 (via search results). https://www.irishtimes.com/sport/indians-hand-azharuddin-a-life-ban-1.1119751. Accessed 2 December 2026.
 9. Rajya Sabha, answer to question 191, 22 December 2000 (via search results). https://rsdebate.nic.in/bitstream/123456789/9455/1/PQ_191_22122000_S481_p1_p10.pdf. Accessed 2 December 2026.
+10. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Ajay Jadeja", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Ajay_Jadeja and https://en.wikipedia.org/wiki/Ajay_Jadeja. Measured 2026-12-29.

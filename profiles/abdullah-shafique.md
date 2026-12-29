@@ -96,6 +96,36 @@ Totals: 336 runs at 42.00, strike rate 93.33, one hundred and three fifties; 2 c
 | Longevity and durability | 5/10 | 61 internationals since 2020 [1]. |
 | Fielding | 5/10 | 36 international catches [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **33** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **38** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [6]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 3,526 views a month, December 2025 to November 2026 | 45% | 42 | 19.1 |
+| Sustained attention | 1,754 views in the median month since July 2015 | 30% | 34 | 10.3 |
+| Global reach | 8 Wikipedia language editions | 25% | 13 | 3.3 |
+| **Total** |  | 100% |  | **33** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Technique and shot range 7, Big-match impact 7, Consistency 5, Versatility across formats and conditions 5 | 35% | 60 | 21.0 |
+| Career weight | 28 Tests, 27 ODIs, 6 T20Is | 25% | 70 | 17.4 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **38** |
+
+- **Not counted against the player:** a 2024 PCB fine for returning late to the hotel, which was reported to have been refunded.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **First Pakistani to make hundreds on both first-class and T20 debut**, 2019–2020 [1].
@@ -109,9 +139,9 @@ Totals: 336 runs at 42.00, strike rate 93.33, one hundred and three fifties; 2 c
 - **West Indies, August 2026:** 160 not out and player of the match (see Career arc) [1].
 - **England, September 2026:** his last Test listed is against England on 9 September 2026 [1].
 
-## Off-field and context
+## Controversies
 
-- No sanctions are recorded in the sources consulted.
+- **Late return to the team hotel, November 2024.** Reports in March 2025 said the PCB had fined him, Salman Ali Agha and Saim Ayub Rs 500,000 each for returning late to the hotel on the white-ball tour of Australia. The board was later reported to have returned the money after the 3–0 ODI win in South Africa. It described disciplinary action as an internal matter [5].
 
 ## Sources
 
@@ -119,3 +149,5 @@ Totals: 336 runs at 42.00, strike rate 93.33, one hundred and three fifties; 2 c
 2. ESPNcricinfo, "Abdullah Shafique speeds down Pakistan way", July 2023; CricketArchive scorecard; PCB (via search results). https://www.espncricinfo.com/story/sl-vs-pakistan-2nd-test-abdullah-shafique-speeds-down-pakistan-way-1389511 ; https://cricketarchive.com/Archive/Scorecards/1290/1290752.html. Accessed 25 December 2026.
 3. ESPN scorecards of Pakistan's 2023 World Cup matches. https://www.espn.com/cricket/series/8039/scorecard/1384399/utils , /1384403/utils , /1384409/utils , /1384413/utils , /1384417/utils , /1384422/utils , /1384426/utils , /1384435/utils. Accessed 25 December 2026.
 4. Dawn, "Imam, Abdullah hit centuries as Rawalpindi Test ends in draw", March 2022 (via search results). https://www.dawn.com/news/1679001. Accessed 25 December 2026.
+5. The News, "Eight cricketers fined for violating code of conduct"; Cricket.com, "Why did PCB collect fines from Pakistan players and then return it?", March 2025 (via search results). https://thenews.com.pk/amp/1291863-eight-cricketers-fined-for-violating-code-of-conduct ; https://cricket.com/news/why-did-pcb-collect-fines-from-pakistan-players-and-then-return-it-3152025-1742040637743. Accessed 29 December 2026.
+6. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Abdullah Shafique", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Abdullah_Shafique and https://en.wikipedia.org/wiki/Abdullah_Shafique. Measured 2026-12-29.

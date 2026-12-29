@@ -104,6 +104,36 @@ Totals: 104 runs at 26.00, strike rate 83.20; 5 wickets at 32.20, economy 4.35; 
 | Durability | 6/10 | A 17-year span, broken by injury, the ICL and an abandoned retirement [1]. |
 | Leadership | 3/10 | Never captained Pakistan; four months as a selector in 2024 [6]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **40** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **48** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [8]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 4,629 views a month, December 2025 to November 2026 | 45% | 46 | 20.5 |
+| Sustained attention | 6,340 views in the median month since July 2015 | 30% | 49 | 14.8 |
+| Global reach | 11 Wikipedia language editions | 25% | 18 | 4.6 |
+| **Total** |  | 100% |  | **40** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Match impact and balance 7, Batting 6, Bowling 6, Versatility 6 | 35% | 62 | 21.9 |
+| Career weight | 46 Tests, 265 ODIs, 32 T20Is | 25% | 93 | 23.1 |
+| Honours | winner's squad, 2009 World Twenty20 (10) | 25% | 10 | 2.5 |
+| Leadership and service | Member of the national selection committee, 2024 | 15% | 25 | 3.8 |
+| Conduct | Apologised for a crude remark about Aishwarya Rai, 2023 (-3) | deduction | - | -3 |
+| **Total** |  | 100% |  | **48** |
+
+- **Not counted against the player:** the Indian Cricket League ban, a contract dispute that was lifted.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Test hat-trick**, v Sri Lanka, 2000 [1].
@@ -120,7 +150,11 @@ Totals: 104 runs at 26.00, strike rate 83.20; 5 wickets at 32.20, economy 4.35; 
 ## Off-field and context
 
 - **Retirement reversal, 2007:** announced on 20 August, revoked on 27 October [1].
+
+## Controversies
+
 - **ICL:** the PCB lifted its ban on ICL players in 2009, allowing his return [1].
+- **Aishwarya Rai remark, November 2023.** At an event about Pakistan's World Cup campaign he used the actor Aishwarya Rai in a crude comparison about the team's intent. After criticism, including from Shoaib Akhtar and Mohammad Yousuf, he apologised and called it a slip of the tongue [7].
 
 ## Sources
 
@@ -130,3 +164,5 @@ Totals: 104 runs at 26.00, strike rate 83.20; 5 wickets at 32.20, economy 4.35; 
 4. cricketweb.net StatsSpider scorecards of Pakistan's 2011 World Cup matches. https://www.cricketweb.net/statsspider/oneday/3105.php , /3109.php , /3115.php , /3123.php , /3132.php , /3139.php , /3142.php , /3147.php. Accessed 25 December 2026.
 5. Wikipedia, "Azhar Mahmood". https://en.wikipedia.org/wiki/Azhar_Mahmood. Accessed 25 December 2026.
 6. ESPNcricinfo, "Wahab and Razzaq sacked from PCB selection committee", July 2024; ICC, "PCB dismiss Razzaq and Wahab from selection committee" (via search results). https://www.espncricinfo.com/ci/content/story/1442797.html ; https://www.icc-cricket.com/news/pcb-dismiss-razzaq-and-wahab-from-selection-committee. Accessed 25 December 2026.
+7. Business Standard, "Abdul Razzaq apologises to Aishwarya Rai for inappropriate remark", 15 November 2023; Dawn Images (via search results). https://business-standard.com/entertainment/abdul-razzaq-apologises-to-aishwarya-rai-for-inappropriate-remark-here-s-why-123111500352_1.html ; https://images.dawn.com/news/1192108. Accessed 29 December 2026.
+8. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Abdul Razzaq (cricketer)", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Abdul_Razzaq_(cricketer) and https://en.wikipedia.org/wiki/Abdul_Razzaq_(cricketer). Measured 2026-12-29.

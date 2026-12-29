@@ -105,6 +105,37 @@ Total runs: 332 + 143 + 161 = 636, in 18 completed innings [6][7].
 | Leadership | 6/10 | 14 Test wins, an Indian record at the time, and 90 ODI wins; 10 wins in 23 World Cup matches [1][3][6]. |
 | Longevity and durability | 8/10 | 16 years and 433 internationals [2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **59** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **78** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [17]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 27,347 views a month, December 2025 to November 2026 | 45% | 66 | 29.8 |
+| Sustained attention | 48,460 views in the median month since July 2015 | 30% | 73 | 21.9 |
+| Global reach | 18 Wikipedia language editions | 25% | 30 | 7.5 |
+| **Total** |  | 100% |  | **59** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Technique and shot range 9, Fielding 9, Scoring tempo 8, Longevity and durability 8 | 35% | 85 | 29.7 |
+| Career weight | 99 Tests, 334 ODIs | 25% | 98 | 24.5 |
+| Honours | Wisden Cricketer of the Year (20); Padma Shri (10); Arjuna Award (5) | 25% | 35 | 8.8 |
+| Leadership and service | Captained India in 47 Tests and 174 ODIs | 15% | 100 | 15.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **78** |
+
+- **Not counted against the player:** the BCCI's 2000 life ban for match-fixing, which the Andhra Pradesh High Court set aside in 2012; and the BCCI's 1989 ban over exhibition matches, which was lifted.
+- **Reading the popularity score:** some of this traffic comes from his political career and a 2016 film about his life, not from cricket.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Hundreds in his first three Tests**, 1984–85: the first batter to do it [1][4].
@@ -126,9 +157,15 @@ Total runs: 332 + 143 + 161 = 636, in 18 completed innings [6][7].
 
 ## Off-field and context
 
-- **Match-fixing:** after the CBI's report on match-fixing in 2000, the BCCI banned him for life on 5 December 2000, with Ajay Sharma; Ajay Jadeja and Manoj Prabhakar received five-year bans [13]. Hansie Cronje had told the King Commission that Azharuddin introduced him to bookmakers [1]. A trial court upheld the ban in 2003, and on 8 November 2012 a division bench of the Andhra Pradesh High Court set it aside as illegal [1][13].
 - **Personal:** he married Naureen in 1987 and the actor Sangeeta Bijlani in 1996. His son Ayazuddin died in a motorcycle accident in September 2011 [1].
 - **Film:** *Azhar* (2016), with Emraan Hashmi in the title role, is based on his life [1].
+
+## Controversies
+
+- **BCCI ban, 1989.** After the West Indies tour, six India players were banned for playing exhibition matches in North America against the board's wishes; he was among those banned. A challenge went to the Supreme Court, and the BCCI lifted the ban unconditionally. Sources give its length variously as one year and six [14].
+- **Match-fixing:** after the CBI's report on match-fixing in 2000, the BCCI banned him for life on 5 December 2000, with Ajay Sharma; Ajay Jadeja and Manoj Prabhakar received five-year bans [13]. Hansie Cronje had told the King Commission that Azharuddin introduced him to bookmakers [1]. A trial court upheld the ban in 2003, and on 8 November 2012 a division bench of the Andhra Pradesh High Court set it aside as illegal [1][13].
+- **Hyderabad Cricket Association, 2021.** The association's apex council suspended him as president in June 2021, alleging a conflict of interest. The ombudsman reinstated him that July and temporarily disqualified five council members [15].
+- **Alleged misuse of association funds, 2023–.** He was named in police cases over purchases for the Hyderabad stadium, and in October 2024 the Enforcement Directorate summoned him in a related money-laundering inquiry. He obtained anticipatory bail and said he had been accused only because he was president at the time [16]. No outcome was found.
 
 ## Sources
 
@@ -145,3 +182,7 @@ Total runs: 332 + 143 + 161 = 636, in 18 completed innings [6][7].
 11. Hyderabad Cricket Association, legends page (via search results). https://hycricket.in/legends/azhar.html. Accessed 2 December 2026.
 12. The Shillong Times, "Azharuddin, Kodandaram take oath as Telangana MLCs", 27 April 2026, and The Week, 20 April 2026 (via search results). https://theshillongtimes.com/2026/04/27/azharuddin-kodandaram-take-oath-as-telangana-mlcs/ ; https://www.theweek.in/news/india/2026/04/20/azharuddins-ministerial-seat-in-limbo-as-telangana-governor-delays-mlc-nomination-approval.html. Accessed 2 December 2026.
 13. Irish Times, "Indians hand Azharuddin a life ban", December 2000, and Sportskeeda, "Relief for Azharuddin as court strikes down ban" (via search results). https://www.irishtimes.com/sport/indians-hand-azharuddin-a-life-ban-1.1119751 ; https://widgets.sportskeeda.com/cricket/relief-for-azharuddin-as-court-strikes-down-ban. Accessed 2 December 2026.
+14. The Asian Age, "Cricket & courts: coming full circle"; CricketThrills, on the 1989 ban (via search results). https://www.asianage.com/columnists/cricket-courts-coming-full-circle-267 ; https://cricketthrills.com/?p=6478. Accessed 29 December 2026.
+15. ESPNcricinfo, "HCA apex council suspends president Mohammad Azharuddin over conflict of interest charges"; "Mohammad Azharuddin reinstated as Hyderabad Cricket Association president", 2021 (via search results). https://www.espncricinfo.com/print/story/1266809 ; https://www.espncricinfo.com/print/story/1268623. Accessed 29 December 2026.
+16. Business Standard, "ED summons ex-cricketer Azharuddin in Rs 20 cr HCA fund mismanagement case", 3 October 2024; Deccan Herald (via search results). https://business-standard.com/india-news/ed-summons-ex-cricketer-azharuddin-in-rs-20-cr-hca-fund-mismanagement-case-124100300340_1.html ; https://deccanherald.com/india/andhra-pradesh/ed-summons-former-indian-cricket-captain-azharuddin-in-money-laundering-case-3217834. Accessed 29 December 2026.
+17. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Mohammad Azharuddin", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Mohammad_Azharuddin and https://en.wikipedia.org/wiki/Mohammad_Azharuddin. Measured 2026-12-29.

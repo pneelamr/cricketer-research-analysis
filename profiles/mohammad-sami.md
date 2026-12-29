@@ -99,6 +99,36 @@ Totals: 4 wickets at 11.00, economy 2.93; 17 runs [3].
 | Big-match impact | 4/10 | Four wickets at 11.00 at the 2007 World Cup, though in the defeat by Ireland that put Pakistan out [3]. |
 | Batting and fielding contribution | 2/10 | Averages under 12 in both formats [2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **35** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **42** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [5]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 2,741 views a month, December 2025 to November 2026 | 45% | 39 | 17.8 |
+| Sustained attention | 4,543 views in the median month since July 2015 | 30% | 45 | 13.6 |
+| Global reach | 9 Wikipedia language editions | 25% | 15 | 3.8 |
+| **Total** |  | 100% |  | **35** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Variation and skill range 6, Wicket-taking threat 5, Versatility across formats and conditions 5, Durability and workload 5 | 35% | 52 | 18.4 |
+| Career weight | 36 Tests, 87 ODIs, 13 T20Is | 25% | 80 | 20.0 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | National selector | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **42** |
+
+- **Not counted against the player:** the Indian Cricket League ban, a contract dispute.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Hat-tricks in Tests and ODIs:** Wikipedia says that he and Wasim Akram are the only bowlers to have taken both [1].
@@ -112,8 +142,11 @@ Totals: 4 wickets at 11.00, economy 2.93; 17 runs [3].
 
 ## Off-field and context
 
-- **ICL ban:** see Career arc [1].
 - **BPL, 2013.** Retained by Duronto Rajshahi but unable to play after disagreements between the PCB and the Bangladesh board kept Pakistani players out [1].
+
+## Controversies
+
+- **ICL ban.** He joined the unofficial Indian Cricket League after the December 2007 tour of India and was barred from international and domestic cricket in Pakistan [1].
 
 ## Sources
 
@@ -121,3 +154,4 @@ Totals: 4 wickets at 11.00, economy 2.93; 17 runs [3].
 2. cricketweb.net StatsSpider, Mohammad Sami (records to May 2015). https://www.cricketweb.net/statsspider/player/393395.php. Accessed 25 December 2026.
 3. cricketweb.net StatsSpider scorecards, Pakistan v Ireland and Pakistan v Zimbabwe, Sabina Park, 17 and 21 March 2007. https://www.cricketweb.net/statsspider/oneday/2539.php ; https://www.cricketweb.net/statsspider/oneday/2547.php. Accessed 25 December 2026.
 4. Cricketsky and Sportsyaari player profiles of Mohammad Sami (T20I totals, via search results); ESPNcricinfo profile. https://www.cricketsky.com/cricket/mohammad-sami-p1307/ ; https://www.sportsyaari.com/cricket/mohammad-sami-p1307/ ; https://www.espncricinfo.com/player/mohammad-sami-41324. Accessed 25 December 2026.
+5. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Mohammad Sami", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Mohammad_Sami and https://en.wikipedia.org/wiki/Mohammad_Sami. Measured 2026-12-29.

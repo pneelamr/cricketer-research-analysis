@@ -46,7 +46,7 @@ Notes on the table:
 - **2015 World Cup.** 227 runs in seven matches, including 93 against the UAE (see below) [3].
 - **2016–17.** Player of the tournament in the 2016 Pakistan Cup, with 372 runs in five matches; the leading run-scorer in the 2016–17 Departmental One Day Cup with 653 runs, including a List A best of 166 [1].
 - **Last internationals, 2017–2019.** His last Test and ODI came in 2017, and his last T20I in October 2019 [1].
-- **Doping ban, 2018.** Suspended after testing positive during the 2018 Pakistan Cup (see Off-field) [4].
+- **Doping ban, 2018.** Suspended after testing positive during the 2018 Pakistan Cup (see Controversies) [4].
 - **Leagues, 2023–24.** He withdrew from the PSL draft in December 2023 after no franchise picked him, according to Wikipedia; in January 2024 he was named as Shoaib Malik's replacement at Fortune Barishal in the BPL [1][5].
 
 ## Pakistan's World Cups, 2007–2023
@@ -111,7 +111,36 @@ Across both: 271 runs at 22.58 (strike rate 67.08) in 12 matches, with 5 catches
 | Big-match impact | 4/10 | 22.58 across two World Cups; 111* at the 2014 World Twenty20 [1][3]. |
 | Longevity and durability | 4/10 | No international cricket after 27 [1]. |
 | Fielding | 5/10 | 44 international catches [1]. |
-| Leadership or influence | 2/10 | A string of disciplinary cases (see Off-field) [1][4]. |
+| Leadership or influence | 2/10 | A string of disciplinary cases (see Controversies) [1][4]. |
+
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **44** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **26** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [7]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 8,488 views a month, December 2025 to November 2026 | 45% | 53 | 23.7 |
+| Sustained attention | 5,608 views in the median month since July 2015 | 30% | 48 | 14.3 |
+| Global reach | 14 Wikipedia language editions | 25% | 23 | 5.8 |
+| **Total** |  | 100% |  | **44** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Technique and shot range 6, Versatility across formats and conditions 6, Consistency 5, Fielding 5 | 35% | 55 | 19.2 |
+| Career weight | 13 Tests, 81 ODIs, 59 T20Is | 25% | 77 | 19.2 |
+| Honours | winner's squad, 2009 World Twenty20, 2017 Champions Trophy (20) | 25% | 20 | 5.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | Doping ban of four months plus six weeks, 2018 (-12); one-match domestic ban for dissent, 2011 (-3); PCB reprimand (2014) and PSL fine (2016) (-2) | deduction | - | -17 |
+| **Total** |  | 100% |  | **26** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
 
 ## Records and milestones
 
@@ -126,12 +155,13 @@ Across both: 271 runs at 22.58 (strike rate 67.08) in 12 matches, with 5 catches
 - **2023–2024:** out of the PSL draft in December 2023; a BPL replacement for Fortune Barishal in January 2024 [1][5].
 - No later playing or coaching role was found in the sources consulted.
 
-## Off-field and context
+## Controversies
 
 - **2011:** a one-match domestic ban for dissent, and a fine a month later [1].
 - **Dilshan, 2014.** The PCB reprimanded him after he was recorded telling Tillakaratne Dilshan, "If you are a non-Muslim and you turn Muslim, no matter whatever you do in your life, straight to heaven" [1].
 - **PSL, 2016.** Fined and warned with Wahab Riaz after a confrontation between them [1].
 - **Doping, 2018.** A sample from the 2018 Pakistan Cup tested positive. The PCB banned him for four months, backdated to 10 July 2018, then added six weeks because he played club cricket while suspended; the ban ran to 22 December 2018. Wikipedia gives the ban as ten weeks [1][4].
+- **Misbah's defamation notice, March 2026.** Misbah-ul-Haq sent him a legal notice over television remarks blaming Misbah for the unpaid salary of the player Hasibullah. Misbah called the claims false and asked for a retraction. The Express Tribune also reported an inquiry under cybercrime law [6]. No outcome was found.
 
 ## Sources
 
@@ -140,3 +170,5 @@ Across both: 271 runs at 22.58 (strike rate 67.08) in 12 matches, with 5 catches
 3. cricketweb.net StatsSpider scorecards of Pakistan's World Cup matches: 2011, https://www.cricketweb.net/statsspider/oneday/3105.php , /3109.php , /3115.php , /3123.php , /3132.php ; 2015, /3602.php , /3608.php , /3620.php , /3622.php , /3626.php , /3639.php , /3642.php. Accessed 25 December 2026.
 4. Dawn, report of Ahmed Shehzad's four-month ban, 2018; SBS, "Pakistan's Shehzad's doping ban extended" (via search results). https://www.dawn.com/news/1437020 ; https://www.sbs.com.au/news/article/pakistans-shehzads-doping-ban-extended/uoywpcm42. Accessed 25 December 2026.
 5. Outlook India, "Shoaib Malik no-ball controversy: Pakistan cricketer's contract with Fortune Barishal terminated?", January 2024 (via search results). https://outlookindia.com/sports/pakistan-cricketer-shoaib-maliks-fortune-barishal-contract-terminated-after-three-matches-bangladesh-premier-league-2024. Accessed 25 December 2026.
+6. Daily Times, "Misbah sends legal notice to Ahmed Shehzad over defamation claims"; The Express Tribune, "Ahmed Shehzad in trouble", March 2026 (via search results). https://dailytimes.com.pk/1469947/misbah-sends-legal-notice-to-ahmed-shehzad-over-defamation-claims/ ; https://tribune.com.pk/story/2599831/ahmed-shehzad-in-trouble. Accessed 29 December 2026.
+7. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Ahmad Shahzad", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Ahmad_Shahzad and https://en.wikipedia.org/wiki/Ahmad_Shahzad. Measured 2026-12-29.

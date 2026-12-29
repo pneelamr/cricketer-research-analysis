@@ -101,6 +101,35 @@ Totals: 52 overs, 260 runs, 10 wickets (4 + 1 + 2 + 1 + 0 + 2), an average of 26
 | Big-match impact | 6/10 | 10 wickets at the 1999 World Cup, second for India [3]. |
 | Batting and fielding contribution | 3/10 | 28 ODI runs; 10 ODI catches [2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **36** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **41** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [6]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 3,654 views a month, December 2025 to November 2026 | 45% | 43 | 19.3 |
+| Sustained attention | 3,953 views in the median month since July 2015 | 30% | 44 | 13.1 |
+| Global reach | 8 Wikipedia language editions | 25% | 13 | 3.3 |
+| **Total** |  | 100% |  | **36** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Durability and workload 7, Wicket-taking threat 6, Variation and skill range 6, Big-match impact 6 | 35% | 62 | 21.9 |
+| Career weight | 2 Tests, 45 ODIs | 25% | 61 | 15.3 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | National selector 2020-2022 | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **41** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **All ten wickets in an innings**, 10 for 46, East Zone v South Zone, Agartala, 2000–01 Duleep Trophy [1].
@@ -113,6 +142,10 @@ Totals: 52 overs, 260 runs, 10 wickets (4 + 1 + 2 + 1 + 0 + 2), an average of 26
 - **National selector, 2020–2022.** Appointed to the senior selection committee on 24 December 2020 with Chetan Sharma and Abey Kuruvilla [1][4]. The BCCI dismissed the Chetan Sharma-led committee on 18 November 2022, after the T20 World Cup, and he was not in the panel named in January 2023 [5].
 - **Employment:** an employee of NALCO in Bhubaneswar [1].
 
+## Controversies
+
+No notable controversy, sanction or disciplinary case was found, either in the sources used for this dossier or in a web search on 29 December 2026.
+
 ## Sources
 
 1. Wikipedia, "Debashish Mohanty". https://en.wikipedia.org/wiki/Debashish_Mohanty. Accessed 2 December 2026.
@@ -120,3 +153,4 @@ Totals: 52 overs, 260 runs, 10 wickets (4 + 1 + 2 + 1 + 0 + 2), an average of 26
 3. Cricinfo archive scorecards of India's matches at the 1999 World Cup, for example India v Kenya, Bristol: https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC99/SCORECARDS/GROUP-A/IND_KENYA_WC99_ODI15_23MAY1999.html ; India v Pakistan, Old Trafford: https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC99/SCORECARDS/SUPSIX/IND_PAK_WC99_ODI-SUPSIX4_08JUN1999.html. Accessed 2 December 2026.
 4. ESPNcricinfo, "Chetan Sharma, Abey Kuruvilla, Debasis Mohanty appointed to India's selection panel", December 2020 (via search results). https://espncricinfo.com/story/chetan-sharma-abey-kuruvilla-debasis-mohanty-appointed-to-india-s-selection-panel-1245087. Accessed 2 December 2026.
 5. ThePrint, "Chetan retained as chairman of selectors; Ankola, Das and Banerjee in panel", and Northeast Live, January 2023 (via search results). https://theprint.in/sport/chetan-retained-as-chairman-of-selectors-ankola-das-and-banerjee-in-panel/1303382/ ; https://northeastlivetv.com/topnews/bcci-announces-appointment-of-new-selection-committee-chetan-sharma-to-continue-as-chairman. Accessed 2 December 2026.
+6. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Debashish Mohanty", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Debashish_Mohanty and https://en.wikipedia.org/wiki/Debashish_Mohanty. Measured 2026-12-29.

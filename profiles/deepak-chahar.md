@@ -129,6 +129,35 @@ Notes on the tables:
 | Big-match impact | 6/10 | A record T20I spell and Chennai titles, but few decisive performances in global tournaments |
 | Batting and fielding | 6/10 | ODI average 33.83 with two fifties; T20I strike rate 189.28 |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **46** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **40** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [7]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 14,176 views a month, December 2025 to November 2026 | 45% | 59 | 26.4 |
+| Sustained attention | 8,745 views in the median month since July 2015 | 30% | 53 | 15.9 |
+| Global reach | 10 Wikipedia language editions | 25% | 17 | 4.2 |
+| **Total** |  | 100% |  | **46** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Wicket-taking threat 7, Control and economy 6, Variation and skill range 6, Big-match impact 6 | 35% | 62 | 21.9 |
+| Career weight | 13 ODIs, 25 T20Is | 25% | 51 | 12.8 |
+| Honours | ICC annual or decade award (20) | 25% | 20 | 5.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **40** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **6 for 7 against Bangladesh, November 2019** [1]:
@@ -159,6 +188,10 @@ Notes on the tables:
   - He is the cousin of the leg-spinner Rahul Chahar, and the brother of the actor Malti Chahar.
   - He proposed to Jaya Bhardwaj after a Chennai league match in October 2021, and they later married.
 
+## Controversies
+
+No notable controversy, sanction or disciplinary case was found, either in the sources used for this dossier or in a web search on 29 December 2026.
+
 ## Sources
 
 All accessed 26 November 2026. "Snippet" means the page refused automated access, or was not opened, and the fact was read from search results.
@@ -169,3 +202,4 @@ All accessed 26 November 2026. "Snippet" means the page refused automated access
 4. NewsBytes, "IPL: Deepak Chahar owns most powerplay wickets for CSK" and "Deepak Chahar: decoding his powerplay stats in T20 cricket"; Sportskeeda, "Deepak Chahar may be back to his best: powerplay incisiveness pivotal for CSK", "IPL 2021: 'Just trying to bowl straight balls'" and "Deepak Chahar IPL career"; The Cricketer, "Deepak Chahar collects career-best IPL figures against Punjab Kings" (snippets). https://www.newsbytesapp.com/news/sports/indian-premier-league-deepak-chahar-s-powerplay-stats-since-2018/story and https://www.newsbytesapp.com/news/sports/deepak-chahar-owns-sensational-numbers-in-powerplay-key-stats/story and https://sportskeeda.com/cricket/deepak-chahar-may-back-best-yet-powerplay-incisiveness-pivotal-csk and https://sportskeeda.com/cricket/news-ipl-2021-deepak-chahar-reveals-bowling-strategy and https://www.sportskeeda.com/cricket/deepak-chahar-ipl-career and https://www.thecricketer.com/Topics/chennaisuperkings/deepak_chahar_collects_career_best_ipl_figures_against_punjab_kings.html
 5. India TV, "Mumbai Indians set to retain Deepak Chahar for IPL 2026", November 2025; Khel Now, "Why Deepak Chahar miss MI vs SRH IPL 2026", April 2026; CricketAddictor, "Deepak Chahar hilariously avoids invisible chit celebration after dismissing Vaibhav Sooryavanshi in IPL 2026 clash" and "Deepak Chahar among 3 Mumbai Indians players who will be released after IPL 2026" (snippets). https://www.indiatvnews.com/sports/cricket/mumbai-indians-set-to-retain-deepak-chahar-for-ipl-2026-will-jacks-to-be-released-2025-11-14-1017505 and https://khelnow.com/cricket/why-deepak-chahar-miss-mi-vs-srh-ipl-202604 and https://cricketaddictor.com/cricket-news/deepak-chahar-hilariously-avoids-invisible-chit-celebration-after-dismissing-vaibhav-sooryavanshi-in-ipl-2026-clash-456451/ and https://cricketaddictor.com/cricket-news/deepak-chahar-among-3-mumbai-indians-players-who-will-be-released-after-ipl-2026-437564/
 6. Outlook India, "Mumbai Indians: full list of retained and released players ahead of IPL 2027", November 2026 (snippet). https://www.outlookindia.com/sports/cricket/mumbai-indians-retained-released-players-full-list-ipl-2027
+7. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Deepak Chahar", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Deepak_Chahar and https://en.wikipedia.org/wiki/Deepak_Chahar. Measured 2026-12-29.

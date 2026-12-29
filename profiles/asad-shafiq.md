@@ -96,6 +96,35 @@ Totals: 154 runs at 77.00, strike rate 70.97, one fifty [3].
 | Fielding | 7/10 | 67 Test catches [1]. |
 | Leadership or influence | 5/10 | Domestic captain; later a selector and national batting coach [1][5]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **29** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **48** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [9]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 1,302 views a month, December 2025 to November 2026 | 45% | 31 | 13.9 |
+| Sustained attention | 1,887 views in the median month since July 2015 | 30% | 35 | 10.5 |
+| Global reach | 10 Wikipedia language editions | 25% | 17 | 4.2 |
+| **Total** |  | 100% |  | **29** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Technique and shot range 7, Big-match impact 7, Fielding 7, Consistency 6 | 35% | 68 | 23.6 |
+| Career weight | 77 Tests, 60 ODIs, 10 T20Is | 25% | 84 | 21.1 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | National selector; Pakistan Test batting coach | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **48** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Nine Test hundreds from No. 6**, from Wikipedia's list of his hundreds [1].
@@ -109,8 +138,13 @@ Totals: 154 runs at 77.00, strike rate 70.97, one fifty [3].
 
 ## Off-field and context
 
-- **Selection, 2010.** The Karachi City Cricket Association accused the national selectors of overlooking Karachi players, Shafiq among them [1].
 - **Central contract.** Given one for 2018–19; lost it in July 2021 [1].
+
+## Controversies
+
+- **Selection, 2010.** The Karachi City Cricket Association accused the national selectors of overlooking Karachi players, Shafiq among them [1].
+- **Selector abroad, October 2024.** While a national selector he was in the United States for a T10 league during the home Test series against England. A PCB source said he had permission and was taking part in selection online [7].
+- **England tour selection, August 2026.** The PCB issued a show-cause notice asking him, Aaqib Javed and Misbah-ul-Haq to justify in writing the choice of Mohammad Rizwan and Imam-ul-Haq for the Tests in England [8]. No outcome was found.
 
 ## Sources
 
@@ -120,3 +154,6 @@ Totals: 154 runs at 77.00, strike rate 70.97, one fifty [3].
 4. cricketweb.net StatsSpider, Asad Shafiq (records to 2015). https://www.cricketweb.net/statsspider/player/100170.php. Accessed 25 December 2026.
 5. Tribune India, "Sarfaraz Ahmed named Pakistan's Test head coach, Asad Shafiq, Umar Gul take key roles", April 2026 (via search results). https://www.tribuneindia.com/news/sports/sarfaraz-ahmed-named-pakistans-test-head-coach-asad-shafiq-umar-gul-take-key-roles/. Accessed 25 December 2026.
 6. PCB, "Four Test cricketers named in seven-member men's selection committee", March 2024 (via search results). https://pcb.com.pk/press-release-detail/four-test-cricketers-named-in-seven-member-men-s-selection-committee.html. Accessed 25 December 2026.
+7. Outlook India, "Pakistan selector in USA for T10 league amid national team crisis", October 2024 (via search results). https://www.outlookindia.com/sports/cricket/pak-vs-eng-pakistan-selector-in-usa-for-t10-league-amid-national-team-crisis. Accessed 29 December 2026.
+8. The Tribune (India), "PCB to decide Rizwan, Imam fate after NCCIA probe into alleged dressing-room leaks", September 2026 (via search results). https://www.tribuneindia.com/news/cyber-crime/pcb-to-decide-rizwan-imam-fate-after-nccia-probe-into-alleged-dressing-room-leaks. Accessed 29 December 2026.
+9. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Asad Shafiq", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Asad_Shafiq and https://en.wikipedia.org/wiki/Asad_Shafiq. Measured 2026-12-29.

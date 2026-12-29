@@ -110,6 +110,35 @@ Javed Miandad played 28 matches across the five World Cups of Imran Khan's caree
 | Fielding | 7/10 | 93 Test catches; kept wicket in a World Cup semi-final [2][3]. |
 | Leadership or influence | 7/10 | 14 wins and 6 defeats in 34 Tests; series wins in England [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **49** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **96** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [9]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 16,908 views a month, December 2025 to November 2026 | 45% | 61 | 27.3 |
+| Sustained attention | 14,041 views in the median month since July 2015 | 30% | 58 | 17.5 |
+| Global reach | 11 Wikipedia language editions | 25% | 18 | 4.6 |
+| **Total** |  | 100% |  | **49** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Technique and shot range 9, Consistency 9, Versatility across formats and conditions 9, Big-match impact 9 | 35% | 90 | 31.5 |
+| Career weight | 124 Tests, 233 ODIs | 25% | 97 | 24.1 |
+| Honours | ICC Hall of Fame (50); Wisden Cricketer of the Year (20); Pride of Performance (10); Sitara-i-Imtiaz (10); PCB Hall of Fame (10); winner's squad, 1992 World Cup (10); 110 in all, capped at 100 | 25% | 100 | 25.0 |
+| Leadership and service | Captained Pakistan in 34 Tests and 62 ODIs; national coach three times | 15% | 100 | 15.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **96** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Youngest Test double-centurion:** 206 v New Zealand, Karachi, 1976, aged 19 years 140 days, breaking George Headley's 47-year-old record [1].
@@ -127,8 +156,10 @@ Javed Miandad played 28 matches across the five World Cups of Imran Khan's caree
 - **PCB director general.** Appointed in November 2008, he resigned after about two months, was reinstated from April 2009, and resigned again in February 2014, when the post was abolished [6].
 - **Autobiography:** *Cutting Edge* (2004), with Saad Shafqat [1].
 
-## Off-field and context
+## Controversies
 
+- **The Lillee incident, Perth, November 1981.** Dennis Lillee aimed a kick at him, and Miandad raised his bat [1]. Lillee was suspended for two one-day internationals; Miandad was not punished [7].
+- **The captaincy revolt, 1982.** Senior players refused to play under him against Sri Lanka [1]. Dawn says there were ten, led by Majid Khan, with Zaheer Abbas helping to recruit the rest. Miandad agreed to stand down, and the board made Imran Khan captain [8].
 - **Sri Lanka, 1985–86.** After disputing an lbw decision he was hit by a stone thrown from the crowd and went into the stand after the spectator [1].
 - **Family link.** His son Junaid married Mahrukh Ibrahim, daughter of Dawood Ibrahim, who is wanted in India and subject to an Interpol red notice. Miandad said the couple met while studying in the UK [1].
 
@@ -140,3 +171,6 @@ Javed Miandad played 28 matches across the five World Cups of Imran Khan's caree
 4. Imran Khan dossier in this set, profiles/imran-khan.md, from the same scorecards.
 5. Pakistan Cricket Board, "PCB announces Hall of Fame inductions for 2024", listing earlier inductees (via search results). https://www.pcb.com.pk/press-release-detail/pcb-announces-hall-of-fame-inductions-for-2024-.html. Accessed 3 December 2026.
 6. ICC, "PCB appoints Miandad as director general"; Dawn, 19 November 2008; ESPNcricinfo, "Javed Miandad quits as PCB director general"; Express Tribune, "PCB in a flux: Miandad quits as director general", February 2014 (via search results). https://www.icc-cricket.com/news/pcb-appoints-miandad-as-director-general ; https://www.dawn.com/news/330846 ; https://www.espncricinfo.com/story/javed-miandad-quits-as-pcb-director-general-719129 ; https://tribune.com.pk/story/672062/pcb-in-a-flux-miandad-quits-as-director-general. Accessed 3 December 2026.
+7. ESPNcricinfo, "One of the most undignified incidents in Test history"; The Press (Papers Past), "Lillee suspended two matches", 19 November 1981 (via search results). https://www.espncricinfo.com/magazine/content/story/486739.html ; https://paperspast.natlib.govt.nz/newspapers/CHP19811119.2.50. Accessed 29 December 2026.
+8. Dawn, on the 1981–82 captaincy revolt; The Press (Papers Past), 2 March 1982 (via search results). https://www.dawn.com/news/990996 ; https://dynamic-rsnz.natlib.govt.nz/newspapers/CHP19820302.2.117. Accessed 29 December 2026.
+9. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Javed Miandad", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Javed_Miandad and https://en.wikipedia.org/wiki/Javed_Miandad. Measured 2026-12-29.

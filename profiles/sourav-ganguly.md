@@ -108,6 +108,35 @@ Totals: 379 runs at 54.14 (97 + 9 + 13 + 183 + 40 + 8 + 29), and 6 wickets for 1
 | Fielding | 5/10 | 171 international catches [2]. |
 | Leadership | 9/10 | 21 Test wins, then an Indian record; the 2003 World Cup final [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **63** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **75** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [9]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 29,226 views a month, December 2025 to November 2026 | 45% | 67 | 30.1 |
+| Sustained attention | 51,675 views in the median month since July 2015 | 30% | 74 | 22.1 |
+| Global reach | 25 Wikipedia language editions | 25% | 42 | 10.4 |
+| **Total** |  | 100% |  | **63** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Big-match impact 9, Technique and shot range 8, Consistency 8, Longevity and durability 8 | 35% | 82 | 28.9 |
+| Career weight | 113 Tests, 311 ODIs | 25% | 98 | 24.6 |
+| Honours | Padma Shri (10); Arjuna Award (5); winner's squad, 2002 Champions Trophy (shared) (10) | 25% | 25 | 6.2 |
+| Leadership and service | Captained India in 49 Tests and 146 ODIs; BCCI president | 15% | 100 | 15.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **75** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **183 v Sri Lanka**, 1999, the highest World Cup score by an Indian [5][6].
@@ -117,16 +146,19 @@ Totals: 379 runs at 54.14 (97 + 9 + 13 + 183 + 40 + 8 + 29), and 6 wickets for 1
 - **Captaincy:** 49 Tests (21 won, 13 lost, 15 drawn); 146 ODIs (76 won, 65 lost, 5 no result), though a summary table in the same article gives 147 [1]. His 15th Test win, in 2004, took him past Azharuddin as India's most successful Test captain [7].
 - **11,363 ODI runs**, ninth in ODI history and third among Indians, per Wikipedia [1].
 - **Padma Shri**, 2004 [1].
+- **Champions Trophy, 2002:** in the India squad that shared the title with Sri Lanka after the final was washed out [10].
+- **Also listed** in Wikipedia's award categories: the Arjuna Award [9].
 
 ## After playing
 
 - **Administration:** president of the Cricket Association of Bengal from 2015 to October 2019, then BCCI president from 23 October 2019 to 18 October 2022, when Roger Binny succeeded him [1]. He became chairman of the ICC Men's Cricket Committee on 17 November 2021, succeeding Anil Kumble [1]. He returned as CAB president on 22 September 2025 [1][3].
 - **Coaching:** adviser to Delhi Capitals from March 2019, later director of cricket [1][3]. Head coach of Pretoria Capitals for the 2026 SA20, his first full-time coaching job, announced on 24 August 2025 [3]. In October 2026 Delhi Capitals named him head coach for IPL 2027, replacing Hemang Badani; Outlook reports questions about a conflict of interest with his CAB role [3].
 
-## Off-field and context
+## Controversies
 
-- **Greg Chappell:** the 2005 leaked email and his removal as captain were the biggest controversy of his career; he returned to the side ten months later [1].
 - **2002 NatWest final:** his shirt-waving on the Lord's balcony drew strong criticism; he said he was mimicking Andrew Flintoff [1].
+- **Greg Chappell:** the 2005 leaked email and his removal as captain were the biggest controversy of his career; he returned to the side ten months later [1].
+- **Dispute with Virat Kohli over the captaincy, December 2021.** As BCCI president he said he had asked Kohli not to give up the T20I captaincy. Kohli said publicly that no one had, and that he was told of his removal as ODI captain about 90 minutes before the announcement. Ganguly declined to respond in public [8].
 
 ## Sources
 
@@ -137,3 +169,6 @@ Totals: 379 runs at 54.14 (97 + 9 + 13 + 183 + 40 + 8 + 29), and 6 wickets for 1
 5. Scroll, on Ganguly's 183 at Taunton, and ESPNcricinfo, "Ganguly and Dravid's Taunton rampage" (via search results). https://scroll.in/field/962952/scroll_in ; https://www.espncricinfo.com/print/story/794797. Accessed 2 December 2026.
 6. The Analyst, "Highest individual score at the ODI World Cup", November 2023 (via search results). https://theanalyst.com/2023/11/highest-individual-score-at-the-odi-world-cup/. Accessed 2 December 2026.
 7. The Quint, "Five big records held by Azhar until his last international match". https://www.thequint.com/sports/five-big-records-held-by-azhar-until-his-last-international-match. Accessed 2 December 2026.
+8. ESPNcricinfo, "Sourav Ganguly on Virat Kohli captaincy comments: leave it to BCCI", December 2021; Deccan Herald (via search results). https://www.espncricinfo.com/story/sourav-ganguly-on-virat-kohli-captaincy-comments-leave-it-to-bcci-1293509 ; https://www.deccanherald.com/sports/cricket/trouble-in-paradise-what-is-the-controversy-around-indias-odi-captain-swap-1061437.html. Accessed 29 December 2026.
+9. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Sourav Ganguly", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Sourav_Ganguly and https://en.wikipedia.org/wiki/Sourav_Ganguly. Measured 2026-12-29.
+10. Wikipedia, "2002 ICC Champions Trophy squads" (via search results). https://en.wikipedia.org/wiki/2002_ICC_Champions_Trophy_squads. Accessed 29 December 2026.

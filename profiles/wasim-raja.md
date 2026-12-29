@@ -105,6 +105,35 @@ Totals: 154 runs at 19.25 with one fifty; 1 wicket for 46 runs; 4 catches [5].
 | Fielding | 7/10 | Described as an electric fielder [1]. |
 | Durability | 5/10 | 57 Tests over 12 years, with spells out of the side [1][2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **30** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **46** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [6]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 1,795 views a month, December 2025 to November 2026 | 45% | 35 | 15.6 |
+| Sustained attention | 2,555 views in the median month since July 2015 | 30% | 39 | 11.6 |
+| Global reach | 8 Wikipedia language editions | 25% | 13 | 3.3 |
+| **Total** |  | 100% |  | **30** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Batting 7, Fielding 7, Match impact and balance 6, Bowling 5 | 35% | 62 | 21.9 |
+| Career weight | 57 Tests, 54 ODIs | 25% | 80 | 20.0 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | Coached Pakistan Under-19; ICC match referee | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **46** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **14 sixes in a Test series**, West Indies 1976–77: a record since equalled four times, and still the only instance away from home, according to Wikipedia [1].
@@ -118,6 +147,10 @@ Totals: 154 runs at 19.25 with one fifty; 1 wicket for 46 runs; 4 catches [5].
 - **Book:** *Cornered Tigers: History of Pakistan's Test Cricket*, with Adam Licudi (1997) [1].
 - **Death.** He died on 23 August 2006 while playing for Surrey over-50s at Marlow. He was survived by his wife and sons Ali and Ahmad [1].
 
+## Controversies
+
+No notable controversy, sanction or disciplinary case was found, either in the sources used for this dossier or in a web search on 29 December 2026.
+
 ## Sources
 
 1. Wikipedia, "Wasim Raja". https://en.wikipedia.org/wiki/Wasim_Raja. Accessed 3 December 2026.
@@ -125,3 +158,4 @@ Totals: 154 runs at 19.25 with one fifty; 1 wicket for 46 runs; 4 catches [5].
 3. Wikipedia, "Wasim Bari". https://en.wikipedia.org/wiki/Wasim_Bari. Accessed 3 December 2026.
 4. Wikipedia, "Javed Miandad". https://en.wikipedia.org/wiki/Javed_Miandad. Accessed 3 December 2026.
 5. Cricinfo archive scorecards: 1975 Australia v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC75/AUS_PAK_WC75_ODI3_07JUN1975.html ; Pakistan v West Indies, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC75/PAK_WI_WC75_ODI8_11JUN1975.html ; Pakistan v Sri Lanka, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC75/PAK_SL_WC75_ODI12_14JUN1975.html ; 1979 Pakistan v Australia, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/PAK_AUS_WC79_ODI7_13-14JUN1979.html ; England v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/ENG_PAK_WC79_ODI12_16JUN1979.html ; 1983 Pakistan v England, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_ENG_WC83_ODI9_13JUN1983.html ; Pakistan v England, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_ENG_WC83_ODI17_18JUN1983.html ; semi-final, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/PAK_WI_WC83_ODI-SEMI2_22JUN1983.html. Accessed 3 December 2026.
+6. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Wasim Raja", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Wasim_Raja and https://en.wikipedia.org/wiki/Wasim_Raja. Measured 2026-12-29.

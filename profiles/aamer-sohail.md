@@ -106,6 +106,35 @@ Totals: 326 runs at 32.60, one hundred and two fifties; 4 wickets at 46.00, econ
 | Fielding | 6/10 | 85 international catches [2]. |
 | Leadership or influence | 5/10 | Won 1 of 6 Tests and 9 of 22 ODIs as captain; twice chief selector [1][3]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **33** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **58** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [9]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 2,196 views a month, December 2025 to November 2026 | 45% | 37 | 16.6 |
+| Sustained attention | 2,462 views in the median month since July 2015 | 30% | 38 | 11.5 |
+| Global reach | 11 Wikipedia language editions | 25% | 18 | 4.6 |
+| **Total** |  | 100% |  | **33** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Big-match impact 8, Technique and shot range 6, Consistency 6, Versatility across formats and conditions 6 | 35% | 65 | 22.8 |
+| Career weight | 47 Tests, 156 ODIs | 25% | 86 | 21.6 |
+| Honours | winner's squad, 1992 World Cup (10) | 25% | 10 | 2.5 |
+| Leadership and service | Captained Pakistan in 6 Tests and 22 ODIs; chief selector twice | 15% | 75 | 11.2 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **58** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Highest Test score:** 205 v England, Old Trafford, 1992 [1].
@@ -118,6 +147,12 @@ Totals: 326 runs at 32.60, one hundred and two fifties; 4 wickets at 46.00, econ
 - **Broadcasting.** He works as a cricket commentator and analyst [1].
 - **Politics.** In August 2011 he joined Nawaz Sharif's Pakistan Muslim League (N) [1].
 
+## Controversies
+
+- **Match-fixing allegations, 1990s.** He was one of the players who alleged match-fixing in the Pakistan side, though he has said he does not accept the label of whistleblower. The Qayyum inquiry, which investigated Pakistani players between 1998 and 2000, took up the allegations; Wasim Akram denied those made against him [6][7].
+- **Champions Trophy, June 2017.** He was reported as suggesting that Pakistan's run to the final had been fixed, and then withdrew the claim [8].
+- **Wasim Akram.** He has said Akram's main contribution was to stop Pakistan winning a World Cup after 1992; Akram hit back at the remark [7].
+
 ## Sources
 
 1. Wikipedia, "Aamer Sohail". https://en.wikipedia.org/wiki/Aamer_Sohail. Accessed 3 December 2026.
@@ -125,3 +160,7 @@ Totals: 326 runs at 32.60, one hundred and two fifties; 4 wickets at 46.00, econ
 3. Wikipedia, "List of Pakistan national cricket captains". https://en.wikipedia.org/wiki/List_of_Pakistan_national_cricket_captains. Accessed 3 December 2026.
 4. Cricinfo archive scorecards of Pakistan's 1992 World Cup matches, for example Pakistan v Zimbabwe, Hobart, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC92/LEAGUE/PAK_ZIM_WC92_ODI7_27FEB1992.html , Pakistan v Australia, Perth, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC92/LEAGUE/PAK_AUS_WC92_ODI26_11MAR1992.html , and the final, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC92/PAK_ENG_WC92_ODI-FINAL_25MAR1992.html ; tournament averages, https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC92/AVS/WC92_AVS_PAK.html. Accessed 3 December 2026.
 5. Dawn, "Aamir takes over as chief selector"; Daily FT, "Aamer Sohail named Pakistan's chief selector", February 2014 (via search results). https://www.dawn.com/news/88620 ; https://www.ft.lk/Sports/aamer-sohail-named-pakistans-chief-selector/23-250758. Accessed 3 December 2026.
+6. PCB, "Qayyum report" (via search results). https://www.pcb.com.pk/downloads/Qayyum_report.pdf. Accessed 29 December 2026.
+7. ThePrint, "Match-fixing back to haunt cricket after ex-teammates accuse Pakistan's Wasim Akram again"; Sportskeeda, "Did what I felt was supposed to be done" (via search results). https://theprint.in/sport/match-fixing-back-to-haunt-cricket-after-ex-teammates-accuse-pakistans-wasim-akram-again/424419 ; https://widgets.sportskeeda.com/cricket/news-did-i-felt-supposed-done-onus-finished-aamir-sohail-match-fixing-controversy. Accessed 29 December 2026.
+8. Business Standard (IANS), "Sohail backtracks on match-fixing allegations", 16 June 2017 (via search results). https://www.business-standard.com/article/news-ians/sohail-backtracks-on-match-fixing-allegations-117061600730_1.html. Accessed 29 December 2026.
+9. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Aamer Sohail", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Aamer_Sohail and https://en.wikipedia.org/wiki/Aamer_Sohail. Measured 2026-12-29.

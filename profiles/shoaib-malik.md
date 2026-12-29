@@ -122,6 +122,36 @@ Across both: 100 runs at 16.67 and 2 wickets at 40.00 in six matches, with 3 cat
 | Durability | 9/10 | 22 years in international cricket; franchise cricket past 40, including the 2024 BPL [1][5]. |
 | Leadership | 5/10 | Captain in all formats 2007–2009, with 24 wins in 36 ODIs but none in 3 Tests [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **54** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **64** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [8]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 18,032 views a month, December 2025 to November 2026 | 45% | 61 | 27.6 |
+| Sustained attention | 22,403 views in the median month since July 2015 | 30% | 64 | 19.2 |
+| Global reach | 18 Wikipedia language editions | 25% | 30 | 7.5 |
+| **Total** |  | 100% |  | **54** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Durability 9, Batting 7, Versatility 7, Fielding 7 | 35% | 75 | 26.2 |
+| Career weight | 35 Tests, 287 ODIs, 124 T20Is | 25% | 94 | 23.6 |
+| Honours | winner's squad, 2009 World Twenty20, 2017 Champions Trophy (20) | 25% | 20 | 5.0 |
+| Leadership and service | Pakistan captain in all three formats 2007-2009, more than 50 matches | 15% | 100 | 15.0 |
+| Conduct | One-Test ban after admitting he deliberately lost a domestic match, 2005 (-6) | deduction | - | -6 |
+| **Total** |  | 100% |  | **64** |
+
+- **Not counted against the player:** the PCB's one-year ban of 2010, overturned on appeal, and the 2024 Bangladesh Premier League claims, which the franchise called baseless.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **13,000 T20 runs:** the second player after Chris Gayle, and the first from Asia, on 20 January 2024 [2].
@@ -136,11 +166,12 @@ Across both: 100 runs at 16.67 and 2 wickets at 40.00 in six matches, with 3 cat
 - **Business:** launched a perfume, "All Rounder", in 2021 [1].
 - **PCB mentor, 2024.** One of five former players named by the PCB on 26 August 2024, on three-year contracts, to mentor the sides in its new Champions Cup tournaments; he took the Stallions [6].
 
-## Off-field and context
+## Controversies
 
 - **Domestic T20, 2004–05.** He admitted deliberately losing a match for Sialkot Stallions; he was fined Rs10,000 and banned for one Test. The inquiry found it was not part of any match-fixing [1].
-- **2010 ban:** see Career arc [1].
+- **2010 ban.** The PCB banned him for a year after the 2009–10 tour of Australia (see Career arc) [1].
 - **BPL, January 2024.** After he bowled three no-balls in one over for Fortune Barishal against Khulna Tigers, Bangladeshi media reported that his contract had been ended on suspicion of fixing. The franchise called the claims baseless, Malik denied them, and both sides described the parting as mutual; he had been due to leave for personal reasons [5].
+- **Basit Ali's criticism, September 2024.** When Malik was made a PCB team mentor, the former batter Basit Ali said someone who had admitted deliberately losing a match should not hold the post [7].
 
 ## Sources
 
@@ -150,3 +181,5 @@ Across both: 100 runs at 16.67 and 2 wickets at 40.00 in six matches, with 3 cat
 4. Dawn, "Shoaib Malik retires from Tests citing 'family reasons'", 3 November 2015; Express Tribune, "Malik inspired Pakistan declare at 523-8 in first Test against England" (via search results). https://dawn.com/news/1217231 ; https://tribune.com.pk/story/972642/maliks-best-lifts-pakistan-in-first-test-against-england. Accessed 25 December 2026.
 5. Geo News, "Claims about Shoaib Malik's match-fixing 'baseless': Fortune Barishal"; The Business Standard (Bangladesh), "Decision of BPL contract termination 'mutual', say Malik and Fortune Barishal owner", January 2024 (via search results). https://www.geo.tv/latest/528561-claims-about-shoaib-maliks-match-fixing-baseless-fortune-barishal ; https://www.tbsnews.net/node/781898. Accessed 25 December 2026.
 6. Dawn and ProPakistani, reports of the PCB's Champions Cup mentors, 26 August 2024 (via search results). https://www.dawn.com/news/amp/1857432 ; https://propakistani.pk/2024/08/26/shoaib-malik-sarfaraz-ahmed-among-five-mentors-appointed-for-pcb-champions-cup/amp/. Accessed 25 December 2026.
+7. Wisden, "'Purposely lost game': Fixing accusation against Shoaib Malik adds to a long list of controversies", September 2024 (via search results). https://www.wisden.com/cricket-news/purposely-lost-game-fixing-accusation-against-shoaib-malik-adds-to-a-long-list-of-controversies. Accessed 29 December 2026.
+8. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Shoaib Malik", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Shoaib_Malik and https://en.wikipedia.org/wiki/Shoaib_Malik. Measured 2026-12-29.

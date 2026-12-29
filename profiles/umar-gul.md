@@ -125,6 +125,36 @@ Across both: 18 wickets at 19.11 (economy 4.12) in 11 matches; 49 runs; 2 catche
 | Big-match impact | 8/10 | Leading wicket-taker at the 2007 and 2009 World Twenty20s; 14 wickets at the 2011 World Cup [1][2]. |
 | Batting and fielding contribution | 3/10 | Averages under 10 in all formats; 65* in Tests [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **37** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **58** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [7]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 3,293 views a month, December 2025 to November 2026 | 45% | 42 | 18.7 |
+| Sustained attention | 4,127 views in the median month since July 2015 | 30% | 44 | 13.3 |
+| Global reach | 11 Wikipedia language editions | 25% | 18 | 4.6 |
+| **Total** |  | 100% |  | **37** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Wicket-taking threat 8, Variation and skill range 8, Big-match impact 8, Versatility across formats and conditions 7 | 35% | 78 | 27.1 |
+| Career weight | 47 Tests, 130 ODIs, 60 T20Is | 25% | 87 | 21.7 |
+| Honours | ICC Team of the Year (10); winner's squad, 2009 World Twenty20 (10) | 25% | 20 | 5.0 |
+| Leadership and service | Pakistan bowling coach | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **58** |
+
+- **Not counted against the player:** a 2016 doping suspension recorded only by Wikipedia, which could not be confirmed.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **First five-wicket haul in a T20I:** 5 for 6 v New Zealand, 2009 World Twenty20; the best T20I figures until Ajantha Mendis took 6 for 16 on 8 August 2011 [1].
@@ -145,9 +175,12 @@ Across both: 18 wickets at 19.11 (economy 4.12) in 11 matches; 49 runs; 2 catche
 
 ## Off-field and context
 
+- **May 2012.** Army commandos raided his family home by mistake and arrested his brother, then apologised [1].
+
+## Controversies
+
 - **Ball-tampering suspicions, 2009.** He denied them, saying "whenever an Asian bowler performs and uses the reverse-swing, the Western cricketing countries raise the issue" [1].
 - **Doping:** Wikipedia records a suspension in January 2016 for a doping offence and a recall on 9 August 2016. No news report of the suspension was found, so this is unconfirmed [1].
-- **May 2012.** Army commandos raided his family home by mistake and arrested his brother, then apologised [1].
 
 ## Sources
 
@@ -157,3 +190,4 @@ Across both: 18 wickets at 19.11 (economy 4.12) in 11 matches; 49 runs; 2 catche
 4. ESPNcricinfo, Umar Gul profile and match list; ESPNcricinfo, "Umar Gul retires from all forms of cricket", October 2020 (via search results). https://www.espncricinfo.com/player/umar-gul-43524 ; https://www.espncricinfo.com/print/story/1236230. Accessed 25 December 2026.
 5. ESPNcricinfo scorecard archive, Pakistan v India, 2nd Test, Lahore, 5–8 April 2004; Wisden Almanack match report (via search results). https://i.imgci.com/db/ARCHIVE/2003-04/IND_IN_PAK/SCORECARDS/IND_PAK_T2_05-09APR2004.html ; https://www.espncricinfo.com/story/pakistan-v-india-238012. Accessed 25 December 2026.
 6. Sky Sports, "Pakistan appoint Umar Gul and Saeed Ajmal as new bowling coaches following Cricket World Cup exit", November 2023; Express Tribune, "Umar Gul joins Bangladesh cricket team as bowling coach for Pakistan tour"; Tribune India, "Sarfaraz Ahmed named Pakistan's Test head coach, Asad Shafiq, Umar Gul take key roles", April 2026 (via search results). https://www.skysports.com/cricket/news/12343/13012754/pakistan-appoint-umar-gul-and-saeed-ajmal-as-new-bowling-coaches-following-cricket-world-cup-exit ; https://tribune.com.pk/story/2538401/umar-gul-joins-bangladesh-cricket-team-as-bowling-coach-for-pakistan-tour ; https://www.tribuneindia.com/news/sports/sarfaraz-ahmed-named-pakistans-test-head-coach-asad-shafiq-umar-gul-take-key-roles/. Accessed 25 December 2026.
+7. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Umar Gul", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Umar_Gul and https://en.wikipedia.org/wiki/Umar_Gul. Measured 2026-12-29.

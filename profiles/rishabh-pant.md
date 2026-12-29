@@ -152,6 +152,35 @@ Notes on the tables:
 | Fitness and durability | 6/10 | Came back from the 2022 crash, but has had a foot fracture in 2025 and a side strain in 2026 |
 | Leadership and tactical input | 5/10 | Lost his one Test as captain heavily; stood down at Lucknow and lost the Test vice-captaincy in 2026 |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **59** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **65** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [17]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 29,228 views a month, December 2025 to November 2026 | 45% | 67 | 30.1 |
+| Sustained attention | 43,925 views in the median month since July 2015 | 30% | 72 | 21.5 |
+| Global reach | 17 Wikipedia language editions | 25% | 28 | 7.1 |
+| **Total** |  | 100% |  | **59** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Test batting 9, Big-match impact 9, Wicketkeeping 7, Versatility across formats and conditions 6 | 35% | 78 | 27.1 |
+| Career weight | 53 Tests, 31 ODIs, 76 T20Is | 25% | 81 | 20.2 |
+| Honours | ICC Emerging Cricketer of the Year (8); ICC Team of the Year (10); Wisden Cricketer of the Year (20); winner's squad, 2024 T20 World Cup (10) | 25% | 48 | 12.0 |
+| Leadership and service | Stand-in Test captain and T20I captain; Test vice-captain | 15% | 50 | 7.5 |
+| Conduct | IPL fine (2022) and ICC reprimand (2025) (-2) | deduction | - | -2 |
+| **Total** |  | 100% |  | **65** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Test sixes** [1][9]:
@@ -175,6 +204,7 @@ Notes on the tables:
   - ICC Test Team of the Year (2021).
   - Nominated for the Laureus Comeback of the Year award (2025).
 - **Team titles:** 2024 T20 World Cup [1].
+- **Wisden Cricketer of the Year**, 2026 edition [18].
 
 ## Recent form and current context
 
@@ -198,10 +228,15 @@ Notes on the tables:
 - **The 2022 crash.** He survived a car crash near Roorkee on 30 December 2022 [1].
   - His injuries included a torn right knee ligament and facial cuts that needed plastic surgery. His brain and spine scans were normal [1].
   - He returned 15 months later, in IPL 2024 [1].
+- **Family:** his father, Rajendra Pant, died on 6 April 2017. His mother is Saroj and his elder sister Sakshi [1].
+
+## Controversies
+
+- **No-ball protest, April 2022.** As Delhi Capitals captain he signalled his batters to leave the field over a high full toss against Rajasthan Royals, and the assistant coach, Pravin Amre, went on to argue. Pant was fined his whole match fee [15].
+- **Headingley, June 2025.** The ICC reprimanded him and gave him a demerit point for throwing the ball to the ground after the umpires refused to change it [16].
 - **Captaincy and criticism.**
   - The Rs 27 crore fee drew "ego buy" commentary, which the Lucknow owner rejected [1].
   - His captaincy and shot selection in the 2025 South Africa Tests were sharply criticised by former players [1].
-- **Family:** his father, Rajendra Pant, died on 6 April 2017. His mother is Saroj and his elder sister Sakshi [1].
 
 ## Sources
 
@@ -221,3 +256,7 @@ All accessed 26 November 2026. "Snippet" means the page refused automated access
 12. Tribune India, "India, New Zealand play out draw in Wellington Test after tough fightback from Mitchell, Phillips", 23 November 2026; NZ Herald, "Black Caps v India result: Daryl Mitchell, Glenn Phillips bat New Zealand to Wellington great escape" (snippets). https://www.tribuneindia.com/news/basin-reserve/india-new-zealand-play-out-draw-in-wellington-test-after-tough-fightback-from-mitchell-phillips and https://www.nzherald.co.nz/sport/cricket/black-caps/black-caps-v-india-live-updates-first-test-day-five-from-wellingtons-basin-reserve/PS2ZO2E5GREJFC5GF72D3UXC3M/
 13. Scroll.in, "Data check: the milestones Rishabh Pant crossed during his incredible Cape Town century", January 2022; Outlook India, "Ricky Ponting heaps praise on Rishabh Pant, calls Indian wicketkeeper another Adam Gilchrist" (snippets). https://scroll.in/field/1014994/data-check-the-milestones-rishabh-pant-crossed-during-his-incredible-cape-town-century and https://www.outlookindia.com/amp/story/sports/sports-news-ricky-ponting-heaps-praise-on-rishabh-pant-calls-indian-wicketkeeper-another-adam-gilchrist-news-322995
 14. India TV, "Rishabh Pant surpasses MS Dhoni to create history for India with century against England", 21 June 2025 (snippet). https://www.indiatvnews.com/sports/cricket/rishabh-pant-surpasses-ms-dhoni-to-create-history-for-india-with-century-against-england-2025-06-21-995665
+15. The Cricketer, "Rishabh Pant fined entire match fee as Delhi Capitals trio are punished for no-ball complaints", April 2022 (via search results). https://www.thecricketer.com/topics/ipl/rishabh_pant_fined_entire_match_fee_delhi_capitals_trio_punished_no_ball_complaints.html. Accessed 29 December 2026.
+16. ICC, "Pant reprimanded for breaching ICC Code of Conduct", June 2025 (via search results). https://www.icc-cricket.com/media-releases/pant-reprimaned-for-breaching-icc-code-of-conduct. Accessed 29 December 2026.
+17. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Rishabh Pant", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Rishabh_Pant and https://en.wikipedia.org/wiki/Rishabh_Pant. Measured 2026-12-29.
+18. Wisden, "Wisden awards 2026" (via search results). https://wisden.com/cricket-news/wisden-award-winners-2026-full-list-indians-take-seven-of-nine-main-prizes-including-four-of-five-cricketers-of-the-year. Accessed 29 December 2026.

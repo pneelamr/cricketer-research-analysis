@@ -123,6 +123,35 @@ Across both: 11 wickets at 52.45 (economy 6.87) and 63 runs in 10 matches; no ca
 | Big-match impact | 6/10 | Player of the 2017 Champions Trophy; the dropped catch in the 2021 semi-final [1][3]. |
 | Batting and fielding contribution | 4/10 | A first-class hundred; 37 international catches [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **40** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **53** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [5]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 4,592 views a month, December 2025 to November 2026 | 45% | 45 | 20.5 |
+| Sustained attention | 6,856 views in the median month since July 2015 | 30% | 50 | 15.0 |
+| Global reach | 11 Wikipedia language editions | 25% | 18 | 4.6 |
+| **Total** |  | 100% |  | **40** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Wicket-taking threat 7, Versatility across formats and conditions 7, Durability and workload 6, Big-match impact 6 | 35% | 65 | 22.8 |
+| Career weight | 27 Tests, 68 ODIs, 57 T20Is | 25% | 78 | 19.6 |
+| Honours | player of the tournament at a world event (15); ICC Emerging Cricketer of the Year (8); ICC Team of the Year (10); winner's squad, 2017 Champions Trophy (10) | 25% | 43 | 10.8 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **53** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Player of the tournament and Golden Ball**, 2017 Champions Trophy, with 13 wickets [1].
@@ -139,13 +168,15 @@ Across both: 11 wickets at 52.45 (economy 6.87) and 63 runs in 10 matches; no ca
 - **White-ball:** no ODI or T20I since August 2025 [1].
 - **Counties and leagues:** Yorkshire in 2026; Karachi Kings in the PSL; Adelaide Strikers in the 2025–26 Big Bash [1].
 
-## Off-field and context
+## Controversies
 
 - **Online abuse, 2021.** After the semi-final drop he faced abuse online and responded with a public note, as reported by Khaleej Times [3].
-- No sanctions are recorded in the sources consulted.
+- **Clash with spectators, December 2022.** At a local match at Arifwala, in Pakpattan district, he went towards spectators who had been taunting him, reportedly about the 2021 dropped catch. Organisers separated them, and no injuries were reported [4].
 
 ## Sources
 
 1. Wikipedia, "Hasan Ali (cricketer)" (infobox cites ESPNcricinfo, 9 July 2026; the second half of the article, from about reference 51, read only through an automated summary). https://en.wikipedia.org/wiki/Hasan_Ali_(cricketer). Accessed 25 December 2026.
 2. ESPN scorecards of Pakistan's World Cup matches: 2019, https://www.espn.com/cricket/series/8039/scorecard/1144484/utils , /1144488/utils , /1144499/utils , /1144504/utils ; 2023, /1384393/utils , /1384399/utils , /1384403/utils , /1384409/utils , /1384413/utils , /1384426/utils. Accessed 25 December 2026.
 3. Dawn, "'It was just not his day': Babar Azam backs Hasan Ali after costly blunder in semi-final", November 2021; Wisden, "Didn't sleep for two days"; Khaleej Times, "Pakistan's Hasan Ali writes heartfelt note as he faces vicious online abuse" (via search results). https://www.dawn.com/news/1657661 ; https://wisden.com/series-stories/t20-world-cup-2021/didnt-sleep-for-two-days-hasan-ali-opens-up-on-difficult-time-following-dropped-wade-catch-in-t20-wc-semi-final ; https://www.khaleejtimes.com/sports/cricket/pakistans-hasan-ali-writes-heartfelt-note-as-he-faces-vicious-online-abuse. Accessed 25 December 2026.
+4. Deccan Herald, "Pakistan seamer Hasan Ali gets into brawl with spectators during local game"; Geo News, "Fight breaks out between Hasan Ali, crowd over rude remarks", December 2022 (via search results). https://www.deccanherald.com/sports/cricket/pakistan-seamer-hasan-ali-gets-into-brawl-with-spectators-during-local-game-1169194.html ; https://www.geo.tv/latest/456662-watch-fight-breaks-out-between-hasan-ali-crowd-for-facing-rude-remarks. Accessed 29 December 2026.
+5. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Hasan Ali (cricketer)", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Hasan_Ali_(cricketer) and https://en.wikipedia.org/wiki/Hasan_Ali_(cricketer). Measured 2026-12-29.

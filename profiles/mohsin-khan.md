@@ -97,6 +97,36 @@ Totals: 223 runs at 31.86 with two fifties; 3 catches [4].
 | Fielding | 6/10 | 34 catches in 48 Tests [2]. |
 | Leadership or influence | 5/10 | Chief selector, interim coach and cricket committee head [1][5]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **40** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **50** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [7]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 8,647 views a month, December 2025 to November 2026 | 45% | 53 | 23.8 |
+| Sustained attention | 3,189 views in the median month since July 2015 | 30% | 41 | 12.4 |
+| Global reach | 9 Wikipedia language editions | 25% | 15 | 3.8 |
+| **Total** |  | 100% |  | **40** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Technique and shot range 7, Big-match impact 7, Consistency 6, Versatility across formats and conditions 6 | 35% | 65 | 22.8 |
+| Career weight | 48 Tests, 75 ODIs | 25% | 80 | 20.1 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | Chief selector 2010; interim Pakistan coach 2011-12 | 15% | 50 | 7.5 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **50** |
+
+- **Reading the popularity score:** some of this traffic comes from his film career, not from cricket.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **First Pakistani Test double hundred at Lord's:** 200 v England, 1982 [1].
@@ -115,6 +145,10 @@ Totals: 223 runs at 31.86 with two fifties; 3 catches [4].
 
 - **Marriage.** He married the Indian film actress Reena Roy in 1983. They divorced in the 1990s; their daughter Sanam lives with her mother in India [1].
 
+## Controversies
+
+- **Removal as coach, 2012.** He was replaced as interim coach by Dav Whatmore although Pakistan had done well under him, a decision some former players opposed. He later criticised Whatmore and accused the PCB of hiring "tainted" people; the board rejected his allegations about Waqar Younis [6].
+
 ## Sources
 
 1. Wikipedia, "Mohsin Khan (Pakistani cricketer)". https://en.wikipedia.org/wiki/Mohsin_Khan_(Pakistani_cricketer). Accessed 3 December 2026.
@@ -122,3 +156,5 @@ Totals: 223 runs at 31.86 with two fifties; 3 catches [4].
 3. Wikipedia, "Abdul Qadir (cricketer)". https://en.wikipedia.org/wiki/Abdul_Qadir_(cricketer). Accessed 3 December 2026.
 4. Cricinfo archive scorecards, 1983 World Cup: Pakistan v Sri Lanka, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_SL_WC83_ODI2_09JUN1983.html ; New Zealand v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/NZ_PAK_WC83_ODI6_11-12JUN1983.html ; Pakistan v England, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_ENG_WC83_ODI9_13JUN1983.html ; Pakistan v Sri Lanka, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_SL_WC83_ODI15_16JUN1983.html ; Pakistan v England, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_ENG_WC83_ODI17_18JUN1983.html ; Pakistan v New Zealand, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_NZ_WC83_ODI22_20JUN1983.html ; semi-final, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/PAK_WI_WC83_ODI-SEMI2_22JUN1983.html. Accessed 3 December 2026.
 5. ESPNcricinfo, "Wasim Akram, Misbah-ul-Haq and Mohsin Khan part of new PCB cricket committee"; Dawn, "PCB accepts Mohsin Khan's request to be relieved as cricket committee head", June 2019 (via search results). https://www.espncricinfo.com/print/story/1163347 ; https://www.dawn.com/news/1489338. Accessed 3 December 2026.
+6. The Express Tribune, "The end of Mohsin's eventful innings", 2012; "PCB rubbishes Mohsin Khan's allegations on Waqar Younis", 2014 (via search results). https://tribune.com.pk/story/342510/entertainment ; https://tribune.com.pk/story/706419/entertainment. Accessed 29 December 2026.
+7. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Mohsin Khan (Pakistani actor and cricketer)", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Mohsin_Khan_(Pakistani_actor_and_cricketer) and https://en.wikipedia.org/wiki/Mohsin_Khan_(Pakistani_actor_and_cricketer). Measured 2026-12-29.

@@ -99,6 +99,35 @@ Totals: 7 wickets at 15.43, economy 2.63; 3 runs; 1 catch [4].
 | Big-match impact | 6/10 | 8 for 69 at Delhi; 7 wickets at the 1979 World Cup [1][4]. |
 | Batting and fielding contribution | 2/10 | Test batting average 6.34 [2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **30** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **40** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [6]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 1,694 views a month, December 2025 to November 2026 | 45% | 34 | 15.3 |
+| Sustained attention | 1,716 views in the median month since July 2015 | 30% | 34 | 10.2 |
+| Global reach | 12 Wikipedia language editions | 25% | 20 | 5.0 |
+| **Total** |  | 100% |  | **30** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Control and economy 6, Big-match impact 6, Wicket-taking threat 5, Versatility across formats and conditions 5 | 35% | 55 | 19.2 |
+| Career weight | 26 Tests, 27 ODIs | 25% | 68 | 17.1 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | Assistant coach at the 2003 World Cup | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **40** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **8 for 69 v India, Delhi, 1979–80**, his best Test and first-class figures [1][2].
@@ -109,9 +138,16 @@ Totals: 7 wickets at 15.43, economy 2.63; 3 runs; 1 catch [4].
 - **2003 World Cup:** assistant coach and team analyst with the Pakistan squad [1].
 - **Broadcasting.** He has worked as an analyst for Geo News since 2011, and for PTV, Indus, ESPN, Star Sports, Express News and Samaa. Wikipedia notes his reviews are often controversial because he is outspoken [1].
 
+## Controversies
+
+- **Perth, March 1979.** Alan Hurst ran him out at the bowler's end for backing up too far. Pakistan answered with their appeal against Andrew Hilditch for handling the ball [5].
+- **Broadcasting.** Wikipedia says his outspoken television reviews are often controversial [1].
+
 ## Sources
 
 1. Wikipedia, "Sikander Bakht". https://en.wikipedia.org/wiki/Sikander_Bakht. Accessed 3 December 2026.
 2. cricketweb.net StatsSpider, Sikander Bakht. https://www.cricketweb.net/statsspider/player/961556.php. Accessed 3 December 2026.
 3. Wikipedia, "Sarfraz Nawaz". https://en.wikipedia.org/wiki/Sarfraz_Nawaz. Accessed 3 December 2026.
 4. Cricinfo archive scorecards, 1979 World Cup: Canada v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/CAN_PAK_WC79_ODI4_09JUN1979.html ; Pakistan v Australia, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/PAK_AUS_WC79_ODI7_13-14JUN1979.html ; England v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/ENG_PAK_WC79_ODI12_16JUN1979.html ; semi-final, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/WI_PAK_WC79_ODI-SEMI2_20JUN1979.html ; tournament averages, https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC79/AVS/WC79_AVS_PAK.html. Accessed 3 December 2026.
+5. CricketCountry, "Sarfraz Nawaz gets Andrew Hilditch out handling the ball in response to Alan Hurst's Mankading" (via search results). https://www.cricketcountry.com/articles/sarfraz-nawaz-gets-andrew-hilditch-out-handling-the-ball-in-response-to-alan-hursts-mankading-24609. Accessed 29 December 2026.
+6. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Sikander Bakht", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Sikander_Bakht and https://en.wikipedia.org/wiki/Sikander_Bakht. Measured 2026-12-29.

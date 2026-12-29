@@ -96,6 +96,35 @@ Total: 27 runs for twice out, an average of 13.50, matching the Cricinfo archive
 | Fielding | 6/10 | 21 international catches in 48 matches [2]. |
 | Coaching influence | 8/10 | Personal coach to Uthappa, Raina and Rahane; IPL assistant coach [1][5]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **33** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **36** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [10]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 2,326 views a month, December 2025 to November 2026 | 45% | 38 | 16.9 |
+| Sustained attention | 2,968 views in the median month since July 2015 | 30% | 40 | 12.1 |
+| Global reach | 9 Wikipedia language editions | 25% | 15 | 3.8 |
+| **Total** |  | 100% |  | **33** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Technique and shot range 7, Fielding 6, Consistency 5, Versatility across formats 4 | 35% | 55 | 19.2 |
+| Career weight | 11 Tests, 37 ODIs | 25% | 64 | 16.0 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | IPL assistant coach | 15% | 25 | 3.8 |
+| Conduct | Fined and banned for one IPL match, 2022 (-3) | deduction | - | -3 |
+| **Total** |  | 100% |  | **36** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Hundred on Test debut**, 103 v South Africa at Durban, 1992: the ninth Indian to do it [1].
@@ -109,6 +138,11 @@ Total: 27 runs for twice out, an average of 13.50, matching the Cricinfo archive
 - **Elsewhere:** short-term batting coach of the United States in July 2019, and head coach of the Seattle Orcas in the first season of Major League Cricket in 2023 [1].
 - **Contested claim:** Wikipedia says he coached the India team that won the 2012 Under-19 World Cup, but ESPNcricinfo and the BCCI name Bharat Arun as that team's coach [1][7].
 
+## Controversies
+
+- **Conflict of interest.** The BCCI ombudsman, Justice AP Shah, ruled that he had broken conflict-of-interest rules by working for Delhi Daredevils while on the Mumbai Cricket Association's managing committee [8].
+- **IPL ban, April 2022.** As Delhi Capitals' assistant coach he went onto the field to dispute a no-ball decision against Rajasthan Royals. He was fined his whole match fee and banned for one match [9].
+
 ## Sources
 
 1. Wikipedia, "Pravin Amre". https://en.wikipedia.org/wiki/Pravin_Amre. Accessed 2 December 2026.
@@ -118,3 +152,6 @@ Total: 27 runs for twice out, an average of 13.50, matching the Cricinfo archive
 5. ESPNcricinfo, on Amre as a personal batting coach (via search results). https://www.espncricinfo.com/page2/content/story/1125095.html. Accessed 2 December 2026.
 6. Business Standard (PTI), "Amre reappointed as Mumbai Ranji Trophy coach", May 2014, and ESPNcricinfo, "Amre appointed Mumbai Ranji coach" (via search results). https://www.business-standard.com/article/pti-stories/amre-reappointed-as-mumbai-ranaji-trophy-coach-114050501299_1.html ; https://www.espncricinfo.com/story/amre-appointed-mumbai-ranji-coach-742139. Accessed 2 December 2026.
 7. ESPNcricinfo, "India Under-19 group has self-belief: coach", 2012, and BCCI, "We believed we could win: Chand" (via search results). https://espncricinfo.com/story/icc-under-19-world-cup-2012-india-under-19-group-has-self-belief-coach-576959 ; https://www.bcci.tv/news/article/we-believed-we-could-win-chand. Accessed 2 December 2026.
+8. CricketCountry, "Pravin Amre in violation of conflict of interest rules, claims BCCI ombudsman" (via search results). https://www.cricketcountry.com/news/pravin-amre-in-violation-of-conflict-of-interest-rules-claims-bcci-ombudsman-470979. Accessed 29 December 2026.
+9. The Cricketer, "Rishabh Pant fined entire match fee as Delhi Capitals trio are punished for no-ball complaints", April 2022 (via search results). https://www.thecricketer.com/topics/ipl/rishabh_pant_fined_entire_match_fee_delhi_capitals_trio_punished_no_ball_complaints.html. Accessed 29 December 2026.
+10. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Pravin Amre", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Pravin_Amre and https://en.wikipedia.org/wiki/Pravin_Amre. Measured 2026-12-29.

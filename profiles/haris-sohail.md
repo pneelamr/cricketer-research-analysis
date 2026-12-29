@@ -120,6 +120,35 @@ Across both: 375 runs at 34.09 (strike rate 82.60) in 11 matches, with 3 wickets
 | Fielding | 5/10 | 34 international catches [1]. |
 | Leadership or influence | 3/10 | Captain of Balochistan in 2019–20 [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **24** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **45** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [5]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 680 views a month, December 2025 to November 2026 | 45% | 23 | 10.5 |
+| Sustained attention | 1,577 views in the median month since July 2015 | 30% | 33 | 9.9 |
+| Global reach | 8 Wikipedia language editions | 25% | 13 | 3.3 |
+| **Total** |  | 100% |  | **24** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Technique and shot range 7, Consistency 7, Big-match impact 6, Versatility across formats and conditions 5 | 35% | 62 | 21.9 |
+| Career weight | 16 Tests, 42 ODIs, 14 T20Is | 25% | 69 | 17.2 |
+| Honours | winner's squad, 2017 Champions Trophy (10) | 25% | 10 | 2.5 |
+| Leadership and service | Captain of Balochistan, 2019-20 | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **45** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Player of the match**, v South Africa, 2019 World Cup [1].
@@ -132,9 +161,9 @@ Across both: 375 runs at 34.09 (strike rate 82.60) in 11 matches, with 3 wickets
 - **November 2024:** denied retiring [4].
 - No later matches were found in the sources consulted.
 
-## Off-field and context
+## Controversies
 
-- No sanctions or disputes are recorded in the sources consulted.
+No notable controversy, sanction or disciplinary case was found, either in the sources used for this dossier or in a web search on 29 December 2026.
 
 ## Sources
 
@@ -142,3 +171,4 @@ Across both: 375 runs at 34.09 (strike rate 82.60) in 11 matches, with 3 wickets
 2. Scorecards of Pakistan's World Cup matches: 2015 from cricketweb.net StatsSpider, https://www.cricketweb.net/statsspider/oneday/3602.php , /3608.php , /3620.php , /3622.php , /3639.php , /3642.php ; 2019 from ESPN, https://www.espn.com/cricket/series/8039/scorecard/1144484/utils , /1144512/utils , /1144515/utils , /1144518/utils , /1144525/utils. Accessed 25 December 2026.
 3. cricketweb.net StatsSpider, Haris Sohail (records to 2015). https://www.cricketweb.net/statsspider/player/899849.php. Accessed 25 December 2026.
 4. The News, "Haris Sohail denies retiring", November 2024; ProPakistani (via search results). https://thenews.com.pk/print/1253629-haris-sohail-denies-retiring ; https://propakistani.pk/2024/11/21/seasoned-pakistani-cricketer-haris-sohail-dismisses-retirement-rumors/. Accessed 25 December 2026.
+5. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Haris Sohail", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Haris_Sohail and https://en.wikipedia.org/wiki/Haris_Sohail. Measured 2026-12-29.

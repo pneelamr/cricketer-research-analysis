@@ -102,6 +102,35 @@ Totals: 3 wickets at 66.33, economy 4.42; 6 runs; no catches [4].
 | Big-match impact | 6/10 | Decisive in 2012; 3 wickets at 66.33 at the 2011 World Cup [3][4]. |
 | Batting and fielding contribution | 3/10 | Test average 14.10; 21 international catches [2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **16** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **32** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [5]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 401 views a month, December 2025 to November 2026 | 45% | 17 | 7.7 |
+| Sustained attention | 385 views in the median month since July 2015 | 30% | 17 | 5.0 |
+| Global reach | 7 Wikipedia language editions | 25% | 12 | 2.9 |
+| **Total** |  | 100% |  | **16** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Control and economy 8, Wicket-taking threat 6, Durability and workload 6, Big-match impact 6 | 35% | 65 | 22.8 |
+| Career weight | 22 Tests, 31 ODIs, 8 T20Is | 25% | 68 | 17.1 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | Pakistan spin-bowling coach from 2025 (per Wikipedia) | 15% | 25 | 3.8 |
+| Conduct | 12-week ban after a positive test for cannabis, 2012 (-12) | deduction | - | -12 |
+| **Total** |  | 100% |  | **32** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **6 for 25 v England**, Abu Dhabi, January 2012, his best Test figures [3].
@@ -113,7 +142,7 @@ Totals: 3 wickets at 66.33, economy 4.42; 6 runs; no catches [4].
 - **Pakistan spin-bowling coach:** appointed in January 2025, according to Wikipedia, citing Cricket Pakistan; not confirmed in other reports found [1].
 - **League cricket:** a professional contract with Newcastle City for 2017, a claim Wikipedia marks as needing a citation [1].
 
-## Off-field and context
+## Controversies
 
 - **Cannabis, 2012:** a 12-week ECB ban [1].
 - **Beamers, 2014.** Wikipedia says that in being removed from the attack after three high full tosses he became the first bowler to concede eight runs in an over without completing a legal delivery [1].
@@ -124,3 +153,4 @@ Totals: 3 wickets at 66.33, economy 4.42; 6 runs; no catches [4].
 2. cricketweb.net StatsSpider, Abdur Rehman. https://www.cricketweb.net/statsspider/player/704247.php. Accessed 25 December 2026.
 3. ESPNcricinfo, "Rehman stuns England to give Pakistan series", January 2012, and his ESPNcricinfo profile (via search results). https://www.espncricinfo.com/print/story/551365 ; https://www.cricinfo.com/cricketers/abdur-rehman-39091. Accessed 25 December 2026.
 4. cricketweb.net StatsSpider scorecards of Pakistan's 2011 World Cup matches. https://www.cricketweb.net/statsspider/oneday/3105.php , /3109.php , /3123.php , /3132.php , /3139.php , /3142.php , /3147.php. Accessed 25 December 2026.
+5. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Abdur Rehman (cricketer, born 1980)", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Abdur_Rehman_(cricketer,_born_1980) and https://en.wikipedia.org/wiki/Abdur_Rehman_(cricketer,_born_1980). Measured 2026-12-29.

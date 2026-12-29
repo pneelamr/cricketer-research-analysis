@@ -99,6 +99,35 @@ Totals: 100 runs at 33.33; 4 wickets at 57.00, economy 4.38; 1 catch [3].
 | Durability | 7/10 | 152 first-class matches, 1979–80 to 1998–99 [1]. |
 | Leadership | 5/10 | Domestic captain; national coach of Qatar [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **5** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **30** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [5]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 101 views a month, December 2025 to November 2026 | 45% | 1 | 0.5 |
+| Sustained attention | 131 views in the median month since July 2015 | 30% | 4 | 1.2 |
+| Global reach | 7 Wikipedia language editions | 25% | 12 | 2.9 |
+| **Total** |  | 100% |  | **5** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Durability 7, Match impact and balance 5, Batting 4, Bowling 3 | 35% | 48 | 16.6 |
+| Career weight | 1 Test, 10 ODIs | 25% | 40 | 10.0 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | Head coach of Qatar | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **30** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **144 for the sixth wicket with Imran Khan**, v Sri Lanka, Headingley, 1983 World Cup [1][3].
@@ -109,9 +138,14 @@ Totals: 100 runs at 33.33; 4 wickets at 57.00, economy 4.38; 1 catch [3].
 - **Qatar, 2018.** Appointed head coach and development manager of the Qatar national team [1].
 - **PCB High Performance Centre, 2022.** In March 2022 the PCB named him head of its High Performance Centre in Karachi, with Wasim Haider, a member of the 1992 squad, given the Multan centre [1][4]. His status after that was not confirmed from a reachable source.
 
+## Controversies
+
+No notable controversy, sanction or disciplinary case was found, either in the sources used for this dossier or in a web search on 29 December 2026.
+
 ## Sources
 
 1. Wikipedia, "Shahid Mahboob". https://en.wikipedia.org/wiki/Shahid_Mahboob. Accessed 3 December 2026.
 2. cricketweb.net StatsSpider, Shahid Mahboob. https://www.cricketweb.net/statsspider/player/319618.php. Accessed 3 December 2026.
 3. Cricinfo archive scorecards, 1983 World Cup: Pakistan v Sri Lanka, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_SL_WC83_ODI2_09JUN1983.html ; New Zealand v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/NZ_PAK_WC83_ODI6_11-12JUN1983.html ; Pakistan v Sri Lanka, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_SL_WC83_ODI15_16JUN1983.html ; Pakistan v New Zealand, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_NZ_WC83_ODI22_20JUN1983.html ; semi-final, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/PAK_WI_WC83_ODI-SEMI2_22JUN1983.html. Accessed 3 December 2026.
 4. Cricket Pakistan, "PCB appoints head of high performance centres"; CricExec, "PCB: Shahid Mahboob and Wasim Haider appointed heads of high performance centres" (via search results). https://cricketpakistan.com.pk/en/news/detail/pcb-appoints-head-of-high-performance-centres ; https://cricexec.com/pcb-shahid-mahboob-and-wasim-haider-appointed-heads-of-high-performance-centres. Accessed 3 December 2026.
+5. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Shahid Mahboob", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Shahid_Mahboob and https://en.wikipedia.org/wiki/Shahid_Mahboob. Measured 2026-12-29.

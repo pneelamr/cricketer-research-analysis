@@ -96,6 +96,36 @@ Total runs: 29 + 176 = 205, in 8 completed innings [9]. The 1992 line matches th
 | Longevity and durability | 2/10 | Last Test at 23 [1]. |
 | Fielding | 4/10 | 22 international catches in 121 matches [2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **54** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **42** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [17]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 21,975 views a month, December 2025 to November 2026 | 45% | 64 | 28.7 |
+| Sustained attention | 17,322 views in the median month since July 2015 | 30% | 61 | 18.3 |
+| Global reach | 16 Wikipedia language editions | 25% | 27 | 6.7 |
+| **Total** |  | 100% |  | **54** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Peak run-scoring 9, Technique and shot range 6, Big-match impact 6, Consistency 5 | 35% | 65 | 22.8 |
+| Career weight | 17 Tests, 104 ODIs | 25% | 77 | 19.3 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **42** |
+
+- **Not counted against the player:** the 2022 drunk-driving case, for which no outcome was found.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Fastest Indian to 1,000 Test runs**, 14 innings. Yashasvi Jaiswal, second, needed 16 in 2024 [3].
@@ -113,7 +143,12 @@ Total runs: 29 + 176 = 205, in 8 completed innings [9]. The 1992 line matches th
 ## Off-field and context
 
 - **Health:** he had a heart attack while driving in November 2013 and had angioplasty that year [1]. He was admitted to hospital in Thane in December 2024 and was found to have blood clots in the brain [15]. In 2026 reports placed him in an elderly-care centre in Thane, still having difficulty speaking; his wife, Andrea Hewitt, said in April 2026 that reports of a deterioration were false [15].
+
+## Controversies
+
+- **The 1996 semi-final.** In 2011 he suggested that India's World Cup defeat by Sri Lanka might have been fixed [12]. No finding supporting this was found.
 - **Tendulkar:** in 2009 he said he had received no help from Tendulkar; in 2024 he said Tendulkar had paid for his two surgeries [1].
+- **Arrest, February 2022.** He was arrested in Bandra, Mumbai, on 27 February 2022 after his car hit a parked car and a building gate. Police booked him for drunk and rash driving, and he was released on bail the same day. No one was hurt [16]. No outcome was found.
 
 ## Sources
 
@@ -132,3 +167,5 @@ Total runs: 29 + 176 = 205, in 8 completed innings [9]. The 1992 line matches th
 13. Wisden, "Watch: Vinod Kambli takes 22 in a Shane Warne over, Austral-Asia Cup 1994" (via search results). https://www.wisden.com/cricket-news/watch-vinod-kambli-takes-22-in-a-shane-warne-over-austral-asia-cup-1994-sharjah-india-australia. Accessed 2 December 2026.
 14. Cricket.one, "What led to downfall of Vinod Kambli" (via search results). https://cricket.one/writers-opinion/what-led-to-downfall-of-vinod-kambli-allegedly-more-talented-player-than-tendulkar/676a6fdc703dbcd7d84a5c5e. Accessed 2 December 2026.
 15. Outlook India and Gulf News reports on Kambli's health, 2024–2026, and CricTracker, "Vinod Kambli praises Nidan facilities in viral video from old age home", 2026 (via search results). https://www.outlookindia.com/sports/cricket/vinod-kambli-health-crisis-risk-of-brain-stroke-report ; https://gulfnews.com/sport/cricket/vinod-kamblis-health-battle-continues-as-brain-clot-leaves-him-at-high-stroke-risk-1.500508799 ; https://crictracker.com/social-tracker-cricket/vinod-kambli-praises-nidan-facilities-in-viral-video-from-old-age-home-0272. Accessed 2 December 2026.
+16. The Free Press Journal, "Vinod Kambli arrested for hitting car under influence of alcohol; released"; Business Today, 27 February 2022 (via search results). https://www.freepressjournal.in/sports/vinod-kambli-arrested-for-hitting-car-under-the-influence-of-alcohol ; https://www.businesstoday.in/latest/trends/story/ex-cricketer-vinod-kambli-held-for-dashing-car-into-building-gate-granted-bail-324125-2022-02-27. Accessed 29 December 2026.
+17. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Vinod Kambli", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Vinod_Kambli and https://en.wikipedia.org/wiki/Vinod_Kambli. Measured 2026-12-29.

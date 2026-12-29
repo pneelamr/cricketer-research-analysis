@@ -133,6 +133,35 @@ Notes on the tables:
 | Big-match impact | 4/10 | One match at the 2021 World Cup; no defining performance in a final or knockout found |
 | Batting and fielding | 4/10 | First-class average 17.53 with one fifty; 48 T20 catches |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **41** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **28** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [10]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 8,430 views a month, December 2025 to November 2026 | 45% | 53 | 23.6 |
+| Sustained attention | 4,748 views in the median month since July 2015 | 30% | 46 | 13.8 |
+| Global reach | 9 Wikipedia language editions | 25% | 15 | 3.8 |
+| **Total** |  | 100% |  | **41** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Durability and workload 7, Wicket-taking threat 6, Control and economy 6, Versatility across formats and conditions 6 | 35% | 62 | 21.9 |
+| Career weight | 1 ODI, 6 T20Is | 25% | 25 | 6.3 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **28** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Best figures by a Surrey debutant:** 8 for 51 against Hampshire, September 2025, breaking a 166-year-old club record [5].
@@ -160,6 +189,10 @@ Notes on the tables:
   - He married his long-time partner Ishani in 2022.
   - He announced their divorce in February 2026, after 15 months of court proceedings.
 
+## Controversies
+
+No notable controversy, sanction or disciplinary case was found, either in the sources used for this dossier or in a web search on 29 December 2026.
+
 ## Sources
 
 All accessed 26 November 2026. "Snippet" means the page refused automated access, or was not opened, and the fact was read from search results.
@@ -173,3 +206,4 @@ All accessed 26 November 2026. "Snippet" means the page refused automated access
 7. CricTracker, "Rahul Chahar claims of receiving 'no message' from SRH after being released ahead of mini-auction [Exclusive]" (snippet). https://www.crictracker.com/cricket-interviews/rahul-chahar-claims-of-receiving-no-message-from-srh-after-being-released-ahead-of-mini-auction-exclusive-4270/
 8. CricTracker, "'No new tricks from his arsenal, nothing at all': Irfan Pathan shares brutal views on discarded Indian spinner after CSK vs PBKS clash", 2026 (snippet). https://www.crictracker.com/cricket-news/no-new-tricks-from-his-arsenal-nothing-at-all-irfan-pathan-shares-brutal-views-on-discarded-indian-spinner-after-csk-vs-pbks-clash-3356/
 9. Free Press Journal, "'Resolution cost a lot': CSK's 5.2 cr spinner Rahul Chahar announces divorce after 15 months in court ahead of IPL 2026", February 2026 (snippet). https://www.freepressjournal.in/sports/resolution-cost-a-lot-csks-52-cr-spinner-rahul-chahar-announces-divorce-after-15-months-in-court-ahead-of-ipl-2026
+10. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Rahul Chahar", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Rahul_Chahar and https://en.wikipedia.org/wiki/Rahul_Chahar. Measured 2026-12-29.

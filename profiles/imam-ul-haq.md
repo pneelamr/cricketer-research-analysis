@@ -119,6 +119,36 @@ Across both: 467 runs at 33.36 (strike rate 80.52) in 14 matches, with one hundr
 | Longevity and durability | 6/10 | 106 Tests and ODIs since 2017; a helmet injury in 2025 and another injury in 2026 [1][3]. |
 | Fielding | 4/10 | 39 catches in Tests and ODIs [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **42** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **40** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [7]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 6,316 views a month, December 2025 to November 2026 | 45% | 49 | 22.1 |
+| Sustained attention | 6,168 views in the median month since July 2015 | 30% | 49 | 14.7 |
+| Global reach | 13 Wikipedia language editions | 25% | 22 | 5.4 |
+| **Total** |  | 100% |  | **42** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Consistency 7, Technique and shot range 6, Longevity and durability 6, Versatility across formats and conditions 5 | 35% | 60 | 21.0 |
+| Career weight | 31 Tests, 75 ODIs | 25% | 77 | 19.3 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **40** |
+
+- **Not counted against the player:** the 2019 leaked messages, which the PCB treated as a personal matter.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Hundred on ODI debut**, 2017, the second Pakistani after Saleem Elahi [1].
@@ -133,9 +163,10 @@ Across both: 467 runs at 33.36 (strike rate 80.52) in 14 matches, with one hundr
 - **Sri Lanka Tests:** a later report said he would not play in the two Tests against Sri Lanka [3].
 - **ODIs:** none since the helmet injury of 5 April 2025 [1].
 
-## Off-field and context
+## Controversies
 
-- No sanctions are recorded in the sources consulted.
+- **Leaked messages, July 2019.** Screenshots of private chats were posted online with claims that he had misled several women. The PCB's managing director, Wasim Khan, said Imam had apologised to the board, which treated it as a personal matter while reminding players of the standards expected of them [5].
+- **Dressing-room leaks inquiry, 2026.** He and Mohammad Rizwan were among seven players sent home from the England tour after the Lord's Test. Pakistan's National Cyber Crime Investigation Agency then questioned both over alleged dressing-room leaks and examined their phones and finances. Initial checks were reported to have found nothing significant [6]. No final finding was found.
 
 ## Sources
 
@@ -143,3 +174,6 @@ Across both: 467 runs at 33.36 (strike rate 80.52) in 14 matches, with one hundr
 2. ESPN scorecards of Pakistan's World Cup matches: 2019, https://www.espn.com/cricket/series/8039/scorecard/1144484/utils , /1144488/utils , /1144499/utils , /1144504/utils , /1144512/utils , /1144515/utils , /1144518/utils , /1144525/utils ; 2023, /1384393/utils , /1384399/utils , /1384403/utils , /1384409/utils , /1384413/utils , /1384417/utils. Accessed 25 December 2026.
 3. Express Tribune, "PCB replaces seven players in Test squad after series loss to England", August 2026; Geo News, "Seven players, two Pakistan coaches released ahead of third England Test"; CricToday, "Salman Ali Agha and Ali Usman get recall for Pakistan's two Test matches against Sri Lanka" (via search results). https://tribune.com.pk/story/2626749/pcb-replaces-seven-players-in-squad-after-series-loss-to-england ; https://www.geo.tv/latest/680032-seven-players-two-pakistan-coaches-released-ahead-of-third-england-test ; https://crictoday.com/news/salman-ali-agha-and-ali-usman-get-recall-for-pakistans-two-test-matches-against-sri-lanka-12747222. Accessed 25 December 2026.
 4. Dawn, "Imam, Abdullah hit centuries as Rawalpindi Test ends in draw", March 2022; PCB (via search results). https://www.dawn.com/news/1679001 ; https://www.pcb.com.pk/news-detail/abdullah-hits-maiden-century-imam-follows-up-his-157-with-111-as-pindi-test-ended-in-a-draw.html. Accessed 25 December 2026.
+5. Geo News, "Imam-ul-Haq apologises to PCB for online scandal", 30 July 2019 (via search results). https://www.geo.tv/latest/243913-imam-ul-haq-apologises-to-pcb-for-online-scandal-involving-multiple-women. Accessed 29 December 2026.
+6. Khaleej Times, "From dressing-room leaks to phone checks: More trouble for Imam, Rizwan"; The Tribune (India), "PCB to decide Rizwan, Imam fate after NCCIA probe", September 2026 (via search results). https://www.khaleejtimes.com/sports/cricket/from-dressing-room-leaks-to-phone-checks-more-trouble-for-imam-rizwan ; https://www.tribuneindia.com/news/cyber-crime/pcb-to-decide-rizwan-imam-fate-after-nccia-probe-into-alleged-dressing-room-leaks. Accessed 29 December 2026.
+7. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Imam-ul-Haq", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Imam-ul-Haq and https://en.wikipedia.org/wiki/Imam-ul-Haq. Measured 2026-12-29.

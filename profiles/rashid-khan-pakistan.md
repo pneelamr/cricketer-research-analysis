@@ -100,6 +100,35 @@ Totals: 8 wickets at 33.25, economy 3.75, best 3 for 47; 9 runs; 1 catch [3].
 | Big-match impact | 4/10 | One wicket in the 1983 semi-final [3]. |
 | Batting and fielding contribution | 4/10 | Test batting average over 50 in six innings [2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **14** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **35** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [6]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 278 views a month, December 2025 to November 2026 | 45% | 13 | 5.8 |
+| Sustained attention | 370 views in the median month since July 2015 | 30% | 16 | 4.9 |
+| Global reach | 8 Wikipedia language editions | 25% | 13 | 3.3 |
+| **Total** |  | 100% |  | **14** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Durability and workload 6, Control and economy 5, Wicket-taking threat 4, Variation and skill range 4 | 35% | 48 | 16.6 |
+| Career weight | 4 Tests, 29 ODIs | 25% | 57 | 14.2 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | Coached China's teams under a development programme | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **35** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Best first-class figures: 9 for 27** [1].
@@ -109,6 +138,10 @@ Totals: 8 wickets at 33.25, economy 3.75, best 3 for 47; 9 runs; 1 catch [3].
 
 - **China.** The PCB sent him to China in 2006 under an ICC and Asian Cricket Council development programme. Sources differ on his role: a 2013 ESPNcricinfo report says he coached China's junior and women's teams from 2006 and was then recruited to coach the national side for the 2010 Asian Games; a 2016 Express Tribune article and a 2019 Dawn article say he coached both the men's and women's teams, Dawn giving 2006 to 2017 [1][5].
 
+## Controversies
+
+No notable controversy, sanction or disciplinary case was found, either in the sources used for this dossier or in a web search on 29 December 2026.
+
 ## Sources
 
 1. Wikipedia, "Rashid Khan (cricketer, born 1959)". https://en.wikipedia.org/wiki/Rashid_Khan_(Pakistani_cricketer). Accessed 3 December 2026.
@@ -116,3 +149,4 @@ Totals: 8 wickets at 33.25, economy 3.75, best 3 for 47; 9 runs; 1 catch [3].
 3. Cricinfo archive scorecards, 1983 World Cup: Pakistan v Sri Lanka, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_SL_WC83_ODI2_09JUN1983.html ; New Zealand v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/NZ_PAK_WC83_ODI6_11-12JUN1983.html ; Pakistan v England, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_ENG_WC83_ODI9_13JUN1983.html ; Pakistan v Sri Lanka, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_SL_WC83_ODI15_16JUN1983.html ; Pakistan v England, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_ENG_WC83_ODI17_18JUN1983.html ; Pakistan v New Zealand, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_NZ_WC83_ODI22_20JUN1983.html ; semi-final, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/PAK_WI_WC83_ODI-SEMI2_22JUN1983.html. Accessed 3 December 2026.
 4. Imran Khan dossier in this set, profiles/imran-khan.md.
 5. ESPNcricinfo, "Pakistan appoint coach to help China" and "Rashid Khan to coach China"; Express Tribune, "Pakistan, India helped develop cricket in China"; Dawn, 2019 (via search results). https://www.espncricinfo.com/story/pakistan-appoint-coach-to-help-china-608629 ; https://www.espncricinfo.com/story/rashid-khan-to-coach-china-611468 ; https://tribune.com.pk/story/1092893/pakistan-india-helped-develop-cricket-in-china ; https://dawn.com/news/amp/1509972. Accessed 3 December 2026.
+6. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Rashid Khan (Pakistani cricketer)", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Rashid_Khan_(Pakistani_cricketer) and https://en.wikipedia.org/wiki/Rashid_Khan_(Pakistani_cricketer). Measured 2026-12-29.

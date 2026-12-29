@@ -88,6 +88,35 @@ Totals: 69 runs at 23.00; he did not bowl and took no catches [3].
 | Fielding | 5/10 | 16 catches in 23 Tests [2]. |
 | Leadership or influence | 6/10 | Twice chief selector; under-19 selector who picked Afridi [1][4]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **16** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **41** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [7]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 388 views a month, December 2025 to November 2026 | 45% | 17 | 7.5 |
+| Sustained attention | 498 views in the median month since July 2015 | 30% | 20 | 5.9 |
+| Global reach | 7 Wikipedia language editions | 25% | 12 | 2.9 |
+| **Total** |  | 100% |  | **16** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Consistency 6, Technique and shot range 5, Fielding 5, Versatility across formats and conditions 4 | 35% | 50 | 17.5 |
+| Career weight | 23 Tests, 12 ODIs | 25% | 64 | 15.9 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | Chief selector in two spells | 15% | 50 | 7.5 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **41** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Three Test hundreds**, with a highest score of 153 [2].
@@ -99,6 +128,11 @@ Totals: 69 runs at 23.00; he did not bowl and took no catches [3].
 - **Chief selector, 2015–16.** He resigned after Pakistan went out in the first round of the 2016 World Twenty20 [4].
 - **Chief selector, 2023.** The PCB appointed him on 23 January 2023, replacing Shahid Afridi, the interim selector; he gave up his seat on the PCB management committee. Dawn reported he was also made director of domestic cricket. He quit later in 2023, and the post stayed vacant until Inzamam-ul-Haq was appointed [4][5].
 
+## Controversies
+
+- **Resignation as chief selector, 2016.** He stepped down after Pakistan's first-round exit from the World Twenty20 [4].
+- **Second appointment, January 2023.** He replaced Shahid Afridi as chief selector amid wholesale changes at the PCB, and left the board's management committee so that the two roles would not conflict [6].
+
 ## Sources
 
 1. Wikipedia, "Haroon Rashid (cricketer)". https://en.wikipedia.org/wiki/Haroon_Rashid_(cricketer). Accessed 3 December 2026.
@@ -106,3 +140,5 @@ Totals: 69 runs at 23.00; he did not bowl and took no catches [3].
 3. Cricinfo archive scorecards, 1979 World Cup: Canada v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/CAN_PAK_WC79_ODI4_09JUN1979.html ; Pakistan v Australia, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/PAK_AUS_WC79_ODI7_13-14JUN1979.html ; England v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/ENG_PAK_WC79_ODI12_16JUN1979.html ; semi-final, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/WI_PAK_WC79_ODI-SEMI2_20JUN1979.html. Accessed 3 December 2026.
 4. ESPNcricinfo, "Haroon Rasheed named Pakistan's chief selector"; Geo News, "PCB appoints former Test cricketer Haroon Rasheed as chief selector"; Dawn (via search results). https://www.espncricinfo.com/story/haroon-rasheed-named-pakistans-new-chief-selector-1355345 ; https://www.geo.tv/latest/466772-pcb-appoints-former-test-cricketer-haroon-rasheed-as-chief-selector ; https://www.dawn.com/news/1756278. Accessed 3 December 2026.
 5. Gulf News, "Pakistan appoints former great Inzamam-ul-Haq as new chief selector" (via search results). https://gulfnews.com/sport/cricket/pakistan-appoints-former-great-inzamam-ul-haq-as-new-chief-selector-1.97407172. Accessed 3 December 2026.
+6. Dawn and ICC reports on his appointment as chief selector; India TV, "PCB controversy: Haroon Rashid replaces Shahid Afridi", 23 January 2023 (via search results). https://www.icc-cricket.com/news/pcb-appoint-haroon-rashid-as-chief-selector ; https://www.indiatvnews.com/sports/cricket/pcb-controversy-haroon-rashid-replaces-shahid-afridi-as-new-chief-selector-pakistan-cricket-board-updates-babar-azam-2023-01-23-841526. Accessed 29 December 2026.
+7. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Haroon Rasheed", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Haroon_Rasheed and https://en.wikipedia.org/wiki/Haroon_Rasheed. Measured 2026-12-29.

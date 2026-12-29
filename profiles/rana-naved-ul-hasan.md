@@ -96,6 +96,35 @@ Rana Naved-ul-Hasan played one of Pakistan's three matches at the 2007 World Cup
 | Big-match impact | 5/10 | Man of the Series in India in 2005; wicketless in his only World Cup match [1][3]. |
 | Batting and fielding contribution | 5/10 | Five first-class hundreds; ODI strike rate 84.51 [1][2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **28** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **39** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [5]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 1,419 views a month, December 2025 to November 2026 | 45% | 32 | 14.3 |
+| Sustained attention | 1,839 views in the median month since July 2015 | 30% | 35 | 10.5 |
+| Global reach | 7 Wikipedia language editions | 25% | 12 | 2.9 |
+| **Total** |  | 100% |  | **28** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Variation and skill range 7, Wicket-taking threat 6, Durability and workload 6, Big-match impact 5 | 35% | 60 | 21.0 |
+| Career weight | 9 Tests, 74 ODIs, 4 T20Is | 25% | 71 | 17.8 |
+| Honours | ICC Team of the Year (10) | 25% | 10 | 2.5 |
+| Leadership and service | Afghanistan bowling coach (per Wikipedia) | 15% | 25 | 3.8 |
+| Conduct | PCB ban after the 2009-10 tour of Australia, lifted after six months (-6) | deduction | - | -6 |
+| **Total** |  | 100% |  | **39** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **6 for 27 v India, Jamshedpur, 2005**, his best ODI figures [1].
@@ -110,7 +139,7 @@ Rana Naved-ul-Hasan played one of Pakistan's three matches at the 2007 World Cup
 - **Coaching:** appointed Afghanistan's bowling coach in February 2023, according to Wikipedia, citing Cricket Pakistan [1].
 - **Academy:** he set up a cricket academy with Naveed Khan and Nauman Bhatti [1].
 
-## Off-field and context
+## Controversies
 
 - **2010 ban:** one of seven players fined or banned after the 2009–10 tour of Australia (see Career arc) [1].
 - **Sydney Test, 2010.** He and Kamran Akmal were questioned by the PCB over match-fixing allegations after the second Test at Sydney; the board did not confirm the allegations [4].
@@ -121,3 +150,4 @@ Rana Naved-ul-Hasan played one of Pakistan's three matches at the 2007 World Cup
 2. cricketweb.net StatsSpider, Rana Naved-ul-Hasan. https://www.cricketweb.net/statsspider/player/772195.php. Accessed 25 December 2026.
 3. cricketweb.net StatsSpider scorecard, West Indies v Pakistan, Sabina Park, 13 March 2007. https://www.cricketweb.net/statsspider/oneday/2531.php. Accessed 25 December 2026.
 4. Wikipedia, "Kamran Akmal". https://en.wikipedia.org/wiki/Kamran_Akmal. Accessed 25 December 2026.
+5. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Naved-ul-Hasan", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Naved-ul-Hasan and https://en.wikipedia.org/wiki/Naved-ul-Hasan. Measured 2026-12-29.

@@ -107,6 +107,35 @@ Totals: 162 runs at 54.00, strike rate 118.25; 2 wickets at 94.00, economy 4.82,
 | Durability | 6/10 | 130 internationals over nine years, plus two retirements [1]. |
 | Leadership | 5/10 | Karachi Kings captain; one ODI as Pakistan captain [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **40** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **50** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [7]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 5,630 views a month, December 2025 to November 2026 | 45% | 48 | 21.5 |
+| Sustained attention | 5,226 views in the median month since July 2015 | 30% | 47 | 14.1 |
+| Global reach | 10 Wikipedia language editions | 25% | 17 | 4.2 |
+| **Total** |  | 100% |  | **40** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Bowling 7, Match impact and balance 7, Batting 6, Durability 6 | 35% | 65 | 22.8 |
+| Career weight | 55 ODIs, 75 T20Is | 25% | 71 | 17.7 |
+| Honours | winner's squad, 2017 Champions Trophy (10) | 25% | 10 | 2.5 |
+| Leadership and service | Led Pakistan in one ODI; PSL captain | 15% | 50 | 7.5 |
+| Conduct | PSL fine, 2022 (-1) | deduction | - | -1 |
+| **Total** |  | 100% |  | **50** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **First Pakistan spinner to take five wickets in a T20I:** 5 for 14 v West Indies, 2016 [1].
@@ -120,9 +149,10 @@ Totals: 162 runs at 54.00, strike rate 118.25; 2 wickets at 94.00, economy 4.82,
 - **Leagues:** Glamorgan in the 2025 T20 Blast, plus franchises in the CPL and The Hundred [1].
 - **Television:** guest appearances, and *The Ultimate Muqabla* (2022–2023) [1].
 
-## Off-field and context
+## Controversies
 
-- No sanctions or disputes are recorded in the sources consulted.
+- **PSL fine, February 2022.** Fined 5% of his match fee for a Level 1 breach, over his reaction to a dismissal while playing for Karachi Kings [5].
+- **Smoking during the PSL final, March 2024.** Television pictures showed him smoking in the dressing room during the final, in which he took five wickets for Islamabad United. The footage drew criticism online; no sanction was found [6].
 
 ## Sources
 
@@ -130,3 +160,6 @@ Totals: 162 runs at 54.00, strike rate 118.25; 2 wickets at 94.00, economy 4.82,
 2. ESPN scorecards of Pakistan's 2019 World Cup matches. https://www.espn.com/cricket/series/8039/scorecard/1144484/utils , /1144504/utils , /1144512/utils , /1144515/utils , /1144518/utils , /1144525/utils. Accessed 25 December 2026.
 3. ESPNcricinfo, "Mohammad Amir and Imad Wasim go back to international retirement", December 2024 (via search results). https://www.espncricinfo.com/ci/content/story/1464981.html. Accessed 25 December 2026.
 4. Dawn, "Imad stars in last-ball thriller as United clinch third title", March 2024; Geo Super, "Imad Wasim creates PSL history during final against Multan Sultans" (via search results). https://www.dawn.com/news/1822471 ; https://www.geosuper.tv/latest/34525-imad-wasim-creates-psl-history-during-final-against-multan-sultans. Accessed 25 December 2026.
+5. Dawn, "Imad Wasim fined for breaching code of conduct", February 2022 (via search results). https://dawn.com/news/1675304/imad-wasim-fined-for-breaching-code-of-conduct. Accessed 29 December 2026.
+6. The Tribune (India), "Imad Wasim caught smoking in dressing room during Pakistan Super League final", 19 March 2024 (via search results). https://www.tribuneindia.com/news/sports/imad-wasim-caught-smoking-in-dressing-room-during-pakistan-super-league-final-602191. Accessed 29 December 2026.
+7. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Imad Wasim", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Imad_Wasim and https://en.wikipedia.org/wiki/Imad_Wasim. Measured 2026-12-29.

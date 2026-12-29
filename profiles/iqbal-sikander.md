@@ -80,6 +80,35 @@ Totals: 3 wickets at 49.00, economy 4.20; 1 run, not out [3].
 | Big-match impact | 4/10 | A wicket in the semi-final, at 6.22 an over [3]. |
 | Batting and fielding contribution | 2/10 | One run, no catches [2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **9** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **29** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [4]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 216 views a month, December 2025 to November 2026 | 45% | 10 | 4.5 |
+| Sustained attention | 175 views in the median month since July 2015 | 30% | 8 | 2.3 |
+| Global reach | 6 Wikipedia language editions | 25% | 10 | 2.5 |
+| **Total** |  | 100% |  | **9** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Control and economy 5, Variation and skill range 5, Durability and workload 5, Wicket-taking threat 4 | 35% | 48 | 16.6 |
+| Career weight | 4 ODIs | 25% | 25 | 6.3 |
+| Honours | winner's squad, 1992 World Cup (10) | 25% | 10 | 2.5 |
+| Leadership and service | Coached Afghanistan and Oman (per Wikipedia) | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **29** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **7 for 7 in a List A match**, Karachi Whites v Peshawar, January 1991; the cheapest seven-wicket haul in List A cricket, according to Wikipedia [1].
@@ -91,8 +120,13 @@ Totals: 3 wickets at 49.00, economy 4.20; 1 run, not out [3].
 - **Asian Cricket Council.** He worked as the ACC's development officer, including helping to establish cricket in Afghanistan [1].
 - **Coaching.** He had spells as coach of the Afghanistan and Oman national teams; Wikipedia's sources for these roles date from 2009 and 2012 [1].
 
+## Controversies
+
+No notable controversy, sanction or disciplinary case was found, either in the sources used for this dossier or in a web search on 29 December 2026.
+
 ## Sources
 
 1. Wikipedia, "Iqbal Sikander". https://en.wikipedia.org/wiki/Iqbal_Sikander. Accessed 3 December 2026.
 2. cricketweb.net StatsSpider, Iqbal Sikander. https://www.cricketweb.net/statsspider/player/929941.php. Accessed 3 December 2026.
 3. Cricinfo archive scorecards, 1992 World Cup: Pakistan v West Indies, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC92/LEAGUE/PAK_WI_WC92_ODI4_23FEB1992.html ; Pakistan v Zimbabwe, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC92/LEAGUE/PAK_ZIM_WC92_ODI7_27FEB1992.html ; South Africa v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC92/LEAGUE/RSA_PAK_WC92_ODI22_08MAR1992.html ; semi-final, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC92/NZ_PAK_WC92_ODI-SEMI1_21MAR1992.html ; tournament averages, https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC92/AVS/WC92_AVS_PAK.html. Accessed 3 December 2026.
+4. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Iqbal Sikander", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Iqbal_Sikander and https://en.wikipedia.org/wiki/Iqbal_Sikander. Measured 2026-12-29.

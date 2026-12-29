@@ -111,6 +111,35 @@ Totals: 16 wickets at 27.19, economy 3.66, best 4 for 44; 65 runs at 9.29; 2 cat
 | Big-match impact | 8/10 | 9 for 86 to win at Melbourne; 17 wickets in the 1978–79 India win [1]. |
 | Batting and fielding contribution | 5/10 | Test average 17.71 with a best of 90 [2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **33** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **51** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [8]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 2,688 views a month, December 2025 to November 2026 | 45% | 39 | 17.7 |
+| Sustained attention | 2,735 views in the median month since July 2015 | 30% | 39 | 11.8 |
+| Global reach | 9 Wikipedia language editions | 25% | 15 | 3.8 |
+| **Total** |  | 100% |  | **33** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Variation and skill range 8, Durability and workload 8, Big-match impact 8, Wicket-taking threat 7 | 35% | 78 | 27.1 |
+| Career weight | 55 Tests, 45 ODIs | 25% | 79 | 19.7 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | Pakistan vice-captain 1977-78 | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **51** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **9 for 86 v Australia, Melbourne, 15 March 1979.** Australia were 305 for 3 needing 77 to win; he took 7 wickets for 1 run in 33 balls, and Pakistan won by 71 runs. At the time it was the best Test analysis in Australia and the best by a Pakistani. He took 11 for 125 in the match and also made 35 [1].
@@ -128,8 +157,12 @@ Totals: 16 wickets at 27.19, economy 3.66, best 4 for 44; 65 runs at 9.29; 2 cat
 
 ## Off-field and context
 
-- **Match-fixing allegations.** He backed Majid Khan's 1999 claims of fixing at that year's World Cup [6]. After Bob Woolmer's death in Jamaica in 2007 he said, before the post-mortem, that Woolmer had been murdered, called for Scotland Yard to investigate, and alleged that Pakistan's 2007 World Cup defeat by West Indies was fixed. Wikipedia notes he gave no sources for the claims of threats from bookmakers [1].
 - **Marriage:** he married the film actress Rani in 1985 [1].
+
+## Controversies
+
+- **Hilditch, Perth, March 1979.** Andrew Hilditch, the non-striker, picked up the ball and handed it to him, and Sarfraz appealed successfully for handled the ball. It came after Alan Hurst had run out Sikander Bakht for backing up [7].
+- **Match-fixing allegations.** He backed Majid Khan's 1999 claims of fixing at that year's World Cup [6]. After Bob Woolmer's death in Jamaica in 2007 he said, before the post-mortem, that Woolmer had been murdered, called for Scotland Yard to investigate, and alleged that Pakistan's 2007 World Cup defeat by West Indies was fixed. Wikipedia notes he gave no sources for the claims of threats from bookmakers [1].
 
 ## Sources
 
@@ -139,3 +172,5 @@ Totals: 16 wickets at 27.19, economy 3.66, best 4 for 44; 65 runs at 9.29; 2 cat
 4. The News, "Sarfraz Nawaz urges PCB to focus on developing future fast bowlers" (via search results), and ProPakistani, 11 November 2024. https://thenews.com.pk/print/1249604-sarfraz-nawaz-urges-pcb-to-focus-on-developing-future-fast-bowlers ; https://propakistani.pk/2024/11/11/former-cricketer-calls-on-pcb-to-invest-in-next-generation-of-fast-bowlers/. Accessed 3 December 2026.
 5. The News, "Book on Sarfraz Nawaz launched", 18 March 2026. https://www.thenews.pk/print/1405072-book-on-sarfraz-nawaz-launched. Accessed 3 December 2026.
 6. Wikipedia, "Majid Khan (cricketer)". https://en.wikipedia.org/wiki/Majid_Khan_(cricketer). Accessed 3 December 2026.
+7. Wisden, "Watch: Andrew Hilditch, Sarfraz Nawaz and handled the ball, Australia v Pakistan 1979"; CricketCountry, "Sarfraz Nawaz gets Andrew Hilditch out handling the ball in response to Alan Hurst's Mankading" (via search results). https://www.wisden.com/cricket-news/watch-andrew-hilditch-sarfraz-nawaz-handled-ball-australia-pakistan-1979 ; https://www.cricketcountry.com/articles/sarfraz-nawaz-gets-andrew-hilditch-out-handling-the-ball-in-response-to-alan-hursts-mankading-24609. Accessed 29 December 2026.
+8. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Sarfraz Nawaz", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Sarfraz_Nawaz and https://en.wikipedia.org/wiki/Sarfraz_Nawaz. Measured 2026-12-29.

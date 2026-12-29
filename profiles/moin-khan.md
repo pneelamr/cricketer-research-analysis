@@ -94,6 +94,36 @@ Totals: 44 runs at 14.67; 14 dismissals (11 catches, 3 stumpings) [4].
 | Fitness and durability | 7/10 | 14 years, 288 internationals [2]. |
 | Leadership and tactical input | 6/10 | 2000 Asia Cup title; chief selector and national coach [1][3]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **37** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **61** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [6]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 4,311 views a month, December 2025 to November 2026 | 45% | 45 | 20.1 |
+| Sustained attention | 4,083 views in the median month since July 2015 | 30% | 44 | 13.2 |
+| Global reach | 9 Wikipedia language editions | 25% | 15 | 3.8 |
+| **Total** |  | 100% |  | **37** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Glovework 7, Keeping to spin 7, Keeping to pace 7, Fitness and durability 7 | 35% | 70 | 24.5 |
+| Career weight | 69 Tests, 219 ODIs | 25% | 92 | 23.0 |
+| Honours | winner's squad, 1992 World Cup (10) | 25% | 10 | 2.5 |
+| Leadership and service | Captained Pakistan in 13 Tests and 34 ODIs; chief selector | 15% | 75 | 11.2 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **61** |
+
+- **Not counted against the player:** the 2015 casino visit, on which the PCB took no action.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **1992 World Cup winner**, with the winning runs in the semi-final [1][4].
@@ -104,11 +134,11 @@ Totals: 44 runs at 14.67; 14 dismissals (11 catches, 3 stumpings) [4].
 
 - **Indian Cricket League.** He coached Hyderabad Heroes in 2007 and Lahore Badshahs in 2008 [1].
 - **Academy.** He runs the DHA Sports Club Moin Khan Academy in Karachi [1].
-- **Chief selector, 2013–15.** He replaced Iqbal Qasim in July 2013 and was also named team manager in August 2013; he was removed during the 2015 World Cup (see Off-field) [1].
+- **Chief selector, 2013–15.** He replaced Iqbal Qasim in July 2013 and was also named team manager in August 2013; he was removed during the 2015 World Cup (see Controversies) [1].
 - **National head coach**, appointed in February 2014 to replace Dav Whatmore [1].
 - **Quetta Gladiators.** Head coach from the PSL's first season in 2016 for eight years; team director for PSL 9 in 2024 when Shane Watson took over as coach; named head coach again for PSL 11 in March 2026 [1][5].
 
-## Off-field and context
+## Controversies
 
 - **Arrest, 2007.** In January 2007 he was freed on bail after a short detention following his wife's complaint to a police helpline that she had been beaten [1].
 - **Casino visit, 2015.** As chief selector he was investigated for visiting a casino before Pakistan's heavy defeat by West Indies at the 2015 World Cup. He apologised, saying he went there for dinner; the PCB accepted his explanation and took no action [1].
@@ -120,3 +150,4 @@ Totals: 44 runs at 14.67; 14 dismissals (11 catches, 3 stumpings) [4].
 3. Wikipedia, "List of Pakistan national cricket captains". https://en.wikipedia.org/wiki/List_of_Pakistan_national_cricket_captains. Accessed 3 December 2026.
 4. Cricinfo archive scorecards of Pakistan's 1992 World Cup matches, for example the semi-final, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC92/NZ_PAK_WC92_ODI-SEMI1_21MAR1992.html , and the final, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC92/PAK_ENG_WC92_ODI-FINAL_25MAR1992.html ; tournament averages, https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC92/AVS/WC92_AVS_PAK.html. Accessed 3 December 2026.
 5. ESPNcricinfo, "PSL 2024: Shane Watson to take over as Quetta Gladiators head coach"; ProPakistani, "Quetta Gladiators announce new coaching staff ahead of PSL 11", 18 March 2026 (via search results). https://www.espncricinfo.com/story/psl-2024-shane-watson-to-take-over-as-quetta-gladiators-head-coach-1411736 ; https://propakistani.pk/2026/03/18/quetta-gladiators-announce-new-coaching-staff-ahead-of-psl-11/amp/. Accessed 3 December 2026.
+6. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Moin Khan", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Moin_Khan and https://en.wikipedia.org/wiki/Moin_Khan. Measured 2026-12-29.

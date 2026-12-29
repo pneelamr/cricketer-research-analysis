@@ -117,6 +117,35 @@ Totals: 24 wickets at 21.08, economy 3.73, best 5 for 44; 118 runs for twice out
 | Big-match impact | 9/10 | 30 wickets in a three-Test series; three World Cup match awards [1][3]. |
 | Batting and fielding contribution | 5/10 | Three Test fifties; 16* to win the 1987 Lahore match [2][3]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **38** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **76** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [8]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 4,284 views a month, December 2025 to November 2026 | 45% | 45 | 20.1 |
+| Sustained attention | 4,802 views in the median month since July 2015 | 30% | 46 | 13.8 |
+| Global reach | 9 Wikipedia language editions | 25% | 15 | 3.8 |
+| **Total** |  | 100% |  | **38** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Variation and skill range 9, Big-match impact 9, Wicket-taking threat 8, Versatility across formats and conditions 8 | 35% | 85 | 29.7 |
+| Career weight | 67 Tests, 104 ODIs | 25% | 86 | 21.4 |
+| Honours | ICC Hall of Fame (50); PCB Hall of Fame (10); Sitara-i-Imtiaz (10) | 25% | 70 | 17.5 |
+| Leadership and service | Captained Pakistan in 5 ODIs; chief selector 2008-09 | 15% | 50 | 7.5 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **76** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **9 for 56 v England, Lahore, 1987**, Pakistan's best Test innings figures and the best by any bowler against England, according to Wikipedia [1].
@@ -132,8 +161,13 @@ Totals: 24 wickets at 21.08, economy 3.73, best 5 for 44; 118 runs for twice out
 
 ## Off-field and context
 
-- **Ball-tampering remarks, 2004.** On a PTV show he said Pakistani fast bowlers had always "made up" the ball. PTV cancelled his contract, saying the remark damaged national pride [1].
 - **Tributes on his death.** Imran Khan called him "a genius, one of the greatest leg spinners of all time"; the PCB's chairman called him a "maestro with the ball" [1].
+
+## Controversies
+
+- **Sent home from New Zealand, February 1985.** He was dismissed from the tour; a report at the time linked it to a shoving match on the field at the Basin Reserve the week before [6].
+- **Bridgetown, 1988.** During the Barbados Test he went to the boundary and punched a spectator who had been heckling him. The spectator accepted an out-of-court settlement of US$1,000, and Qadir left without facing charges [7].
+- **Ball-tampering remarks, 2004.** On a PTV show he said Pakistani fast bowlers had always "made up" the ball. PTV cancelled his contract, saying the remark damaged national pride [1].
 
 ## Sources
 
@@ -142,3 +176,6 @@ Totals: 24 wickets at 21.08, economy 3.73, best 5 for 44; 118 runs for twice out
 3. Cricinfo archive scorecards of Pakistan's 1983 and 1987 World Cup matches, for example Pakistan v Sri Lanka, 1983, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_SL_WC83_ODI15_16JUN1983.html , and West Indies v Pakistan, Lahore 1987, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC87/GROUP-B/WI_PAK_WC87_ODI9_16OCT1987.html ; tournament averages, https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC87/AVS/WC87_AVS_PAK.html. Accessed 3 December 2026.
 4. ESPNcricinfo, "The gracious Mr Walsh"; Sportskeeda, "The incredible last over in the West Indies vs Pakistan face-off at the 1987 World Cup" (via search results). https://www.espncricinfo.com/wctimeline/content/story/500463.html ; https://www.sportskeeda.com/cricket/incredible-last-over-west-indies-vs-pakistan-face-off-world-cup-1987 ; Cricket Country, "World Cup countdown 1987: An act of sportsmanship that ultimately cost West Indies", https://www.cricketcountry.com/news/world-cup-countdown-1987-an-act-of-sportsmanship-that-ultimately-cost-west-indies-813975/. Accessed 3 December 2026.
 5. Pakistan Cricket Board, "PCB announces Hall of Fame inductions for 2024", listing earlier inductees (via search results). https://www.pcb.com.pk/press-release-detail/pcb-announces-hall-of-fame-inductions-for-2024-.html. Accessed 3 December 2026.
+6. The Press (Papers Past), "Qadir banished", 7 February 1985 (via search results). https://paperspast.natlib.govt.nz/newspapers/CHP19850207.2.190. Accessed 29 December 2026.
+7. Cricinfo, "Fight night"; "The Bridgetown scrap" (via search results). https://www.espncricinfo.com/story/_/id/22291571 ; https://www.espncricinfo.com/story/the-bridgetown-scrap-209997. Accessed 29 December 2026.
+8. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Abdul Qadir (cricketer)", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Abdul_Qadir_(cricketer) and https://en.wikipedia.org/wiki/Abdul_Qadir_(cricketer). Measured 2026-12-29.

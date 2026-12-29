@@ -131,7 +131,7 @@ Notes on the tables:
   - Kohli put it this way: "I had to change my mindset, not my game so much, take on bowlers and get extra runs" [18].
 - **Temperament.**
   - Booth describes a "simmering rage" at the crease and asks whether it is "passion or brattishness?". He also notes that Kohli appears to relish pressure [30].
-  - The same intensity has led to two sanctions: the IPL fine in 2023 and the ICC fine for the Sam Konstas incident in 2024 (see Off-field and context) [23][38].
+  - The same intensity has led to two sanctions: the IPL fine in 2023 and the ICC fine for the Sam Konstas incident in 2024 (see Controversies) [23][38].
 - **Fielding.** He has 347 international catches, among them 121 in Tests and 54 in T20Is [1].
 
 ## Overall parameters
@@ -159,6 +159,35 @@ Notes on the tables:
 | T20 scoring tempo | 7/10 | Career strike rates of 137.04 in T20Is and 134.80 in the IPL [2]. In 2026 he raised it to about 166 [17][19], but his spin strike rate is still about 127 [19]. |
 | Fielding | 8/10 | 347 international catches, including 121 in Tests [1]. |
 | Leadership | 8/10 | 40 Test wins in 68, an India record, and the first series win in Australia [31][32]. He won no ICC title as captain, lost the 2017 Champions Trophy final [39] and had a losing record as RCB captain [33]. |
+
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **96** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **95** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [45]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 270,285 views a month, December 2025 to November 2026 | 45% | 93 | 41.8 |
+| Sustained attention | 405,430 views in the median month since July 2015 | 30% | 98 | 29.3 |
+| Global reach | 59 Wikipedia language editions | 25% | 98 | 24.6 |
+| **Total** |  | 100% |  | **96** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Big-match impact 10, Consistency 9, Versatility across formats and conditions 9, Longevity and durability 9 | 35% | 92 | 32.4 |
+| Career weight | 123 Tests, 321 ODIs, 125 T20Is | 25% | 100 | 25.0 |
+| Honours | ICC annual or decade award x10 (110); Wisden Leading Cricketer in the World x3 (75); Wisden Cricketer of the Year (20); player of the tournament at a world event x3 (45); Padma Shri (10); Khel Ratna (10); Arjuna Award (5); winner's squad, 2011 World Cup, 2024 T20 World Cup, 2025 Champions Trophy (20); 295 in all, capped at 100 | 25% | 100 | 25.0 |
+| Leadership and service | Captained India in 68 Tests, 95 ODIs and 50 T20Is | 15% | 100 | 15.0 |
+| Conduct | IPL fine (2023) and ICC fine (2024) (-2) | deduction | - | -2 |
+| **Total** |  | 100% |  | **95** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
 
 ## Records and milestones
 
@@ -226,15 +255,19 @@ Status checked 26 November 2026.
 
 ## Off-field and context
 
+- **Family:** married to the actor Anushka Sharma since 2017 [1].
+
+## Controversies
+
 - **Anil Kumble's resignation, 2017.**
   - Kumble resigned as India coach on 20 June 2017, two days after the Champions Trophy final defeat. He said the BCCI had told him Kohli had "reservations" about his style, and that the partnership was "untenable" [39].
   - Kohli replied that "what happens in the dressing room is sacred and private" [39].
+- **Captaincy dispute with the BCCI, December 2021.** He contradicted the board president, Sourav Ganguly, saying no one had asked him to stay on as T20I captain, and that he learned of his removal as ODI captain about 90 minutes before the announcement [44].
 - **IPL sanction, 2023.** After a confrontation with Lucknow's mentor Gautam Gambhir and bowler Naveen-ul-Haq on 1 May 2023, Kohli and Gambhir each admitted a Level 2 offence and were fined 100% of their match fees [38].
 - **ICC sanction, 2024.** For shoulder contact with the teenage opener Sam Konstas in the Boxing Day Test at Melbourne, he was fined 20% of his match fee and given one demerit point, a Level 1 offence [23].
 - **Bengaluru stampede, 2025.**
   - On 4 June 2025, during RCB's title celebrations, a crowd crush outside the Chinnaswamy Stadium killed 11 people [40].
   - Kohli said he was "absolutely gutted". He later wrote that "nothing in life really prepares you for a heartbreak like June 4th". Part of his later statement was criticised by fans for its tone [40].
-- **Family:** married to the actor Anushka Sharma since 2017 [1].
 
 ## Sources
 
@@ -283,3 +316,5 @@ Accessed 26 November 2026. "(snippet)" means the figures were read from search-r
 41. Outlook India, "When will India play their next ODI match? Men in Blue's 50-over schedule ahead of ICC World Cup 2027" (snippet). https://www.outlookindia.com/sports/cricket/india-next-odi-match-full-schedule-before-icc-world-cup
 42. Royal Challengers Bengaluru, "Virat Kohli extends purple patch into domestic cricket with 131" (snippet). https://royalchallengers.com/rcb-cricket-news/news/virat-kohli-extends-purple-patch-into-domestic-cricket-with-131-as-delhi
 43. NewKerala, "Virat Kohli makes history, becomes first-ever batter with 50-plus ODI average in all SENA countries", 7 November 2026 (snippet). https://www.newkerala.com/news/a/virat-kohli-makes-history-becomes-first-ever-batter-50-plus-167.htm
+44. Deccan Herald, "Trouble in paradise? What is the controversy around India's ODI captain swap", December 2021; The Quint (via search results). https://www.deccanherald.com/sports/cricket/trouble-in-paradise-what-is-the-controversy-around-indias-odi-captain-swap-1061437.html ; https://www.thequint.com/amp/story/sports/cricket/virat-kohli-refutes-sourav-gangulys-claims-says-there-was-no-prior-communication-about-captaincy. Accessed 29 December 2026.
+45. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Virat Kohli", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Virat_Kohli and https://en.wikipedia.org/wiki/Virat_Kohli. Measured 2026-12-29.

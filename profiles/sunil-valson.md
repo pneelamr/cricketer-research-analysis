@@ -75,6 +75,35 @@ Ratings for a player with no international record rest on first-class figures an
 | Durability and workload | 5/10 | 75 first-class matches over 11 seasons [1][2]. |
 | International standing | 1/10 | Never capped, though picked for a World Cup squad [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **33** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **24** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [9]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 3,469 views a month, December 2025 to November 2026 | 45% | 42 | 19.0 |
+| Sustained attention | 1,865 views in the median month since July 2015 | 30% | 35 | 10.5 |
+| Global reach | 8 Wikipedia language editions | 25% | 13 | 3.3 |
+| **Total** |  | 100% |  | **33** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Pace 7, Wicket-taking threat 6, Control and economy 6, Durability and workload 5 | 35% | 60 | 21.0 |
+| Career weight | No international matches | 25% | 1 | 0.2 |
+| Honours | winner's squad, 1983 World Cup (10) | 25% | 10 | 2.5 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **24** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **1983 World Cup winner** as a squad member [1].
@@ -86,6 +115,10 @@ Ratings for a player with no international record rest on first-class figures an
 - **Delhi IPL franchise.** He was appointed team manager of the Delhi franchise in 2016, when it was still called Delhi Daredevils; it became Delhi Capitals in 2019 [1][3]. Sportskeeda describes him as an associate vice-president of GMR Sports, the franchise's owner [4]. His current title could not be confirmed.
 - **Film:** R Badree played him in the 2021 film *83* [1].
 
+## Controversies
+
+No notable controversy, sanction or disciplinary case was found, either in the sources used for this dossier or in a web search on 29 December 2026.
+
 ## Sources
 
 1. Wikipedia, "Sunil Valson" (infobox source: CricketArchive, 20 January 2022). https://en.wikipedia.org/wiki/Sunil_Valson. Accessed 27 November 2026.
@@ -96,3 +129,4 @@ Ratings for a player with no international record rest on first-class figures an
 6. Cricinfo archive, "1983 World Cup: India averages" (https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC83/AVS/WC83_AVS_IND.html), and Wikipedia, "1983 Cricket World Cup squads" (https://en.wikipedia.org/wiki/1983_Cricket_World_Cup_squads). Accessed 27 November 2026.
 7. Republic World, "1983 World Cup winner Sunil Valson reveals why he could not get to play a single game in the tournament", 21 March 2024 (via search results). https://republicworld.com/amp/sports/cricket/1983-world-cup-winner-sunil-valson-reveals-why-he-could-not-get-to-play-a-single-game-in-the-tournament. Accessed 27 November 2026.
 8. ESPNcricinfo, Sunil Valson profile (via search results). https://www.espncricinfo.com/cricketers/sunil-valson-35650. Accessed 27 November 2026.
+9. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Sunil Valson", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Sunil_Valson and https://en.wikipedia.org/wiki/Sunil_Valson. Measured 2026-12-29.

@@ -90,6 +90,35 @@ Totals: 4 runs, not out; 1 wicket for 32 [4].
 | Fielding | 5/10 | 21 catches in 54 ODIs [2]. |
 | Durability | 4/10 | Intermittent selection from 1984 to 1995 [2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **16** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **36** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [5]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 367 views a month, December 2025 to November 2026 | 45% | 16 | 7.3 |
+| Sustained attention | 433 views in the median month since July 2015 | 30% | 18 | 5.4 |
+| Global reach | 8 Wikipedia language editions | 25% | 13 | 3.3 |
+| **Total** |  | 100% |  | **16** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Match impact and balance 5, Fielding 5, Batting 4, Bowling 4 | 35% | 45 | 15.7 |
+| Career weight | 6 Tests, 54 ODIs | 25% | 66 | 16.4 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | Batting consultant and assistant coach in domestic cricket | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **36** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Player of the Match on ODI debut**, v India, Quetta, 1984 [1].
@@ -100,9 +129,14 @@ Totals: 4 runs, not out; 1 wicket for 32 [4].
 - **Coach.** He coached Lahore Eagles in 2010, was batting consultant to the Pakistan women's team in 2016, applied to become Pakistan's head coach that year, and was assistant coach of Northern in 2019 [1].
 - **Playing on.** He captained Lahore City Cricket Association Blues in 2002, played for a Pakistan seniors team against touring Indians in 2006, and played briefly for Porthill Park in the North Staffordshire and South Cheshire League [1].
 
+## Controversies
+
+No notable controversy, sanction or disciplinary case was found, either in the sources used for this dossier or in a web search on 29 December 2026.
+
 ## Sources
 
 1. Wikipedia, "Manzoor Elahi". https://en.wikipedia.org/wiki/Manzoor_Elahi. Accessed 3 December 2026.
 2. cricketweb.net StatsSpider, Manzoor Elahi. https://www.cricketweb.net/statsspider/player/636530.php. Accessed 3 December 2026.
 3. CricketArchive, "Teams Manzoor Elahi played for" (via search results). https://cricketarchive.com/Archive/Players/1/1763/all_teams.html. Accessed 3 December 2026.
 4. Cricinfo archive scorecard, Pakistan v Sri Lanka, Faisalabad, 1987 World Cup. https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC87/GROUP-B/PAK_SL_WC87_ODI17_25OCT1987.html. Accessed 3 December 2026.
+5. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Manzoor Elahi", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Manzoor_Elahi and https://en.wikipedia.org/wiki/Manzoor_Elahi. Measured 2026-12-29.

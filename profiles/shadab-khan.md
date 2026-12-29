@@ -127,6 +127,35 @@ Across both: 11 wickets at 50.64 (economy 5.80) and 164 runs at 20.50 in 13 matc
 | Durability | 5/10 | A virus in 2019; shoulder surgery in 2025 [1][4]. |
 | Leadership | 6/10 | Vice-captain at ICC events; Islamabad United captain [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **44** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **50** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [7]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 11,195 views a month, December 2025 to November 2026 | 45% | 56 | 25.1 |
+| Sustained attention | 5,904 views in the median month since July 2015 | 30% | 48 | 14.5 |
+| Global reach | 10 Wikipedia language editions | 25% | 17 | 4.2 |
+| **Total** |  | 100% |  | **44** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Fielding 8, Bowling 7, Match impact and balance 7, Batting 5 | 35% | 68 | 23.6 |
+| Career weight | 6 Tests, 74 ODIs, 126 T20Is | 25% | 78 | 19.6 |
+| Honours | winner's squad, 2017 Champions Trophy (10) | 25% | 10 | 2.5 |
+| Leadership and service | Stood in as T20I captain; vice-captain at three ICC tournaments | 15% | 50 | 7.5 |
+| Conduct | ICC, PSL and domestic fines, 2018-2026 (-3) | deduction | - | -3 |
+| **Total** |  | 100% |  | **50** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **First Pakistan man to take 100 T20I wickets**, March 2023 [1].
@@ -145,7 +174,11 @@ Across both: 11 wickets at 50.64 (economy 5.80) and 164 runs at 20.50 in 13 matc
 
 - **Islamabad United captaincy:** Wikipedia's text dates his appointment to December 2021, but one of its references is headed "Shadab Khan Appointed Islamabad United Captain" and dated 26 January 2020 [1].
 - **Health:** he tested positive for COVID-19 in June 2020 [1].
-- No sanctions are recorded in the sources consulted.
+
+## Controversies
+
+- **ICC fine, April 2018.** Fined 20% of his match fee and given a demerit point for his send-off of Chadwick Walton of West Indies [5].
+- **Domestic and franchise fines.** He was fined 10% of his match fee for protesting at a wide call in the 2023 PSL, 10% in December 2024 for practising on the pitch square during a domestic T20 event, and 5% for dissent in the Abu Dhabi T10 in November 2026 [6].
 
 ## Sources
 
@@ -153,3 +186,6 @@ Across both: 11 wickets at 50.64 (economy 5.80) and 164 runs at 20.50 in 13 matc
 2. ICC, "Shadab the hero as Pakistan break 51-year record in run chase", October 2026; Al Jazeera, "Shadab Khan's record-breaking innings gives Pakistan ODI win over England", 26 October 2026; Flashscore (via search results). https://www.icc-cricket.com/news/shadab-the-hero-as-pakistan-break-51-year-record-in-run-chase ; https://www.aljazeera.com/sports/2026/10/26/shadab-khans-record-breaking-innings-gives-pakistan-odi-win-over-england ; https://www.flashscore.com/news/shadab-khan-engineers-epic-century-at-number-eight-to-break-english-hearts/UVv3JULk/. Accessed 25 December 2026.
 3. ESPN scorecards of Pakistan's World Cup matches: 2019, https://www.espn.com/cricket/series/8039/scorecard/1144484/utils , /1144488/utils , /1144504/utils , /1144512/utils , /1144515/utils , /1144518/utils , /1144525/utils ; 2023, /1384393/utils , /1384399/utils , /1384403/utils , /1384413/utils , /1384417/utils , /1384435/utils. Accessed 25 December 2026.
 4. Geo Super, "All-rounder Shadab Khan undergoes successful shoulder surgery", July 2025; cricket.com.au, "Sydney Thunder allrounder earns Pakistan recall for T20Is", December 2025 (via search results). https://www.geosuper.tv/latest/46096-veteran-all-rounder-shadab-khan-undergoes-successful-shoulder-surgery ; https://www.cricket.com.au/news/4425314/sydney-thunder-allrounder-earns-pakistan-recall-for-t20is-shadab-khan-t20-twenty20-sri-lanka-big-bash-league-bbl-bbl15. Accessed 25 December 2026.
+5. Business Standard (ANI), "Shadab Khan penalised for breaching ICC Code of Conduct", 3 April 2018 (via search results). https://www.business-standard.com/article/news-ani/shadab-khan-penalised-for-breaching-icc-code-of-conduct-118040300553_1.html. Accessed 29 December 2026.
+6. Geo News, "PSL 2023: Shadab Khan, Fazalhaq Farooqi, Tim David, Shan Masood fined by PCB"; PCB, "Shadab fined for code of conduct breach in Bahria Town Champions T20 Cup"; Gulf News, "Pakistan's Shadab Khan fined after umpire incident in Abu Dhabi T10" (via search results). https://www.geo.tv/latest/475466-psl-2023-shadab-khan-fazalhaq-farooqi-time-david-shan-masood-fined-by-pcb ; https://www.pcb.com.pk/press-release-detail/shadab-fined-for-code-of-conduct-breach-in-bahria-town-champions-t20-cup.html ; https://gulfnews.com/sport/pakistans-shadab-khan-fined-after-umpire-incident-in-abu-dhabi-t10-1.500748629. Accessed 29 December 2026.
+7. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Shadab Khan", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Shadab_Khan and https://en.wikipedia.org/wiki/Shadab_Khan. Measured 2026-12-29.

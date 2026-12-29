@@ -158,6 +158,36 @@ Notes on the tables:
 | Durability | 7/10 | Seventeen years as an international; knee injury in 2022 and an elbow problem in 2026 |
 | Leadership | 4/10 | Gave up the Chennai captaincy after eight matches in 2022 |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **63** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **65** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [16]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 38,250 views a month, December 2025 to November 2026 | 45% | 70 | 31.6 |
+| Sustained attention | 46,117 views in the median month since July 2015 | 30% | 72 | 21.7 |
+| Global reach | 24 Wikipedia language editions | 25% | 40 | 10.0 |
+| **Total** |  | 100% |  | **63** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Fielding 10, Bowling 9, Match impact and balance 9, Batting 7 | 35% | 88 | 30.6 |
+| Career weight | 89 Tests, 210 ODIs, 74 T20Is | 25% | 95 | 23.7 |
+| Honours | Wisden Cricketer of the Year (20); Arjuna Award (5); winner's squad, 2013 Champions Trophy, 2024 T20 World Cup, 2025 Champions Trophy (20) | 25% | 45 | 11.2 |
+| Leadership and service | IPL captain | 15% | 25 | 3.8 |
+| Conduct | One-Test suspension for accumulated demerit points, 2017 (-3); ICC fine, 2023 (-1) | deduction | - | -4 |
+| **Total** |  | 100% |  | **65** |
+
+- **Not counted against the player:** the 2010 IPL ban, which was over contract rules, and the 2014 Trent Bridge fine, which India appealed.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **4,000 Test runs and 350 Test wickets** [4][5]:
@@ -180,6 +210,7 @@ Notes on the tables:
   - T20 World Cup 2024
   - IPL 2008 with Rajasthan Royals, and with Chennai Super Kings, including 2023
 - **Arjuna Award:** 2019 [1].
+- **Wisden Cricketer of the Year**, 2026 edition [17].
 
 ## Recent form and current context
 
@@ -201,14 +232,20 @@ Notes on the tables:
 
 ## Off-field and context
 
-- **IPL 2010 ban** for contract irregularities [1].
 - **The 2022 Chennai captaincy.** He was appointed on 24 March 2022 as MS Dhoni's successor, and handed back the job on 30 April [1].
-- **Public perception.** The "Sir Jadeja" jokes after 2009 were later embraced by Dhoni and teammates, and Jadeja said he took them as a joke [1].
-  - Sanjay Manjrekar's 2019 "bits and pieces" remark drew a public apology [1].
-  - His sword-twirling celebration has drawn criticism for a caste reference [1].
 - **Personal** [1]:
   - He married Rivaba Solanki on 17 April 2016. Their daughter was born in June 2017.
   - Rivaba is a BJP member of the Gujarat Legislative Assembly. Jadeja's father and sister are members of the Indian National Congress.
+
+## Controversies
+
+- **IPL 2010 ban** for contract irregularities [1].
+- **Trent Bridge, 2014.** After a confrontation with James Anderson he was found guilty of a Level 1 offence and fined 50% of his match fee; India appealed [13].
+- **Suspension, August 2017.** An offence in the Colombo Test took him to six demerit points in 24 months, including three for running on the pitch at Indore in 2016, and he missed the Pallekele Test [14].
+- **Public perception.** The "Sir Jadeja" jokes after 2009 were later embraced by Dhoni and teammates, and Jadeja said he took them as a joke [1].
+  - Sanjay Manjrekar's 2019 "bits and pieces" remark drew a public apology [1].
+  - His sword-twirling celebration has drawn criticism for a caste reference [1].
+- **Nagpur, February 2023.** He was fined 25% of his match fee for conduct contrary to the spirit of the game in the first Test against Australia, which he accepted [15].
 
 ## Sources
 
@@ -226,3 +263,8 @@ All accessed 26 November 2026. "Snippet" means the page refused automated access
 10. Tribune India, "'He is just rested for this Test': Agarkar clears air on Jadeja's omission for Afghanistan series"; The Star (Reuters), "India rest Bumrah and Jadeja for one-off Afghanistan Test", 19 May 2026; Khel Now, "Why Ravindra Jadeja miss IND vs AFG" (snippets). https://www.tribuneindia.com/news/sports/he-is-just-rested-for-this-test-agarkar-clears-air-on-jadejas-omission-for-afghanistan-series/ and https://www.thestar.com.my/sport/cricket/2026/05/19/cricket-india-rest-bumrah-and-jadeja-for-one-off-afghanistan-test and https://khelnow.com/cricket/why-ravindra-jadeja-miss-ind-vs-afg-202605
 11. Khel Now, "Why Ravindra Jadeja miss IND vs NZ Test", 19 November 2026. https://khelnow.com/cricket/why-ravindra-jadeja-miss-ind-vs-nz-test-202611
 12. CricTracker, "IND vs WI 2026: India vs West Indies highlights and review, 2nd ODI", 30 September 2026; Khel Now, "IND vs WI: most runs and wickets after 2nd ODI" (snippets). https://www.crictracker.com/cricket-news/ind-vs-wi-2026-india-vs-west-indies-highlights-review-2nd-odi-0702/ and https://khelnow.com/cricket/ind-vs-wi-most-runs-wickets-2nd-odi-202609
+13. ICC, "Jadeja fined for breaching ICC Code of Conduct"; "ICC statement on Ravindra Jadeja's appeal", July 2014 (via search results). https://www.icc-cricket.com/news/jadeja-fined-for-breaching-icc-code-of-conduct ; https://www.icc-cricket.com/news/icc-statement-on-ravindra-jadejas-appeal. Accessed 29 December 2026.
+14. ICC, "Ravindra Jadeja suspended for Pallekele Test", August 2017; "Ravindra Jadeja fined and also receives three demerit points", October 2016 (via search results). https://www.icc-cricket.com/news/ravindra-jadeja-suspended-for-pallekele-test ; https://www.icc-cricket.com/news/ravindra-jadeja-fined-and-also-receives-three-demerit-points. Accessed 29 December 2026.
+15. ICC, "Jadeja found guilty of Level 1 breach of ICC Code of Conduct", February 2023 (via search results). https://www.icc-cricket.com/news/jadeja-found-guilty-of-level-1-breach-of-icc-code-of-conduct. Accessed 29 December 2026.
+16. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Ravindra Jadeja", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Ravindra_Jadeja and https://en.wikipedia.org/wiki/Ravindra_Jadeja. Measured 2026-12-29.
+17. Wisden, "Wisden awards 2026" (via search results). https://wisden.com/cricket-news/wisden-award-winners-2026-full-list-indians-take-seven-of-nine-main-prizes-including-four-of-five-cricketers-of-the-year. Accessed 29 December 2026.

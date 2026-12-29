@@ -44,7 +44,7 @@ Notes on the table:
 - **Keeping lapses, 2006–2008.** Dropped catches in England in 2006 and South Africa in 2007; he lost his place to Sarfaraz Ahmed for the 2008 Asia Cup [1].
 - **2007 World Cup.** 42 runs and five dismissals in three matches (see below) [3].
 - **2009 World Twenty20 winner.** Against the Netherlands he made four stumpings in a match, which Wikipedia calls a world record [1].
-- **Sydney, January 2010.** He dropped four catches in the second Test, three off Michael Hussey, who made 134* to win the match; he and Rana Naved-ul-Hasan were questioned by the PCB (see Off-field) [1].
+- **Sydney, January 2010.** He dropped four catches in the second Test, three off Michael Hussey, who made 134* to win the match; he and Rana Naved-ul-Hasan were questioned by the PCB (see Controversies) [1].
 - **2011 World Cup.** First-choice keeper in all eight matches, with 12 dismissals and 47* in the ten-wicket quarter-final win (see below) [3].
 - **Recalls, 2012–2017.** Brief returns in 2012–13 and in the West Indies in 2017, his last internationals [1].
 - **Domestic and PSL run-making, 2016–2022.** 1,035 runs in the 2016–17 Quaid-e-Azam Trophy, the most that season, and the PSL's leading run-scorer as Peshawar Zalmi won in 2017 [1].
@@ -112,6 +112,36 @@ Across both tournaments: 249 runs at 27.67 and 17 dismissals (11 catches, 6 stum
 | Fitness and durability | 6/10 | 268 internationals over 15 years; domestic cricket to 2022 [1]. |
 | Leadership and tactical input | 4/10 | Briefly Test vice-captain in 2010, a role withdrawn [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **42** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **46** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [6]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 6,067 views a month, December 2025 to November 2026 | 45% | 49 | 21.9 |
+| Sustained attention | 7,317 views in the median month since July 2015 | 30% | 51 | 15.3 |
+| Global reach | 12 Wikipedia language editions | 25% | 20 | 5.0 |
+| **Total** |  | 100% |  | **42** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Keeping to spin 7, Batting 6, Fitness and durability 6, Glovework 5 | 35% | 60 | 21.0 |
+| Career weight | 53 Tests, 157 ODIs, 58 T20Is | 25% | 89 | 22.2 |
+| Honours | winner's squad, 2009 World Twenty20 (10) | 25% | 10 | 2.5 |
+| Leadership and service | Test vice-captain, 2010; head of junior selection | 15% | 25 | 3.8 |
+| Conduct | Publicly apologised for a joke about Sikhs, 2024 (-3) | deduction | - | -3 |
+| **Total** |  | 100% |  | **46** |
+
+- **Not counted against the player:** match-fixing suspicions over the 2010 Sydney Test, after which the ICC cleared him for selection.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **454 international dismissals** (369 catches, 85 stumpings) [1].
@@ -126,10 +156,11 @@ Across both tournaments: 249 runs at 27.67 and 17 dismissals (11 catches, 6 stum
 - **Selector, 2023.** Head of the PCB's junior selection committee and a member of the senior panel under Haroon Rasheed from February 2023; he withdrew from both on 10 February 2023 because of a television contract for the PSL [1].
 - **Peshawar Zalmi** batting mentor from February 2023 [1].
 
-## Off-field and context
+## Controversies
 
 - **Sydney Test, 2010.** After his four drops, he and Rana Naved-ul-Hasan were questioned by the PCB over match-fixing allegations and dropped for the T20Is against England; the board did not confirm the allegations [1].
 - **2010 vice-captaincy.** Named Test vice-captain on 17 July 2010 and removed after the spot-fixing allegations against other players that summer. In September 2010 the ICC said he was under investigation over the Sydney Test; it later cleared him for selection [1].
+- **Remark about Sikhs, June 2024.** During the India–Pakistan T20 World Cup match he made a joke on ARY News about Arshdeep Singh's religion. Harbhajan Singh condemned it, and Akmal publicly apologised to him and to the Sikh community [5].
 
 ## Sources
 
@@ -137,3 +168,5 @@ Across both tournaments: 249 runs at 27.67 and 17 dismissals (11 catches, 6 stum
 2. cricketweb.net StatsSpider, Kamran Akmal (records to 2015). https://www.cricketweb.net/statsspider/player/199823.php. Accessed 25 December 2026.
 3. cricketweb.net StatsSpider scorecards of Pakistan's World Cup matches: 2007, https://www.cricketweb.net/statsspider/oneday/2531.php , /2539.php , /2547.php ; 2011, /3105.php , /3109.php , /3115.php , /3123.php , /3132.php , /3139.php , /3142.php , /3147.php. Accessed 25 December 2026.
 4. ESPNcricinfo, "The Akmal factor and benign Mohali" and photo, India v Pakistan, 1st Test, Mohali, 12 March 2005; CricketArchive, "Ton-up Akmal masterminds Pakistan escape in first India Test" (via search results). https://www.espncricinfo.com/story/the-akmal-factor-and-benign-mohali-146080 ; https://cricketarchive.com/Archive/Articles/2/2589.html. Accessed 25 December 2026.
+5. Dawn Images, "Kamran Akmal apologises for racist 'joke' about Arshdeep Singh after Harbhajan Singh calls him out", June 2024 (via search results). https://images.dawn.com/news/1192512. Accessed 29 December 2026.
+6. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Kamran Akmal", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Kamran_Akmal and https://en.wikipedia.org/wiki/Kamran_Akmal. Measured 2026-12-29.

@@ -99,6 +99,35 @@ Total: 89 + 18 + 3 + 9 + 9 + 40 + 61 + 11 = 240 runs [4][5].
 | Scoring range | 5/10 | ODI strike rate 63.02 and no ODI hundred [2]. |
 | Longevity | 4/10 | 37 Tests between 1979 and 1983 [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **40** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **51** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [11]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 5,195 views a month, December 2025 to November 2026 | 45% | 47 | 21.1 |
+| Sustained attention | 4,270 views in the median month since July 2015 | 30% | 45 | 13.4 |
+| Global reach | 12 Wikipedia language editions | 25% | 20 | 5.0 |
+| **Total** |  | 100% |  | **40** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Big-match impact 9, Temperament under pressure 8, Technique and defence 7, Consistency 6 | 35% | 75 | 26.2 |
+| Career weight | 37 Tests, 42 ODIs | 25% | 74 | 18.6 |
+| Honours | winner's squad, 1983 World Cup (10) | 25% | 10 | 2.5 |
+| Leadership and service | National selector in two spells | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **51** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Player of the Match, India v West Indies, 1983 World Cup**, the first defeat West Indies suffered in a World Cup [5].
@@ -116,9 +145,12 @@ Total: 89 + 18 + 3 + 9 + 9 + 40 + 61 + 11 = 240 runs [4][5].
 
 ## Off-field and context
 
-- **Dispute with Greg Chappell.** He accused Chappell of being vindictive, questioning his integrity and interfering in selection [10].
 - **Death, 2021.** Tributes came from the BCCI, Sachin Tendulkar, Virender Sehwag and others [8].
 - **Family:** he was the uncle of Chetan Sharma, the India fast bowler and later chief selector [1].
+
+## Controversies
+
+- **Dispute with Greg Chappell.** He accused Chappell of being vindictive, questioning his integrity and interfering in selection [10].
 
 ## Sources
 
@@ -132,3 +164,4 @@ Total: 89 + 18 + 3 + 9 + 9 + 40 + 61 + 11 = 240 runs [4][5].
 8. Sportskeeda, "'Heartbreaking': Indian cricket fraternity pays tribute to 1983 World Cup hero Yashpal Sharma", July 2021. https://sportskeeda.com/cricket/heartbreaking-indian-cricket-fraternity-pays-tribute-1983-world-cup-hero-yashpal-sharma ; Gulf Today, 14 July 2021 (via PressReader): https://www.pressreader.com/bahrain/gulf-today/20210714/281921661052396. Accessed 27 November 2026.
 9. ESPNcricinfo, "1983 World Cup winner Yashpal Sharma dies aged 66", 13 July 2021 (via search results), https://www.espncricinfo.com/story/india-s-yashpal-sharma-dies-aged-66-1269479 ; Al Jazeera, 13 July 2021, https://www.aljazeera.com/news/2021/7/13/yashpal-sharma-hero-of-indias-maiden-world-cup-win-dead-at-66. Accessed 27 November 2026.
 10. ESPNcricinfo, "Sharma claims Chappell is vindictive" (https://www.espncricinfo.com/story/sharma-claims-chappell-is-vindictive-228524) and "Meet the selectors" (https://www.espncricinfo.com/story/meet-the-selectors-371456); Two Circles, "Srikkanth is chief selector, Yashpal back in panel" (https://twocircles.net/?p=107051); all via search results. Accessed 27 November 2026.
+11. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Yashpal Sharma (cricketer)", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Yashpal_Sharma_(cricketer) and https://en.wikipedia.org/wiki/Yashpal_Sharma_(cricketer). Measured 2026-12-29.

@@ -103,6 +103,35 @@ Total wickets: 15 + 8 = 23 [5]. He batted six times for 37 runs [5].
 | Batting and fielding contribution | 5/10 | One Test hundred; 145 international catches [1][2]. |
 | Leadership | 6/10 | 14 Tests as captain, 3 won [4]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **57** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **91** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [11]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 17,690 views a month, December 2025 to November 2026 | 45% | 61 | 27.5 |
+| Sustained attention | 28,435 views in the median month since July 2015 | 30% | 67 | 20.0 |
+| Global reach | 23 Wikipedia language editions | 25% | 38 | 9.6 |
+| **Total** |  | 100% |  | **57** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Wicket-taking threat 9, Control and economy 9, Durability and workload 9, Big-match impact 9 | 35% | 90 | 31.5 |
+| Career weight | 132 Tests, 271 ODIs | 25% | 98 | 24.6 |
+| Honours | ICC Hall of Fame (50); Wisden Cricketer of the Year (20); Padma Shri (10); Arjuna Award (5); winner's squad, 2002 Champions Trophy (shared) (10) | 25% | 95 | 23.8 |
+| Leadership and service | Test captain for a year (14 Tests); India head coach 2016-17 | 15% | 75 | 11.2 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **91** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **All ten wickets in a Test innings**, 10 for 74 v Pakistan, Delhi, February 1999: the second bowler to do it, after Jim Laker [1].
@@ -111,6 +140,7 @@ Total wickets: 15 + 8 = 23 [5]. He batted six times for 37 runs [5].
 - **Leading wicket-taker of the 1996 World Cup**, 15 at 18.73 [1][5].
 - **Captaincy:** 14 Tests. ESPNcricinfo, Sportskeeda and DNA give 3 won, 5 lost and 6 drawn; Onmanorama and Scroll give 3 won, 6 lost and 5 drawn [4].
 - **Awards:** Arjuna Award (1995), Wisden Cricketer of the Year (1996), Padma Shri (2005), ICC Cricket Hall of Fame (February 2015) [1].
+- **Champions Trophy, 2002:** in the India squad that shared the title with Sri Lanka after the final was washed out [12].
 
 ## After playing
 
@@ -119,6 +149,11 @@ Total wickets: 15 + 8 = 23 [5]. He batted six times for 37 runs [5].
 - **IPL:** captain of Royal Challengers Bangalore in 2009 and mentor in 2011–12; chief mentor of Mumbai Indians from January 2013 to November 2015; head coach and director of cricket at Kings XI (later Punjab Kings) from October 2019 until his contract was not renewed in August 2022 [1].
 - **Administration:** elected president of the Karnataka State Cricket Association on 21 November 2010 [1].
 - **2026:** he has worked as a television analyst, held a masterclass for young spinners at the BCCI Centre of Excellence in September 2026, and has been named Karnataka's forest and wildlife ambassador [9].
+
+## Controversies
+
+- **Sydney, January 2008.** He captained India in the Test marked by umpiring errors and by Harbhajan Singh's three-match ban, later overturned, for allegedly racially abusing Andrew Symonds. Kumble said afterwards that "only one team was playing with the spirit of the game". He later said he felt Harbhajan had been wronged and that the side considered leaving the tour [10].
+- **Exit as India coach, June 2017.** He resigned after the Champions Trophy final, calling his partnership with the captain, Virat Kohli, "untenable" [1].
 
 ## Sources
 
@@ -131,3 +166,6 @@ Total wickets: 15 + 8 = 23 [5]. He batted six times for 37 runs [5].
 7. cricket.com.au and Onmanorama on Nathan Lyon passing Glenn McGrath, December 2025 (via search results). https://www.cricket.com.au/news/4421671/nathan-lyon-glenn-mcgrath-shane-warne-third-ashes-test-australia-v-england-adelaide-oval ; https://www.onmanorama.com/sports/cricket/2025/12/18/nathan-lyon-overtakes-glenn-mcgrath.amp.html. Accessed 2 December 2026.
 8. Editorji, "Sourav Ganguly replaces Anil Kumble as the chairman of ICC Cricket Committee" (via search results). https://www.editorji.com/sports-news/cricket/sourav-ganguly-replaces-anil-kumble-as-the-chairman-of-icc-cricket-committee-1637156381342. Accessed 2 December 2026.
 9. Gulf News, "From legspin to leopard trails, Anil Kumble takes up a new role", and NewKerala, "Kumble conducts two-day masterclass for emerging spinners at BCCI Centre", September 2026 (via search results). https://gulfnews.com/sport/cricket/from-legspin-to-leopard-trails-anil-kumble-takes-up-a-new-role-1.500142653 ; https://www.newkerala.com/news/a/kumble-conducts-two-day-masterclass-emerging-spinners-bcci-centre-749.htm. Accessed 2 December 2026.
+10. Business Standard, "Felt Harbhajan was wronged: Kumble opens up on Monkeygate incident", 1 August 2020; Sportskeeda, "3 controversies involving Anil Kumble" (via search results). https://business-standard.com/amp/article/sports/felt-harbhajan-was-wronged-kumble-opens-up-on-monkeygate-incident-120080100696_1.html ; https://sportskeeda.com/cricket/3-controversies-involving-anil-kumble. Accessed 29 December 2026.
+11. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Anil Kumble", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Anil_Kumble and https://en.wikipedia.org/wiki/Anil_Kumble. Measured 2026-12-29.
+12. Wikipedia, "2002 ICC Champions Trophy squads" (via search results). https://en.wikipedia.org/wiki/2002_ICC_Champions_Trophy_squads. Accessed 29 December 2026.

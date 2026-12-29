@@ -88,6 +88,35 @@ Totals: 8 runs for once out; 15 overs, 2 wickets for 59 runs; 1 catch [4].
 | Fielding | 4/10 | 2 ODI catches; no source comments on his fielding [2]. |
 | Durability | 5/10 | 80 first-class matches over 15 seasons [3]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **14** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **24** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [6]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 331 views a month, December 2025 to November 2026 | 45% | 15 | 6.7 |
+| Sustained attention | 322 views in the median month since July 2015 | 30% | 15 | 4.4 |
+| Global reach | 6 Wikipedia language editions | 25% | 10 | 2.5 |
+| **Total** |  | 100% |  | **14** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Durability 5, Batting 4, Bowling 4, Versatility 4 | 35% | 42 | 14.9 |
+| Career weight | 3 ODIs | 25% | 22 | 5.4 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | Pakistan media manager, 2007 | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **24** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **ODI debut in the same match as Javed Miandad**, 11 June 1975 [4].
@@ -99,9 +128,15 @@ Totals: 8 runs for once out; 15 overs, 2 wickets for 59 runs; 1 catch [4].
 - **2007 World Cup.** He was the Pakistan team's spokesman at the 2007 World Cup [1].
 - He also played club cricket in Norfolk for Vauxhall Mallards, Ingham and Horsford [1].
 
+## Controversies
+
+- **Remarks after the 2007 World Cup.** As Pakistan's media manager he told the PCB's review of the campaign that some players' preoccupation with religious activity had contributed to the failure, and offered video footage. The remarks were widely reported in April 2007 [5].
+
 ## Sources
 
 1. Wikipedia, "Parvez Mir". https://en.wikipedia.org/wiki/Parvez_Mir. Accessed 3 December 2026.
 2. cricketweb.net StatsSpider, Pervez Mir. https://www.cricketweb.net/statsspider/player/976922.php. Accessed 3 December 2026.
 3. ESPNcricinfo, Pervez Mir profile, and CricketArchive, Parvez Mir (Minor Counties Championship and match awards), via search results. https://www.espncricinfo.com/cricketers/pervez-mir-42323 ; https://www.cricketarchive.com/Archive/Players/1/1461/minc_Batting_by_Team.html ; https://cricketarchive.co.uk/Archive/Players/1/1461/match_awards.html. Accessed 3 December 2026.
 4. Cricinfo archive scorecards, 1975 World Cup: Pakistan v West Indies, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC75/PAK_WI_WC75_ODI8_11JUN1975.html ; Pakistan v Sri Lanka, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC75/PAK_SL_WC75_ODI12_14JUN1975.html. Accessed 3 December 2026.
+5. The Daily Star (AFP), 18 April 2007 (via search results). https://archive.thedailystar.net/2007/04/18/d70418041141.htm. Accessed 29 December 2026.
+6. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Parvez Mir", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Parvez_Mir and https://en.wikipedia.org/wiki/Parvez_Mir. Measured 2026-12-29.

@@ -103,6 +103,35 @@ Junaid Khan was in Pakistan's plans for three World Cups and played in none of t
 | Big-match impact | 5/10 | ICC team of the tournament in 2017; never played a World Cup match [1]. |
 | Batting and fielding contribution | 1/10 | ODI batting average 4.85; 11 international catches [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **36** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **45** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [5]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 4,583 views a month, December 2025 to November 2026 | 45% | 45 | 20.5 |
+| Sustained attention | 3,288 views in the median month since July 2015 | 30% | 42 | 12.5 |
+| Global reach | 8 Wikipedia language editions | 25% | 13 | 3.3 |
+| **Total** |  | 100% |  | **36** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Wicket-taking threat 6, Control and economy 6, Variation and skill range 6, Versatility across formats and conditions 5 | 35% | 58 | 20.1 |
+| Career weight | 22 Tests, 76 ODIs, 9 T20Is | 25% | 76 | 18.9 |
+| Honours | winner's squad, 2017 Champions Trophy (10) | 25% | 10 | 2.5 |
+| Leadership and service | Junior selector and regional head coach | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **45** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Champions Trophy winner**, 2017, and **ICC team of the tournament** [1].
@@ -118,13 +147,15 @@ Junaid Khan was in Pakistan's plans for three World Cups and played in none of t
 - **June 2024:** bowling coach of the Pakistan women's team, first for the 2024 Women's T20 Asia Cup [1].
 - No role after 2024 was found in the sources consulted.
 
-## Off-field and context
+## Controversies
 
 - **Action:** a 2011 Rediff report quoted Basit Ali questioning his action; Wikipedia cites it but does not discuss it, and no report or ban followed in the sources consulted [1].
-- **No sanctions** are recorded in the sources consulted.
+- **World Cup protest, May 2019.** Left out of the final World Cup squad, he posted a photograph of himself with black tape over his mouth and the words "Truth is bitter", then deleted it within hours. The PCB noted the post but took no immediate action [4].
 
 ## Sources
 
 1. Wikipedia, "Junaid Khan (cricketer)" (infobox cites ESPNcricinfo, 21 August 2021). https://en.wikipedia.org/wiki/Junaid_Khan_(cricketer). Accessed 25 December 2026.
 2. Dawn, "Rahat Ali replaces Junaid Khan for World Cup", 5 February 2015; Express Tribune, "Junaid Khan ruled out of World Cup after failing fitness test" (via search results). https://dawn.com/news/1161676 ; https://tribune.com.pk/story/831565/entertainment. Accessed 25 December 2026.
 3. Dawn, "'Gagged' Junaid Khan shares cryptic photo after being axed from World Cup squad", May 2019 (via search results). https://www.dawn.com/news/1483491. Accessed 25 December 2026.
+4. Dawn, "'Gagged' Junaid Khan shares cryptic photo after being axed from World Cup squad", 20 May 2019 (via search results). https://www.dawn.com/news/1483491. Accessed 29 December 2026.
+5. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Junaid Khan (cricketer)", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Junaid_Khan_(cricketer) and https://en.wikipedia.org/wiki/Junaid_Khan_(cricketer). Measured 2026-12-29.

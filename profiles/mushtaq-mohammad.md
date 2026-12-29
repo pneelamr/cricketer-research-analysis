@@ -100,6 +100,36 @@ Totals: 89 runs at 29.67 with one fifty; 7 overs, no wickets for 23 runs; 1 catc
 | Durability | 9/10 | 502 first-class matches, starting at the age of 13 [1]. |
 | Leadership | 7/10 | Northants' first trophy; a win in the West Indies; 2–0 over India [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **27** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **67** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [6]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 1,327 views a month, December 2025 to November 2026 | 45% | 31 | 14.0 |
+| Sustained attention | 1,314 views in the median month since July 2015 | 30% | 31 | 9.3 |
+| Global reach | 8 Wikipedia language editions | 25% | 13 | 3.3 |
+| **Total** |  | 100% |  | **27** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Durability 9, Batting 8, Match impact and balance 8, Bowling 6 | 35% | 78 | 27.1 |
+| Career weight | 57 Tests, 10 ODIs | 25% | 75 | 18.9 |
+| Honours | Wisden Cricketer of the Year (20); Pride of Performance (10); PCB Hall of Fame (10) | 25% | 40 | 10.0 |
+| Leadership and service | Captained Pakistan in 19 Tests; coached them to the 1999 World Cup final | 15% | 75 | 11.2 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **67** |
+
+- **Not counted against the player:** the 1977-78 World Series Cricket ban, a contract dispute that the board lifted.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Youngest Test centurion** (17 years 78 days) from 1961 until Mohammad Ashraful passed him in 2001 [1].
@@ -107,6 +137,7 @@ Totals: 89 runs at 29.67 with one fifty; 7 overs, no wickets for 23 runs; 1 catc
 - **Hundred and five wickets in the same Test twice**, the only Pakistani to do it; also one of two players, with Denis Atkinson, to make a double hundred and take five wickets in a Test [1].
 - **Pakistan's first ODI**, 11 February 1973 [2].
 - **Honours:** Pride of Performance, 1963; PCB Hall of Fame, 2024 class, announced in January 2025 [1][4].
+- **Also listed** in Wikipedia's award categories: Wisden Cricketer of the Year [6].
 
 ## After playing
 
@@ -114,9 +145,16 @@ Totals: 89 runs at 29.67 with one fifty; 7 overs, no wickets for 23 runs; 1 catc
 - **Broadcasting:** he worked for many years as a commentator on Pakistani television [1].
 - **Club cricket:** he played in the Birmingham League for Walsall and Old Hill in the 1980s [1].
 
+## Controversies
+
+- **World Series Cricket, 1977–78.** He was one of five Pakistan players banned after signing for Kerry Packer's competition, with Asif Iqbal, Majid Khan, Zaheer Abbas and Imran Khan. They missed the 1978 tour of England; the board then lifted the ban, and they returned for the home series against India later that year [5].
+- **Northamptonshire, 1977.** He left the county after a dispute over the captaincy for 1978 [1].
+
 ## Sources
 
 1. Wikipedia, "Mushtaq Mohammad". https://en.wikipedia.org/wiki/Mushtaq_Mohammad. Accessed 3 December 2026.
 2. cricketweb.net StatsSpider, Mushtaq Mohammad. https://www.cricketweb.net/statsspider/player/243378.php. Accessed 3 December 2026.
 3. Cricinfo archive scorecards, 1975 World Cup: Australia v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC75/AUS_PAK_WC75_ODI3_07JUN1975.html ; Pakistan v West Indies, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC75/PAK_WI_WC75_ODI8_11JUN1975.html ; Pakistan v Sri Lanka, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC75/PAK_SL_WC75_ODI12_14JUN1975.html. Accessed 3 December 2026.
 4. Pakistan Cricket Board, "PCB announces Hall of Fame inductions for 2024", and Dawn, "Four legends inducted into PCB Hall of Fame" (via search results). https://www.pcb.com.pk/press-release-detail/pcb-announces-hall-of-fame-inductions-for-2024-.html ; https://www.dawn.com/news/1884468/four-legends-inducted-into-pcb-hall-of-fame. Accessed 3 December 2026.
+5. Dawn, "After the 17-year-itch: The historic 1978 Indo-Pak cricket series"; ESPNcricinfo, "A Packer timeline" (via search results). https://www.dawn.com/news/1222441 ; https://www.espncricinfo.com/story/a-packer-timeline-233643. Accessed 29 December 2026.
+6. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Mushtaq Mohammad", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Mushtaq_Mohammad and https://en.wikipedia.org/wiki/Mushtaq_Mohammad. Measured 2026-12-29.

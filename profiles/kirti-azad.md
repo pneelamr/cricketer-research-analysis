@@ -96,11 +96,42 @@ Totals: 15 + 0 = 15 runs; 7 + 28 + 7 = 42 runs conceded [4][5][6].
 | Big-match impact | 7/10 | Bowled Botham and conceded 28 in 12 overs in the World Cup semi-final [5]. |
 | Longevity | 6/10 | 18 seasons for Delhi, though only six years in the India side [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **49** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **44** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [10]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 21,428 views a month, December 2025 to November 2026 | 45% | 63 | 28.5 |
+| Sustained attention | 6,053 views in the median month since July 2015 | 30% | 49 | 14.6 |
+| Global reach | 14 Wikipedia language editions | 25% | 23 | 5.8 |
+| **Total** |  | 100% |  | **49** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Batting (domestic) 7, Control and economy 7, Big-match impact 7, Longevity 6 | 35% | 68 | 23.6 |
+| Career weight | 7 Tests, 25 ODIs | 25% | 58 | 14.4 |
+| Honours | winner's squad, 1983 World Cup (10) | 25% | 10 | 2.5 |
+| Leadership and service | National selector from 2002 | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **44** |
+
+- **Reading the popularity score:** much of this traffic comes from his political career, not cricket.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **1983 World Cup winner**, playing the semi-final and final [5][6].
 - **1984 Asia Cup winner** [1].
 - **First-class highest score:** 215 v Himachal Pradesh, 1985–86 [1].
+- **National selector:** joined India's selection panel in September 2002 [11].
 
 ## After playing: politics
 
@@ -114,8 +145,12 @@ Totals: 15 + 0 = 15 runs; 7 + 28 + 7 = 42 runs conceded [4][5][6].
 
 ## Off-field and context
 
-- **E-cigarette allegation, December 2025.** A BJP MP alleged that a Trinamool MP had used an e-cigarette in Parliament, and a video showing Azad inhaling from an object led to controversy [1]. No source found records a finding against him.
 - **Family:** his wife, the politician Poonam Azad, died on 2 September 2024; they had two sons. His elder brother, Yashovardhan Azad, is a former IPS officer and Information Commissioner [1].
+
+## Controversies
+
+- **Suspension by the BJP, December 2015.** The party suspended him after he publicly accused the Delhi and District Cricket Association, formerly headed by Arun Jaitley, of irregularities [1].
+- **E-cigarette allegation, December 2025.** A BJP MP alleged that a Trinamool MP had used an e-cigarette in Parliament, and a video showing Azad inhaling from an object led to controversy [1]. No source found records a finding against him.
 
 ## Sources
 
@@ -128,3 +163,5 @@ Totals: 15 + 0 = 15 runs; 7 + 28 + 7 = 42 runs conceded [4][5][6].
 7. Wikipedia, "Darbhanga Lok Sabha constituency" (https://en.wikipedia.org/wiki/Darbhanga_Lok_Sabha_constituency), and elections.in, Darbhanga results (https://www.elections.in/results/darbhanga-br.html), via search results. Accessed 27 November 2026.
 8. Election Commission of India, 2024 results, Bardhaman–Durgapur (via search results). https://results.eci.gov.in/PcResultGenJune2024/candidateswise-S2539.htm. Accessed 27 November 2026.
 9. ANI, "'Fake and fabricated': TMC leader Kirti Azad dismisses claim of 20 rebel TMC MPs extending support to NDA", 9 June 2026 (https://aninews.in/news/national/politics/fake-and-fabricated-tmc-leader-kirti-azad-dismisses-claim-of-20-rebel-tmc-mps-extending-support-to-nda20260609082329/); IANS, 12 June 2026 (https://ianslive.in/operation-lotus-never-fails-mp-kirti-azads-swipe-at-bjp-amid-trinamool-rebellion--20260612163723); Asianet Newsable, on the meeting with the Speaker (https://newsable.asianetnews.com/india/tmc-mps-meet-speaker-call-attempt-to-split-party-unconstitutional-articleshow-gy3v917). Accessed 27 November 2026.
+10. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Kirti Azad", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Kirti_Azad and https://en.wikipedia.org/wiki/Kirti_Azad. Measured 2026-12-29.
+11. Wikipedia, "India national cricket team selectors"; Dawn, "Patel named India's chief selector" (via search results). https://en.wikipedia.org/wiki/India_national_cricket_team_selectors and https://www.dawn.com/news/58079. Accessed 29 December 2026.

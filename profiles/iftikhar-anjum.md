@@ -99,6 +99,35 @@ Totals: 5 wickets at 14.60, economy 3.65; 51 runs at 25.50 [3].
 | Big-match impact | 5/10 | Five wickets at 14.60 at the 2007 World Cup, in a side that went out [3]. |
 | Batting and fielding contribution | 3/10 | ODI average 15.60; 10 ODI catches [2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **17** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **42** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [5]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 409 views a month, December 2025 to November 2026 | 45% | 17 | 7.8 |
+| Sustained attention | 533 views in the median month since July 2015 | 30% | 20 | 6.1 |
+| Global reach | 7 Wikipedia language editions | 25% | 12 | 2.9 |
+| **Total** |  | 100% |  | **17** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Control and economy 6, Durability and workload 6, Wicket-taking threat 5, Variation and skill range 5 | 35% | 55 | 19.2 |
+| Career weight | 1 Test, 62 ODIs, 2 T20Is | 25% | 65 | 16.4 |
+| Honours | winner's squad, 2009 World Twenty20 (10) | 25% | 10 | 2.5 |
+| Leadership and service | Consultant to the chief selector, 2023 | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **42** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Best ODI figures:** 5 for 30 [1][2].
@@ -109,8 +138,14 @@ Totals: 5 wickets at 14.60, economy 3.65; 51 runs at 25.50 [3].
 
 No coaching or other role after his playing career was found in the sources consulted.
 
+## Controversies
+
+- **Selection consultants, December 2023.** He was named with Kamran Akmal and Salman Butt as a consultant to the chief selector, Wahab Riaz. The appointments were criticised, mainly because of Butt's spot-fixing ban, and Butt was removed. No complaint about Anjum's own conduct was found [4].
+
 ## Sources
 
 1. Wikipedia, "Iftikhar Anjum" (infobox cites CricketArchive, 22 December 2013). https://en.wikipedia.org/wiki/Iftikhar_Anjum. Accessed 25 December 2026.
 2. cricketweb.net StatsSpider, Iftikhar Anjum. https://www.cricketweb.net/statsspider/player/980272.php. Accessed 25 December 2026.
 3. cricketweb.net StatsSpider scorecards of Pakistan's 2007 World Cup matches. https://www.cricketweb.net/statsspider/oneday/2531.php ; https://www.cricketweb.net/statsspider/oneday/2539.php ; https://www.cricketweb.net/statsspider/oneday/2547.php. Accessed 25 December 2026.
+4. Brandsynario, "Why was Salman Butt removed from his role as consultant?", December 2023 (via search results). https://www.brandsynario.com/featured/why-was-salman-butt-removed-from-his-role-as-consultant/. Accessed 29 December 2026.
+5. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Iftikhar Anjum", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Iftikhar_Anjum and https://en.wikipedia.org/wiki/Iftikhar_Anjum. Measured 2026-12-29.

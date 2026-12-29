@@ -101,6 +101,35 @@ Totals: 157 runs at 31.40 (4 + 35 + 0 + 75 + 16 + 27), and 8 wickets for 153 run
 | Durability | 6/10 | A regular from 1996 to 2001, in his thirties [1]. |
 | Leadership | 6/10 | Captained Tamil Nadu and South Zone; long coaching career [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **44** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **48** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [7]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 6,793 views a month, December 2025 to November 2026 | 45% | 50 | 22.5 |
+| Sustained attention | 8,845 views in the median month since July 2015 | 30% | 53 | 15.9 |
+| Global reach | 13 Wikipedia language editions | 25% | 22 | 5.4 |
+| **Total** |  | 100% |  | **44** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Fielding 10, Match impact and balance 7, Durability 6, Batting 5 | 35% | 70 | 24.5 |
+| Career weight | 1 Test, 136 ODIs | 25% | 77 | 19.3 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | India fielding coach; Tamil Nadu captain | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **48** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **5 for 31 v Sri Lanka**, 1999 World Cup [3].
@@ -116,6 +145,10 @@ Totals: 157 runs at 31.40 (4 + 35 + 0 + 75 + 16 + 27), and 8 wickets for 153 run
 - **2026:** on 15 May 2026 he announced that he had ended his association with the Mumbai Indians group after about 15 years, leaving his MI Emirates role as well [5].
 - **Academy:** he opened the Robin Singh Sports Academy in Dubai in 2017 [1].
 
+## Controversies
+
+- **No cricket controversy was found.** A minor incident was reported in 2020, when Chennai police seized his car for travelling without a pass during the Covid-19 lockdown [6].
+
 ## Sources
 
 1. Wikipedia, "Robin Singh (cricketer)". https://en.wikipedia.org/wiki/Robin_Singh_(cricketer). Accessed 2 December 2026.
@@ -123,3 +156,5 @@ Totals: 157 runs at 31.40 (4 + 35 + 0 + 75 + 16 + 27), and 8 wickets for 153 run
 3. Cricinfo archive scorecards of India's matches at the 1999 World Cup, for example India v Sri Lanka, Taunton: https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC99/SCORECARDS/GROUP-A/IND_SL_WC99_ODI21_26MAY1999.html ; Australia v India, The Oval: https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC99/SCORECARDS/SUPSIX/AUS_IND_WC99_ODI-SUPSIX1_04JUN1999.html ; India v Kenya, Bristol: https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC99/SCORECARDS/GROUP-A/IND_KENYA_WC99_ODI15_23MAY1999.html. Accessed 2 December 2026.
 4. Wikipedia, "1992 Cricket World Cup squads" and "1996 Cricket World Cup squads". https://en.wikipedia.org/wiki/1992_Cricket_World_Cup_squads ; https://en.wikipedia.org/wiki/1996_Cricket_World_Cup_squads. Accessed 2 December 2026.
 5. CricTracker, "IPL 2026: Robin Singh ends long-standing association with Mumbai Indians", and IANS, 15 May 2026 (via search results). https://www.crictracker.com/cricket-news/ipl-2026-robin-singh-ends-long-standing-association-with-mumbai-indians/ ; https://ianslive.in/robin-singh-ends-long-association-with-mumbai-indians--20260515084727. Accessed 2 December 2026.
+6. Sportskeeda, "Former Indian cricket team member Robin Singh's car seized for violating lockdown", 2020 (via search results). https://www.sportskeeda.com/cricket/former-indian-cricket-team-member-robin-singh-s-car-seized-violating-lockdown. Accessed 29 December 2026.
+7. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Robin Singh (cricketer)", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Robin_Singh_(cricketer) and https://en.wikipedia.org/wiki/Robin_Singh_(cricketer). Measured 2026-12-29.

@@ -87,6 +87,35 @@ Totals: 0 runs; did not bowl [4].
 | Longevity and durability | 5/10 | 45 Tests across 12 years [2]. |
 | Fielding | 4/10 | 22 catches in 45 Tests [2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **23** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **43** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [6]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 951 views a month, December 2025 to November 2026 | 45% | 27 | 12.2 |
+| Sustained attention | 850 views in the median month since July 2015 | 30% | 26 | 7.8 |
+| Global reach | 8 Wikipedia language editions | 25% | 13 | 3.3 |
+| **Total** |  | 100% |  | **23** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Consistency 7, Technique and shot range 6, Longevity and durability 5, Versatility across formats and conditions 4 | 35% | 55 | 19.2 |
+| Career weight | 45 Tests, 63 ODIs | 25% | 79 | 19.7 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | National fielding coach, 2014 | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **43** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Highest Test score:** 203* v New Zealand, Karachi, 1990 [3].
@@ -97,9 +126,15 @@ Totals: 0 runs; did not bowl [4].
 - **PCB work.** He has coached and run trials on behalf of the PCB [1].
 - **National fielding coach.** Appointed on 11 February 2014 [1].
 
+## Controversies
+
+- **Removal as fielding coach.** Appointed Pakistan's fielding coach in February 2014 and removed soon after, he publicly blamed the former PCB chairman Najam Sethi in December 2018 [5]. The PCB's side was not found.
+
 ## Sources
 
 1. Wikipedia, "Shoaib Mohammad". https://en.wikipedia.org/wiki/Shoaib_Mohammad. Accessed 3 December 2026.
 2. cricketweb.net StatsSpider, Shoaib Mohammad. https://www.cricketweb.net/statsspider/player/784916.php. Accessed 3 December 2026.
 3. ESPNcricinfo, scorecard, Pakistan v New Zealand, 1st Test, Karachi, 10 October 1990 (via search results). https://www.espncricinfo.com/series/16574/game/63537. Accessed 3 December 2026.
 4. Cricinfo archive scorecard, West Indies v Pakistan, Karachi, 1987 World Cup. https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC87/GROUP-B/WI_PAK_WC87_ODI23_30OCT1987.html. Accessed 3 December 2026.
+5. Business Standard (ANI), "Shoaib Mohammad blows whistle on PCB's working", 6 December 2018; Cricket Pakistan, "Shoaib Mohammad hits out at Najam Sethi" (via search results). https://www.business-standard.com/article/news-ani/shoaib-mohammad-blows-whistle-on-pcb-s-working-118120600854_1.html ; https://cricketpakistan.com.pk/en/news/amp/shoaib-mohammad-hits-out-at-najam-sethi. Accessed 29 December 2026.
+6. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Shoaib Mohammad", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Shoaib_Mohammad and https://en.wikipedia.org/wiki/Shoaib_Mohammad. Measured 2026-12-29.

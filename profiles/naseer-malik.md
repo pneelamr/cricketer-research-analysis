@@ -82,6 +82,35 @@ Totals: 30 overs, 5 wickets for 98 runs, average 19.60 and economy 3.27 [4].
 | Big-match impact | 5/10 | Removed Kanhai and Boyce in a one-wicket World Cup defeat [4]. |
 | Batting and fielding contribution | 2/10 | First-class batting average 11.08 [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **6** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **24** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [5]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 174 views a month, December 2025 to November 2026 | 45% | 7 | 3.3 |
+| Sustained attention | 96 views in the median month since July 2015 | 30% | 1 | 0.3 |
+| Global reach | 6 Wikipedia language editions | 25% | 10 | 2.5 |
+| **Total** |  | 100% |  | **6** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Control and economy 6, Wicket-taking threat 5, Durability and workload 5, Big-match impact 5 | 35% | 52 | 18.4 |
+| Career weight | 3 ODIs | 25% | 22 | 5.4 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **24** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Pakistan's first World Cup match**, 7 June 1975, as an opening bowler [3][4].
@@ -92,9 +121,14 @@ Totals: 30 overs, 5 wickets for 98 runs, average 19.60 and economy 3.27 [4].
 
 - **Ahmadi faith.** Al Hakam, an Ahmadiyya community publication, profiles him as an Ahmadi cricketer and records his burial at Rabwah, the community's centre in Pakistan [3].
 
+## Controversies
+
+No notable controversy, sanction or disciplinary case was found, either in the sources used for this dossier or in a web search on 29 December 2026.
+
 ## Sources
 
 1. Wikipedia, "Naseer Malik". https://en.wikipedia.org/wiki/Naseer_Malik. Accessed 3 December 2026.
 2. cricketweb.net StatsSpider, Naseer Malik. https://www.cricketweb.net/statsspider/player/450051.php. Accessed 3 December 2026.
 3. Al Hakam, "Naseer Malik: Ahmadi who bowled the first ball for Pakistan in the first-ever Cricket World Cup" (via search results), and ESPNcricinfo, Naseer Malik profile (via search results). https://www.alhakam.org/naseer-malik/ ; https://www.espncricinfo.com/cricketers/naseer-malik-42055. Accessed 3 December 2026.
 4. Cricinfo archive scorecards, 1975 World Cup: Australia v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC75/AUS_PAK_WC75_ODI3_07JUN1975.html ; Pakistan v West Indies, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC75/PAK_WI_WC75_ODI8_11JUN1975.html ; Pakistan v Sri Lanka, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC75/PAK_SL_WC75_ODI12_14JUN1975.html. Accessed 3 December 2026.
+5. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Naseer Malik", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Naseer_Malik and https://en.wikipedia.org/wiki/Naseer_Malik. Measured 2026-12-29.

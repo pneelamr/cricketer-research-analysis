@@ -90,6 +90,35 @@ Totals: 19 runs at 9.50, strike rate 100.00; 1 catch [3].
 | Longevity and durability | 4/10 | 79 internationals in five years [1]. |
 | Fielding | 5/10 | 27 international catches; 118 in all T20 cricket [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **25** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **34** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [5]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 899 views a month, December 2025 to November 2026 | 45% | 27 | 11.9 |
+| Sustained attention | 1,493 views in the median month since July 2015 | 30% | 32 | 9.7 |
+| Global reach | 8 Wikipedia language editions | 25% | 13 | 3.3 |
+| **Total** |  | 100% |  | **25** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Power hitting 7, Big-match impact 6, Fielding 5, Versatility across formats and conditions 4 | 35% | 55 | 19.2 |
+| Career weight | 21 ODIs, 58 T20Is | 25% | 61 | 15.4 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | ICC fine, Asia Cup 2022 (-1) | deduction | - | -1 |
+| **Total** |  | 100% |  | **34** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **First Pakistan batter to hit four sixes in an over in T20Is**, 2021 [2].
@@ -103,8 +132,11 @@ Totals: 19 runs at 9.50, strike rate 100.00; 1 catch [3].
 
 ## Off-field and context
 
-- **ICC fine, September 2022.** 25% of his match fee under Level 1 of the ICC Code of Conduct for the exchange with Fareed Ahmad at the Asia Cup [1].
 - **His daughter's death, May 2019** (see Career arc) [4].
+
+## Controversies
+
+- **ICC fine, September 2022.** 25% of his match fee under Level 1 of the ICC Code of Conduct for the exchange with Fareed Ahmad at the Asia Cup [1].
 
 ## Sources
 
@@ -112,3 +144,4 @@ Totals: 19 runs at 9.50, strike rate 100.00; 1 catch [3].
 2. ICC, "Asif's power hitting takes Pakistan home against Afghanistan", October 2021; Al Jazeera, "T20 World Cup: How Asif spared Pakistan's blushes v Afghanistan", 30 October 2021 (via search results). https://www.icc-cricket.com/news/asifs-power-hitting-takes-pakistan-home-against-afghanistan ; https://www.aljazeera.com/news/2021/10/30/t20-world-cup-how-asif-spared-pakistans-blushes-v-afghanistan. Accessed 25 December 2026.
 3. ESPN scorecards of Pakistan's 2019 World Cup matches. https://www.espn.com/cricket/series/8039/scorecard/1144488/utils , /1144499/utils. Accessed 25 December 2026.
 4. Dawn, "Batsman Asif Ali's daughter passes away after battle with cancer", May 2019; Business Standard (IANS) (via search results). https://www.dawn.com/news/1483448 ; https://www.business-standard.com/article/news-ians/cricketer-asif-ali-s-daughter-dies-of-cancer-119052000321_1.html. Accessed 25 December 2026.
+5. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Asif Ali (cricketer)", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Asif_Ali_(cricketer) and https://en.wikipedia.org/wiki/Asif_Ali_(cricketer). Measured 2026-12-29.

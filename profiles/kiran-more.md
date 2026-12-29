@@ -102,6 +102,36 @@ Totals: 41 runs at 10.25 (1 + 14 + 4 + 15 + 5 + 2), and 7 dismissals (6 catches 
 | Fitness and durability | 6/10 | Seven years as first choice; 49 Tests and 94 ODIs [1]. |
 | Leadership and tactical input | 6/10 | India vice-captain in 1990; Baroda captain; chairman of selectors [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **37** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **56** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [11]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 2,776 views a month, December 2025 to November 2026 | 45% | 40 | 17.8 |
+| Sustained attention | 4,028 views in the median month since July 2015 | 30% | 44 | 13.2 |
+| Global reach | 14 Wikipedia language editions | 25% | 23 | 5.8 |
+| **Total** |  | 100% |  | **37** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Keeping to spin 9, Glovework 8, Keeping to pace 7, Fitness and durability 6 | 35% | 75 | 26.2 |
+| Career weight | 49 Tests, 94 ODIs | 25% | 82 | 20.6 |
+| Honours | Arjuna Award (5) | 25% | 5 | 1.2 |
+| Leadership and service | Chief selector; Test vice-captain, 1990 | 15% | 50 | 7.5 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **56** |
+
+- **Not counted against the player:** the BCCI's 1989 ban over exhibition matches, which was lifted.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Most stumpings in a Test**, 6, and **in a Test innings**, 5, v West Indies at Madras, 1988; Wikipedia states both still stand [1].
@@ -115,6 +145,11 @@ Totals: 41 runs at 10.25 (1 + 14 + 4 + 15 + 5 + 2), and 7 dismissals (6 catches 
 - **Coaching:** he founded the Kiran More-Alembic cricket academy in 1997, has worked as a talent scout for Mumbai Indians, and in July 2019 became a senior consultant to the United States national team [1].
 - **Film:** he appears as himself in *M.S. Dhoni: The Untold Story* [1].
 
+## Controversies
+
+- **BCCI ban, 1989.** After the West Indies tour, six India players were banned for playing exhibition matches in North America against the board's wishes; he was among those banned. A challenge went to the Supreme Court, and the BCCI lifted the ban unconditionally. Sources give its length variously as one year and six [9].
+- **Miandad, Sydney, 4 March 1992.** His constant appealing in the World Cup match led Javed Miandad to mock him by leaping up and down with his bat. More has since called Miandad a good friend [10].
+
 ## Sources
 
 1. Wikipedia, "Kiran More". https://en.wikipedia.org/wiki/Kiran_More. Accessed 2 December 2026.
@@ -125,3 +160,6 @@ Totals: 41 runs at 10.25 (1 + 14 + 4 + 15 + 5 + 2), and 7 dismissals (6 catches 
 6. Cricinfo archive, "1991/92 World Cup: India averages". https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC92/AVS/WC92_AVS_IND.html. Accessed 2 December 2026.
 7. Voice of America, on Dilip Vengsarkar replacing Kiran More, 27 September 2006, and ESPNcricinfo, "More and Roy retained as selectors", 2005 (via search results). https://www.voanews.com/a/a-13-2006-09-27-voa55/325805.html ; https://www.espncricinfo.com/india/content/story/143689.html. Accessed 2 December 2026.
 8. Sportskeeda, "5 prominent Test cricketers who became chief selectors" (via search results). https://www.sportskeeda.com/cricket/5-prominent-test-cricketers-who-became-chief-selectors-1/3. Accessed 2 December 2026.
+9. The Asian Age, "Cricket & courts: coming full circle"; CricketThrills, on the 1989 ban (via search results). https://www.asianage.com/columnists/cricket-courts-coming-full-circle-267 ; https://cricketthrills.com/?p=6478. Accessed 29 December 2026.
+10. Wisden, "He started imitating me: why Javed Miandad mocked Kiran More"; Inkl, "Javed Miandad and I got along well off the ground: Kiran More" (via search results). https://wisden.com/stories/he-started-imitating-me-why-javed-miandad-mocked-kiran-more ; https://www.inkl.com/news/javed-miandad-and-i-got-along-well-off-the-ground-kiran-more. Accessed 29 December 2026.
+11. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Kiran More", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Kiran_More and https://en.wikipedia.org/wiki/Kiran_More. Measured 2026-12-29.

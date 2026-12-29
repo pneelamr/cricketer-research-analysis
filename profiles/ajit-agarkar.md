@@ -103,6 +103,35 @@ Totals: 28 overs, 162 runs, 3 wickets, an average of 54.00 and an economy of 5.7
 | Big-match impact | 7/10 | 6 for 41 to win at Adelaide; 109* at Lord's [1][6]. |
 | Batting and fielding contribution | 6/10 | 21-ball ODI fifty; a Test hundred; 58 international catches [1][2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **49** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **58** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [11]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 13,485 views a month, December 2025 to November 2026 | 45% | 58 | 26.1 |
+| Sustained attention | 13,360 views in the median month since July 2015 | 30% | 58 | 17.4 |
+| Global reach | 13 Wikipedia language editions | 25% | 22 | 5.4 |
+| **Total** |  | 100% |  | **49** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Wicket-taking threat 8, Big-match impact 7, Variation and skill range 6, Batting and fielding contribution 6 | 35% | 68 | 23.6 |
+| Career weight | 26 Tests, 191 ODIs, 4 T20Is | 25% | 86 | 21.5 |
+| Honours | winner's squad, 2002 Champions Trophy (shared), 2007 World Twenty20 (20) | 25% | 20 | 5.0 |
+| Leadership and service | India's chairman of selectors, 2023-2026 | 15% | 50 | 7.5 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **58** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Fastest to 50 ODI wickets**, 23 matches, 1998: the world record until Ajantha Mendis; still the Indian record [3][4].
@@ -110,11 +139,16 @@ Totals: 28 overs, 162 runs, 3 wickets, an average of 54.00 and an economy of 5.7
 - **Lord's honours board**, 109* v England, 2002 [6].
 - **288 ODI wickets** at 27.85 [2].
 - **2007 World Twenty20 winner**, as a squad member [1].
+- **Champions Trophy, 2002:** in the India squad that shared the title with Sri Lanka after the final was washed out [12].
 
 ## After playing
 
 - **Media:** a cricket analyst and commentator after retiring in 2013 [1].
 - **Chairman of selectors, 2023–2026.** Appointed chairman of the senior men's selection committee in July 2023 [1]. Wikipedia credits his panel with selecting the sides that won the 2024 and 2026 T20 World Cups and the 2025 Champions Trophy [1]. In April 2026 the BCCI was reported to have renewed his term to June 2027, but later reports said he did not seek to continue; his term ended on 4 October 2026, and on 19 October the BCCI named Pragyan Ojha chairman in his place [8][9].
+
+## Controversies
+
+- **Dispute with Mohammed Shami, October 2025.** As chairman of selectors he said Shami had been left out of the white-ball squads for Australia because of fitness. Shami said publicly that there was nothing wrong with his fitness and that giving updates was not his job, asking why he could play Ranji cricket but not ODIs. Agarkar replied that he had spoken to Shami several times and that he would have been picked if fit [10].
 
 ## Sources
 
@@ -127,3 +161,6 @@ Totals: 28 overs, 162 runs, 3 wickets, an average of 54.00 and an economy of 5.7
 7. Cricinfo archive scorecards of India's matches at the 1999 World Cup: v South Africa, Hove, https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC99/SCORECARDS/GROUP-A/IND_RSA_WC99_ODI2_15MAY1999.html ; v Zimbabwe, Leicester, https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC99/SCORECARDS/GROUP-A/IND_ZIM_WC99_ODI8_19MAY1999.html ; v Kenya, Bristol, https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC99/SCORECARDS/GROUP-A/IND_KENYA_WC99_ODI15_23MAY1999.html. Accessed 2 December 2026.
 8. India TV, "BCCI chief selector Ajit Agarkar gets contract extension till June 2027", April 2026, and Gulf News, "Ajit Agarkar not seeking extension as chief selector" (via search results). https://www.indiatvnews.com/sports/cricket/bcci-chief-selector-ajit-agarkar-gets-contract-extension-till-june-2027-2026-04-19-1038070 ; https://gulfnews.com/sport/cricket/ajit-agarkar-not-seeking-extension-as-chief-selector-1.500681005. Accessed 2 December 2026.
 9. ETV Bharat, "Pragyan Ojha replaces Ajit Agarkar as chief selector; Ramesh Powar added to selection committee", and Newswire, 19 October 2026 (via search results). https://www.etvbharat.com/en/sports/pragyan-ojha-elected-as-chief-of-selectors-ramesh-powar-added-to-selection-committee-enn26101904370 ; https://www.newswire.lk/2026/10/19/pragyan-ojha-replaces-ajit-agarkar-as-indias-chief-selector/. Accessed 2 December 2026.
+10. Business Standard, "Ajit Agarkar breaks silence on Mohd Shami's omission from ODI squad", 17 October 2025; The Week, "Is Mohammed Shami fit?", 18 October 2025 (via search results). https://www.business-standard.com/cricket/news/ajit-agarkar-breaks-silence-on-mohd-shami-s-omission-from-odi-squad-125101700969_1.html ; https://www.theweek.in/news/sports/2025/10/18/is-mohammed-shami-fit-war-of-words-continue-between-pacer-ajit-agarkar.amp.html. Accessed 29 December 2026.
+11. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Ajit Agarkar", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Ajit_Agarkar and https://en.wikipedia.org/wiki/Ajit_Agarkar. Measured 2026-12-29.
+12. Wikipedia, "2002 ICC Champions Trophy squads" (via search results). https://en.wikipedia.org/wiki/2002_ICC_Champions_Trophy_squads. Accessed 29 December 2026.

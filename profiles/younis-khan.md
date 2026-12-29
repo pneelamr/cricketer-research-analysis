@@ -135,6 +135,36 @@ Across the three tournaments he made 265 runs at 22.08 in 13 innings, well below
 | Fielding | 7/10 | 286 international catches, mostly at slip [1]. |
 | Leadership or influence | 6/10 | A world title, but resignations and a 2010 ban; 1 win in 9 Tests as captain [1][5]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **46** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **81** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [8]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 7,618 views a month, December 2025 to November 2026 | 45% | 51 | 23.1 |
+| Sustained attention | 9,444 views in the median month since July 2015 | 30% | 54 | 16.2 |
+| Global reach | 17 Wikipedia language editions | 25% | 28 | 7.1 |
+| **Total** |  | 100% |  | **46** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Technique and shot range 9, Consistency 9, Longevity and durability 9, Versatility across formats and conditions 7 | 35% | 85 | 29.7 |
+| Career weight | 118 Tests, 265 ODIs, 25 T20Is | 25% | 98 | 24.4 |
+| Honours | Wisden Cricketer of the Year (20); Pride of Performance (10); Sitara-i-Imtiaz (10); PCB Hall of Fame (10); winner's squad, 2009 World Twenty20 (10) | 25% | 60 | 15.0 |
+| Leadership and service | Won the 2009 World Twenty20 as captain; captained in 9 Tests and 21 ODIs | 15% | 100 | 15.0 |
+| Conduct | PCB suspension after the 2009-10 tour of Australia, lifted after three months (-3) | deduction | - | -3 |
+| **Total** |  | 100% |  | **81** |
+
+- **Not counted against the player:** the 2010 newspaper report linking him to a fixer, which the paper retracted.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Most Test runs for Pakistan:** 10,099; he passed Javed Miandad's 8,832 on 13 October 2015 [1].
@@ -146,6 +176,7 @@ Across the three tournaments he made 265 runs at 22.08 in 13 innings, well below
 - **2009 World Twenty20 winner** as captain; 2012 Asia Cup winner [1].
 - **Wisden Cricketer of the Year**, with Misbah-ul-Haq, after the 2016 tour of England; sources label it the 2016 and the 2017 award [6].
 - **Pride of Performance**, 2010; also Sitara-i-Imtiaz [1].
+- **PCB Hall of Fame** member [9].
 
 ## After playing
 
@@ -156,6 +187,9 @@ Across the three tournaments he made 265 runs at 22.08 in 13 innings, well below
 ## Off-field and context
 
 - **Captaincy record:** 9 Tests (won 1, lost 3, drawn 5), from the Test table of Wikipedia's list of Pakistan captains [5]. The same page gives 21 ODIs (won 8, lost 13) and 8 T20Is (won 5, lost 3); those tables were read only through an automated summary and are unconfirmed [5].
+
+## Controversies
+
 - **"Dummy captain", 2006.** He refused the captaincy for the 2006 Champions Trophy, saying he did not want to be a dummy captain, before the PCB announced him as captain anyway [1].
 - **Resignation, 2009.** He resigned on 13 October 2009 during a parliamentary inquiry into match-fixing, was cleared, and withdrew the resignation at the PCB chairman's request [1].
 - **2010 suspension:** indefinite, for infighting on the Australia tour; lifted in June 2010 [1].
@@ -170,3 +204,5 @@ Across the three tournaments he made 265 runs at 22.08 in 13 innings, well below
 5. Wikipedia, "List of Pakistan national cricket captains" (Test table read in full; ODI and T20I tables through an automated summary). https://en.wikipedia.org/wiki/List_of_Pakistan_national_cricket_captains. Accessed 25 December 2026.
 6. ESPNcricinfo and The Express Tribune on the Wisden Cricketers of the Year naming Younis Khan and Misbah-ul-Haq (via search results). https://www.espncricinfo.com/ci/content/story/1095468.html ; https://tribune.com.pk/story/1378039/entertainment. Accessed 25 December 2026.
 7. ICC, "Afghanistan turn to former Pakistan skipper as mentor for ICC Men's Champions Trophy 2025"; Dawn, "Younis named Afghanistan mentor for Champions Trophy" (via search results). https://www.icc-cricket.com/tournaments/champions-trophy-2025/news/afghanistan-turn-to-former-pakistan-skipper-as-mentor-for-icc-men-s-champions-trophy-2025 ; https://dawn.com/news/1884047/younis-named-afghanistan-mentor-for-champions-trophy. Accessed 25 December 2026.
+8. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Younis Khan", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Younis_Khan and https://en.wikipedia.org/wiki/Younis_Khan. Measured 2026-12-29.
+9. The News, "PCB names Inzamam, Misbah, Mushtaq, Saeed Anwar for Hall of Fame 2024"; Wikiwand, "PCB Hall of Fame" (via search results). https://thenews.com.pk/latest/1270648-pcb-names-inzamam-misbah-mushtaq-saeed-anwar-for-hall-of-fame-2024 and https://www.wikiwand.com/en/articles/PCB_Hall_of_Fame. Accessed 29 December 2026.

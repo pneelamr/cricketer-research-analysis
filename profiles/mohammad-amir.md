@@ -51,7 +51,7 @@ Notes on the tables:
 - **Tests, 2009.** Six wickets on debut against Sri Lanka, including Kumar Sangakkara twice [1].
 - **Batting, November 2009.** 73 not out at No. 10 against New Zealand, a record for that position until 2011 [1].
 - **2010.** At the World Twenty20 he bowled a maiden over against Australia in which five wickets fell, three to him; Wikipedia calls it a T20 record. Against Australia in England he took 11 wickets in two Tests and was player of the match in the second. Against England he took 19 wickets at 18.3, becoming the youngest bowler to take a five-wicket haul in England and the youngest to 50 Test wickets [1].
-- **Spot-fixing, 2010–2012.** Suspended in September 2010, banned for five years in February 2011, and jailed in November 2011 (see Off-field) [1].
+- **Spot-fixing, 2010–2012.** Suspended in September 2010, banned for five years in February 2011, and jailed in November 2011 (see Controversies) [1].
 - **Return, 2015–2016.** He played domestic cricket again from 2015 and returned for Pakistan in a T20I against New Zealand on 15 January 2016 [1].
 - **2016.** A hat-trick for Karachi Kings in the PSL, and 3 for 18 against India at the Asia Cup. At Trent Bridge in August he made 58 batting at No. 11, which Wikipedia calls the first ODI fifty from that position [1].
 - **Champions Trophy final, June 2017.** 3 for 16 from six overs. He had Rohit Sharma lbw for a three-ball duck, then Virat Kohli caught at point and Shikhar Dhawan caught behind. India were bowled out for 158 chasing 339 [1].
@@ -113,6 +113,35 @@ Totals: 17 wickets at 21.06, economy 4.90, one five-wicket haul; 11 runs; 2 catc
 | Big-match impact | 9/10 | Two ICC finals won, with 3 for 16 in one; 17 wickets at the 2019 World Cup [1][3]. |
 | Batting and fielding contribution | 4/10 | 73* at No. 10 and 58 at No. 11 in ODIs [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **53** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **22** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [5]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 15,753 views a month, December 2025 to November 2026 | 45% | 60 | 26.9 |
+| Sustained attention | 15,985 views in the median month since July 2015 | 30% | 60 | 18.0 |
+| Global reach | 19 Wikipedia language editions | 25% | 32 | 7.9 |
+| **Total** |  | 100% |  | **53** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Big-match impact 9, Versatility across formats and conditions 8, Wicket-taking threat 7, Control and economy 7 | 35% | 78 | 27.1 |
+| Career weight | 36 Tests, 61 ODIs, 62 T20Is | 25% | 80 | 19.9 |
+| Honours | winner's squad, 2009 World Twenty20, 2017 Champions Trophy (20) | 25% | 20 | 5.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | Five-year ICC ban and criminal conviction for spot-fixing, 2011 (-30) | deduction | - | -30 |
+| **Total** |  | 100% |  | **22** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **World Twenty20 winner**, 2009, and **Champions Trophy winner**, 2017 [1].
@@ -127,12 +156,13 @@ Totals: 17 wickets at 21.06, economy 4.90, one five-wicket haul; 11 runs; 2 catc
 - **British citizenship:** reported in May 2026. Wisden reported that it made him eligible to enter the IPL auction [1].
 - **Nottinghamshire, June 2026:** signed as a local player for the rest of the T20 Blast season, according to an ESPN headline cited by Wikipedia [1].
 
-## Off-field and context
+## Controversies
 
 - **Spot-fixing, 2010.** In August 2010 the News of the World published video alleging that Amir and Mohammad Asif had bowled deliberate no-balls during the Lord's Test, for payments arranged by the agent Mazhar Majeed. The ICC suspended Amir, Asif and Salman Butt on 2 September 2010 [1].
 - **Bans.** On 5 February 2011 an ICC tribunal banned Amir for five years, Asif for seven and Butt for ten [1].
 - **Criminal case.** On 1 November 2011, having pleaded guilty, he was convicted at Southwark Crown Court of conspiracy to cheat at gambling and conspiracy to accept corrupt payments. On 3 November he was sentenced to six months at Feltham Young Offenders Institution, and his appeal against the sentence was dismissed. He was released on 1 February 2012 after serving half the term [1].
 - **Return.** He was cleared to play all forms of cricket from 2 September 2015 [1].
+- **First retirement, December 2020.** He blamed "mental torture" by the team management and criticised Waqar Younis and Misbah-ul-Haq; Waqar denied the allegations [1][2].
 
 ## Sources
 
@@ -140,3 +170,4 @@ Totals: 17 wickets at 21.06, economy 4.90, one five-wicket haul; 11 runs; 2 catc
 2. ESPNcricinfo, "Mohammad Amir and Imad Wasim go back to international retirement", December 2024; Al Jazeera, "Pakistan cricket: Controversial Amir retires from international stage", 14 December 2024 (via search results). https://www.espncricinfo.com/ci/content/story/1464981.html ; https://www.aljazeera.com/sports/2024/12/14/pakistan-cricket-controversial-amir-retires-from-international-stage. Accessed 25 December 2026.
 3. ESPN scorecards of Pakistan's 2019 World Cup matches. https://www.espn.com/cricket/series/8039/scorecard/1144484/utils , /1144488/utils , /1144499/utils , /1144504/utils , /1144512/utils , /1144515/utils , /1144518/utils , /1144525/utils. Accessed 25 December 2026.
 4. Dawn, "'Gagged' Junaid Khan shares cryptic photo after being axed from World Cup squad", May 2019 (via search results). https://www.dawn.com/news/1483491. Accessed 25 December 2026.
+5. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Mohammad Amir", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Mohammad_Amir and https://en.wikipedia.org/wiki/Mohammad_Amir. Measured 2026-12-29.

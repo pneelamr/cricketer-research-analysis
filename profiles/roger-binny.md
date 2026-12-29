@@ -110,6 +110,35 @@ Totals: 3 + 2 + 1 + 3 + 2 + 4 + 2 + 1 = 18 wickets; 48 + 25 + 52 + 71 + 45 + 29 
 | Batting contribution | 4/10 | Test average 23.05, ODI average 16.12 [2]. |
 | Fielding | 8/10 | Described as an outstanding fielder with a strong arm [7]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **48** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **55** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [12]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 14,151 views a month, December 2025 to November 2026 | 45% | 59 | 26.4 |
+| Sustained attention | 14,591 views in the median month since July 2015 | 30% | 59 | 17.7 |
+| Global reach | 9 Wikipedia language editions | 25% | 15 | 3.8 |
+| **Total** |  | 100% |  | **48** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Big-match impact 9, Fielding 8, Wicket-taking threat 7, Variation and skill 6 | 35% | 75 | 26.2 |
+| Career weight | 27 Tests, 72 ODIs | 25% | 76 | 18.9 |
+| Honours | winner's squad, 1983 World Cup (10) | 25% | 10 | 2.5 |
+| Leadership and service | BCCI president 2022-2025; national selector | 15% | 50 | 7.5 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **55** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Leading wicket-taker, 1983 World Cup:** 18 wickets, a record for one tournament until 1999 [4][9].
@@ -129,6 +158,11 @@ Totals: 3 + 2 + 1 + 3 + 2 + 4 + 2 + 1 = 18 wickets; 48 + 25 + 52 + 71 + 45 + 29 
 - **Family:** his son Stuart Binny played Tests, ODIs and T20Is for India; Stuart's wife is the broadcaster Mayanti Langer [1].
 - **Film:** the actor Nishant Dahiya played him in the 2021 film *83* [1].
 
+## Controversies
+
+- **Selector and father, 2012–2015.** While he was a national selector his son Stuart was picked for India; he left the panel in 2015, citing the perceived impropriety [1].
+- **Conflict-of-interest complaint, 2022–23.** A complaint said his position as BCCI president conflicted with the work of his daughter-in-law, Mayanti Langer, for the broadcaster Star Sports. The BCCI's ethics officer dismissed it in January 2023 [11].
+
 ## Sources
 
 1. Wikipedia, "Roger Binny" (infobox source: ESPNcricinfo, 13 April 2023). https://en.wikipedia.org/wiki/Roger_Binny. Accessed 27 November 2026.
@@ -141,3 +175,5 @@ Totals: 3 + 2 + 1 + 3 + 2 + 4 + 2 + 1 = 18 wickets; 48 + 25 + 52 + 71 + 45 + 29 
 8. Sport360, "Rewind360: When Binny Sr. made Headingley his own" (https://sport360.com/video/cricket_india/186290/rewind360-roger-binny-claims-five-for-in-historic-india-win-at-headingley); LatestLY, "Happy Birthday Roger Binny" (https://www.latestly.com/sports/cricket/happy-birthday-roger-binny-celebrating-indias-1983-world-cup-hero-as-ex-bcci-president-turns-71-7522004.html); both via search results. Accessed 27 November 2026.
 9. CricTracker, "Top 5 bowlers with most wickets in a single World Cup tournament" and Cricket Country, "ICC World Cup 2019: most wickets in single edition" (via search results). https://www.crictracker.com/top-5-bowlers-wickets-single-world-cup-tournament/5 ; https://www.cricketcountry.com/news/icc-world-cup-2019-most-wickets-in-single-edition-845045. Accessed 27 November 2026.
 10. Outlook India, "Why Roger Binny stepped down as BCCI president? Rajeev Shukla takes over as acting chief" (https://www.outlookindia.com/sports/cricket/roger-binny-stepped-down-as-bcci-president-rajeev-shukla-takes-over-as-acting-chief-report); AIR News, "BCCI names Mithun Manhas as its 37th president" (https://www.newsonair.gov.in/bcci-names-mithun-manhas-as-its-37th-president). Accessed 27 November 2026.
+11. Onmanorama (PTI), "BCCI Ethics Officer dismisses 'Conflict of Interest' complaint against Roger Binny", 13 January 2023 (via search results). https://www.onmanorama.com/sports/cricket/2023/01/13/bcci-ethics-officer-dismisses-conflict-of-Interest-complaint-against-roger-binny.html. Accessed 29 December 2026.
+12. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Roger Binny", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Roger_Binny and https://en.wikipedia.org/wiki/Roger_Binny. Measured 2026-12-29.

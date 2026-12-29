@@ -44,7 +44,7 @@ Notes on the table:
 - **India, 2012–13.** 101 in the first ODI and 106 in the second (player of the match), completing three ODI hundreds in a row against India. Wikipedia says no Pakistani had done that since Zaheer Abbas in 1982–83 [1].
 - **Tests, February 2013.** Two Tests in South Africa: 51 runs in four innings [2].
 - **2015 World Cup.** 5 runs in three innings (see below) [1][3].
-- **The PSL case, 2017–2020.** Suspended, banned for ten years and jailed (see Off-field) [1].
+- **The PSL case, 2017–2020.** Suspended, banned for ten years and jailed (see Controversies) [1].
 
 ## Pakistan's World Cups, 2007–2023
 
@@ -91,6 +91,35 @@ Totals: 5 runs at 1.67; 1 catch. The UAE match was his last international [2][3]
 | Fielding | 4/10 | 20 international catches [2]. |
 | Integrity and discipline | 1/10 | A ten-year ban and a prison sentence [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **26** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **1** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [5]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 1,259 views a month, December 2025 to November 2026 | 45% | 30 | 13.7 |
+| Sustained attention | 1,356 views in the median month since July 2015 | 30% | 31 | 9.4 |
+| Global reach | 8 Wikipedia language editions | 25% | 13 | 3.3 |
+| **Total** |  | 100% |  | **26** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Technique and shot range 5, Consistency 4, Big-match impact 4, Fielding 4 | 35% | 42 | 14.9 |
+| Career weight | 2 Tests, 48 ODIs, 18 T20Is | 25% | 65 | 16.1 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | Ten-year ban and a prison sentence for spot-fixing bribery, 2018-2020 (-40) | deduction | - | -40 |
+| **Total** |  | 100% |  | **1** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Three consecutive ODI hundreds against India**, 2012–13, the first Pakistani to do so since Zaheer Abbas [1].
@@ -102,7 +131,7 @@ Totals: 5 runs at 1.67; 1 catch. The UAE match was his last international [2][3]
 - **Status:** under the PCB's ten-year ban from August 2018 [1].
 - No later cricket or other role was found in the sources consulted.
 
-## Off-field and context
+## Controversies
 
 - **PSL spot-fixing case.** The PCB provisionally suspended him in February 2017 under its anti-corruption code, and Britain's National Crime Agency arrested him soon afterwards [1].
 - **PCB sanctions.** A one-year ban in December 2017. In August 2018 an independent anti-corruption tribunal banned him for ten years and barred him from any PCB role; an adjudicator upheld the ban in October 2018 [1].
@@ -114,3 +143,4 @@ Totals: 5 runs at 1.67; 1 catch. The UAE match was his last international [2][3]
 2. cricketweb.net StatsSpider, Nasir Jamshed. https://www.cricketweb.net/statsspider/player/999901.php. Accessed 25 December 2026.
 3. cricketweb.net StatsSpider scorecards of Pakistan's 2015 World Cup matches. https://www.cricketweb.net/statsspider/oneday/3608.php , /3620.php , /3622.php. Accessed 25 December 2026.
 4. CricketArchive, Nasir Jamshed (via search results). https://cricketarchive.com/Players/69/69575/69575.html. Accessed 25 December 2026.
+5. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Nasir Jamshed", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Nasir_Jamshed and https://en.wikipedia.org/wiki/Nasir_Jamshed. Measured 2026-12-29.

@@ -102,6 +102,35 @@ Total wickets: 5 + 8 = 13 [6]. He batted three times, scoring 1 in 1992 and 3* i
 | Big-match impact | 6/10 | 8 wickets at 19.75 at the 1996 World Cup, including the quarter-final [6]. |
 | Batting and fielding contribution | 3/10 | Test batting average 10.00; 14 international catches [3]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **32** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **45** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [9]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 2,050 views a month, December 2025 to November 2026 | 45% | 36 | 16.2 |
+| Sustained attention | 2,897 views in the median month since July 2015 | 30% | 40 | 12.0 |
+| Global reach | 9 Wikipedia language editions | 25% | 15 | 3.8 |
+| **Total** |  | 100% |  | **32** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Control and economy 8, Wicket-taking threat 6, Variation and skill range 6, Durability and workload 6 | 35% | 65 | 22.8 |
+| Career weight | 28 Tests, 53 ODIs | 25% | 73 | 18.4 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | National selector 2007-08 | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **45** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **6 for 12 and 8 for 37** v Sri Lanka at Chandigarh, 1990, his only international Player of the Match award [1].
@@ -115,6 +144,10 @@ Total wickets: 5 + 8 = 13 [6]. He batted three times, scoring 1 in 1992 and 3* i
 - **Coaching:** ran spin camps, including a high-performance camp in Mirpur, Bangladesh, in August 2016 [8]. Wikipedia's categories list him as a coach of the United States and Nepal teams, but its text gives no details [1].
 - **Media:** Telugu commentator for Hotstar at the 2019 World Cup [1]. Pragyan Ojha has named him as his inspiration [1].
 
+## Controversies
+
+No notable controversy, sanction or disciplinary case was found, either in the sources used for this dossier or in a web search on 29 December 2026.
+
 ## Sources
 
 1. Wikipedia, "Venkatapathy Raju". https://en.wikipedia.org/wiki/Venkatapathy_Raju. Accessed 2 December 2026.
@@ -125,3 +158,4 @@ Total wickets: 5 + 8 = 13 [6]. He batted three times, scoring 1 in 1992 and 3* i
 6. Cricinfo archive scorecards of India's World Cup matches, 1992 and 1996, for example India v Zimbabwe, Kanpur, 1996: https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC96/WC96-MATCHES/GROUP-A/IND_ZIM_WC96_ODI29_06MAR1996.html ; India v Sri Lanka, Mackay, 1992: https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC92/LEAGUE/IND_SL_WC92_ODI9_28FEB1992.html. Accessed 2 December 2026.
 7. Cricinfo archive, "1991/92 World Cup: India averages". https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC92/AVS/WC92_AVS_IND.html. Accessed 2 December 2026.
 8. ESPNcricinfo photo, "Venkatapathy Raju addresses players during a high performance spin camp, Mirpur, August 16, 2016" (via search results). https://www.espncricinfo.com/cricketers/venkatapathy-raju-33044/photos. Accessed 2 December 2026.
+9. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Venkatapathy Raju", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Venkatapathy_Raju and https://en.wikipedia.org/wiki/Venkatapathy_Raju. Measured 2026-12-29.

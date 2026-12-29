@@ -126,7 +126,7 @@ Notes on the tables:
   - In the opening CB Series ODI at the MCG on 5 February he bowled Matthew Wade for 67, caught Michael Clarke, and scored his only international run before Xavier Doherty bowled him [9].
 - **The 2012 rave party case and his last ODI.**
   - IPL 2012 was harder: 9 wickets in 11 matches at 8.11 an over [6].
-  - On 20 May 2012, a day after Pune's season ended, he and teammate Wayne Parnell were among those detained at a party in Juhu, Mumbai, that police raided for drugs [5] (see Off-field).
+  - On 20 May 2012, a day after Pune's season ended, he and teammate Wayne Parnell were among those detained at a party in Juhu, Mumbai, that police raided for drugs [5] (see Controversies).
   - He was left out of the first ODI in Sri Lanka in July 2012 while the BCCI studied the police report [22].
   - He came back for the third ODI at Colombo on 28 July 2012 and had Mahela Jayawardene lbw for 65 [10][15]. He never played for India again.
 - **A brief recovery (2013).**
@@ -189,6 +189,36 @@ Notes on the tables:
 | Big-match impact | 5/10 | A record-setting ODI debut and big IPL wickets in 2011, but no defining performance in a senior knockout or series decider |
 | Batting and fielding | 4/10 | 538 first-class runs at 18.55 with three fifties; 8.40 in List A; 17 first-class catches |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **29** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **25** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [38]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 1,804 views a month, December 2025 to November 2026 | 45% | 35 | 15.6 |
+| Sustained attention | 1,267 views in the median month since July 2015 | 30% | 31 | 9.2 |
+| Global reach | 11 Wikipedia language editions | 25% | 18 | 4.6 |
+| **Total** |  | 100% |  | **29** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Control and economy 6, Wicket-taking threat 5, Variation and skill range 5, Big-match impact 5 | 35% | 52 | 18.4 |
+| Career weight | 4 ODIs, 2 T20Is | 25% | 28 | 7.0 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **25** |
+
+- **Not counted against the player:** the 2012 drugs charge, which he denied and for which no court ruling was found.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **ODI debut record, 8 December 2011.** He was the first Indian debutant to take a wicket in each of his first three ODI overs [13].
@@ -227,6 +257,17 @@ Notes on the tables:
 
 ## Off-field and context
 
+- **Health.**
+  - He developed Bell's palsy, a facial paralysis, a few days before IPL 2010. Reports said it affected his vision and made his eyes water, and he bowled through it during his 2011 season [1][5][18].
+  - In 2022 the Free Press Journal said a facial nerve condition and later injuries had derailed his career [31].
+  - He said he had been depressed for years after the injuries. He consulted a psychologist, Mugdha Bhavare, on the advice of India women's coach Ramesh Powar [31].
+- **Personal circumstances at retirement.**
+  - His father died of post-Covid complications in 2021 [31].
+  - He said he needed to earn a living from cricket and had spoken to Tendulkar about his finances. He planned to look at overseas leagues [31].
+  - A mid-day interview published on 30 August 2022 was headlined as him revealing harassment he faced in Jalandhar district cricket [32]. The article is paywalled and could not be read, so its details are unconfirmed.
+
+## Controversies
+
 - **The 2012 Juhu party case.**
   - *The detention.* On 20 May 2012 he and Wayne Parnell were among about 90 people detained when Mumbai police raided a party at a Juhu hotel [5][21][25].
   - *His account.* He said he had gone to a birthday celebration and had no idea it was a rave [1][23]. He promised to give up cricket if found guilty [24].
@@ -236,14 +277,6 @@ Notes on the tables:
   - *The charge sheet.* Filed on 6 March 2013, it accused him and Parnell of consuming banned substances (cannabis). Both denied it [25].
     - Both were allowed to play IPL 2013 [5][26].
   - **Outcome unconfirmed.** CricTracker's 2022 retirement report says he took a year to prove his innocence and lost his India place in the meantime [30]. No court ruling or BCCI decision clearing him was found in the sources reached, so how the case ended is unconfirmed.
-- **Health.**
-  - He developed Bell's palsy, a facial paralysis, a few days before IPL 2010. Reports said it affected his vision and made his eyes water, and he bowled through it during his 2011 season [1][5][18].
-  - In 2022 the Free Press Journal said a facial nerve condition and later injuries had derailed his career [31].
-  - He said he had been depressed for years after the injuries. He consulted a psychologist, Mugdha Bhavare, on the advice of India women's coach Ramesh Powar [31].
-- **Personal circumstances at retirement.**
-  - His father died of post-Covid complications in 2021 [31].
-  - He said he needed to earn a living from cricket and had spoken to Tendulkar about his finances. He planned to look at overseas leagues [31].
-  - A mid-day interview published on 30 August 2022 was headlined as him revealing harassment he faced in Jalandhar district cricket [32]. The article is paywalled and could not be read, so its details are unconfirmed.
 
 ## Sources
 
@@ -286,3 +319,4 @@ All accessed 26 November 2026. "Snippet" means the page refused automated access
 35. CricTracker, "IML 2025: Rahul Sharma hat-trick inspires India Masters to 8-wicket win versus South Africa Masters", 1 March 2025. https://www.crictracker.com/cricket-news/iml-2025-rahul-sharma-hat-trick-inspires-india-masters-to-8-wicket-win-versus-south-africa-masters-9087
 36. Tribune India, "IML: Rahul's hat-trick inspires India Masters to 8-wicket win against South Africa Masters", 1 March 2025, and "Tendulkar-led India Masters crowned IML 2025 champions, beat West Indies Masters by 6 wickets in final", 16 March 2025 (snippets). https://www.tribuneindia.com/news/sports/iml-rahuls-hat-trick-inspires-india-masters-to-8-wicket-win-against-south-africa-masters and https://www.tribuneindia.com/news/sports/tendulkar-led-india-masters-crowned-iml-2025-champions-beat-west-indies-masters-by-6-wickets-in-final
 37. CricTracker, "Cricket's greatest icons reunite as International Masters League returns for season 2", March 2026 (snippet). https://www.crictracker.com/cricket-news/crickets-greatest-icons-reunite-as-international-masters-league-returns-for-season-2
+38. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Rahul Sharma (cricketer, born 1986)", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Rahul_Sharma_(cricketer,_born_1986) and https://en.wikipedia.org/wiki/Rahul_Sharma_(cricketer,_born_1986). Measured 2026-12-29.

@@ -110,12 +110,42 @@ Totals: 149 runs at 16.56; 8 wickets at 49.63, economy 3.78; 6 catches [4].
 | Durability | 7/10 | 76 Tests and 122 ODIs over 13 years [2]. |
 | Leadership | 5/10 | Players' spokesman; coach of Pakistan, Kenya and the UAE [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **26** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **55** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [8]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 1,230 views a month, December 2025 to November 2026 | 45% | 30 | 13.6 |
+| Sustained attention | 1,405 views in the median month since July 2015 | 30% | 32 | 9.5 |
+| Global reach | 8 Wikipedia language editions | 25% | 13 | 3.3 |
+| **Total** |  | 100% |  | **26** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Batting 7, Durability 7, Match impact and balance 6, Versatility 6 | 35% | 65 | 22.8 |
+| Career weight | 76 Tests, 122 ODIs | 25% | 88 | 21.9 |
+| Honours | Pride of Performance (10) | 25% | 10 | 2.5 |
+| Leadership and service | Coach of Pakistan in 1993 and 2001; also coached Kenya and the UAE | 15% | 50 | 7.5 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **55** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **451 for the third wicket** with Javed Miandad v India, Hyderabad, 1983, then equal to the record for any Test wicket [1][3].
 - **Slowest Test hundred by time:** 557 minutes [1].
 - **Carried his bat** v India in 1982–83, the second Pakistani after his father, Nazar Mohammad [1].
 - **761 runs in a Test series** v India, 1982–83 [3].
+- **Also listed** in Wikipedia's award categories: the Pride of Performance [8].
 
 ## After playing
 
@@ -123,6 +153,11 @@ Totals: 149 runs at 16.56; 8 wickets at 49.63, economy 3.78; 6 catches [4].
 - **Kenya.** Head coach of the Kenya Cricket Association's academy in Nairobi from January 2004, and caretaker coach of the national team from January 2005 after Andy Moles resigned [1].
 - **UAE.** In January 2021 the Emirates Cricket Board made him a national selector and head of its national academy programme. He coached the UAE at the 2021 Under-19 Asia Cup and 2022 Under-19 World Cup, and took interim charge of the senior side in March 2023 after Robin Singh's departure, before Lalchand Rajput's appointment [1][6].
 - **Pakistan Super League:** Wikipedia lists him as an adviser to Lahore Qalandars [1].
+
+## Controversies
+
+- **Dispute with the board, mid-1980s.** He was spokesman for the players' association and says his criticism of the board cost him his place [1].
+- **Later criticism of the PCB.** In 2024 he said the board was full of "confused people" and blamed it for tension between Babar Azam and Shaheen Afridi over the captaincy [7].
 
 ## Sources
 
@@ -132,3 +167,5 @@ Totals: 149 runs at 16.56; 8 wickets at 49.63, economy 3.78; 6 catches [4].
 4. Cricinfo archive scorecards of Pakistan's 1979, 1983 and 1987 World Cup matches, for example Pakistan v New Zealand, 1983, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_NZ_WC83_ODI22_20JUN1983.html , and West Indies v Pakistan, 1987, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC87/GROUP-B/WI_PAK_WC87_ODI23_30OCT1987.html ; tournament averages, https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC83/AVS/WC83_AVS_PAK.html. Accessed 3 December 2026.
 5. Imran Khan dossier in this set, profiles/imran-khan.md, from the same scorecards.
 6. The National, "Robin Singh's term as UAE coach ends, Mudassar Nazar takes temporary charge", 21 March 2023, and 7 November 2026 (via search results); Gulf Today, 23 January 2021. https://www.thenationalnews.com/sport/cricket/2023/03/21/robin-singhs-term-as-uae-coach-ends-mudassar-nazar-takes-temporary-charge ; https://www.thenationalnews.com/sport/cricket/2026/11/07/uae-job-has-been-either-a-stepping-stone-or-a-pension-fund-in-the-past-but-now-ahmed-raza-is-the-perfect-fit/ ; https://www.gulftoday.ae/Sport/2021/01/23/ECB-appoints-Nazar-as-selector-and-head-of-National-Academy-programme ; Free Press Journal, "Lalchand Rajput takes over as coach of UAE cricket team", https://www.freepressjournal.in/amp/sports/lalchand-rajput-takes-over-as-coach-of-uae-cricket-team. Accessed 3 December 2026.
+7. CricketCountry, "'Full of confused people': Mudassar Nazar blasts PCB after Pakistan's loss to Bangladesh", 2024 (via search results). https://www.cricketcountry.com/news/full-of-confused-people-mudassar-nazar-blasts-pcb-after-pakistans-loss-to-bangladesh-1185334. Accessed 29 December 2026.
+8. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Mudassar Nazar", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Mudassar_Nazar and https://en.wikipedia.org/wiki/Mudassar_Nazar. Measured 2026-12-29.

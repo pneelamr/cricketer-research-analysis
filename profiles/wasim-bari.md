@@ -106,6 +106,35 @@ Totals: 22 dismissals (18 catches, 4 stumpings); 87 runs at 21.75 [5].
 | Fitness and durability | 8/10 | 81 Tests over 17 years [1][2]. |
 | Leadership and tactical input | 5/10 | Six Tests as captain of a side weakened by World Series Cricket [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **24** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **58** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [7]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 965 views a month, December 2025 to November 2026 | 45% | 27 | 12.3 |
+| Sustained attention | 938 views in the median month since July 2015 | 30% | 27 | 8.1 |
+| Global reach | 8 Wikipedia language editions | 25% | 13 | 3.3 |
+| **Total** |  | 100% |  | **24** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Glovework 9, Keeping to pace 9, Keeping to spin 8, Fitness and durability 8 | 35% | 85 | 29.7 |
+| Career weight | 81 Tests, 51 ODIs | 25% | 84 | 21.0 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | Captained Pakistan in 6 Tests and 5 ODIs; chief selector | 15% | 50 | 7.5 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **58** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Seven catches in a Test innings**, v New Zealand at Auckland, February 1979, catching seven of the first eight batters. He was the first keeper to take seven in a Test innings; Wikipedia describes it as the world record for dismissals in an innings [1][4].
@@ -119,9 +148,10 @@ Totals: 22 dismissals (18 catches, 4 stumpings); 87 runs at 21.75 [5].
 - **Chief selector.** He served more than one term as Pakistan's chief selector. Cricket Country says he was reappointed in 2004 and began a third tenure in 2009; Wikipedia records his appointment as interim chief selector in June 2009 [1][4].
 - No reachable source documented his activities after 2009.
 
-## Off-field and context
+## Controversies
 
 - **Short-pitched bowling, 1978.** As captain in England he was at the centre of a dispute over bouncers at tail-enders after Iqbal Qasim retired hurt, hit by Bob Willis, at Edgbaston [1].
+- **The captaincy revolt, 1982.** A March 1982 press report says he joined the senior players who refused to play under Javed Miandad's captaincy [6].
 
 ## Sources
 
@@ -130,3 +160,5 @@ Totals: 22 dismissals (18 catches, 4 stumpings); 87 runs at 21.75 [5].
 3. Wikipedia, "1975 Cricket World Cup squads", "1979 Cricket World Cup squads" and "1983 Cricket World Cup squads". https://en.wikipedia.org/wiki/1975_Cricket_World_Cup_squads ; https://en.wikipedia.org/wiki/1979_Cricket_World_Cup_squads ; https://en.wikipedia.org/wiki/1983_Cricket_World_Cup_squads. Accessed 3 December 2026.
 4. Cricket Country, "Wasim Bari: Keeper of Pakistan's fortunes", and Cricket Thrills, "Wasim Bari World Record 7 Catches vs New Zealand at Auckland in 1979" (via search results). https://www.cricketcountry.com/articles/wasim-bari-keeper-of-pakistan-rsquo-s-fortunes-24403 ; https://cricketthrills.com/wasim-bari-world-record-7-catches-auckland-1979. Accessed 3 December 2026.
 5. Cricinfo archive scorecards: 1975 Australia v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC75/AUS_PAK_WC75_ODI3_07JUN1975.html ; Pakistan v West Indies, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC75/PAK_WI_WC75_ODI8_11JUN1975.html ; Pakistan v Sri Lanka, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC75/PAK_SL_WC75_ODI12_14JUN1975.html ; 1979 Canada v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/CAN_PAK_WC79_ODI4_09JUN1979.html ; Pakistan v Australia, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/PAK_AUS_WC79_ODI7_13-14JUN1979.html ; England v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/ENG_PAK_WC79_ODI12_16JUN1979.html ; semi-final, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/WI_PAK_WC79_ODI-SEMI2_20JUN1979.html ; 1983 Pakistan v Sri Lanka, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_SL_WC83_ODI2_09JUN1983.html ; New Zealand v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/NZ_PAK_WC83_ODI6_11-12JUN1983.html ; Pakistan v England, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_ENG_WC83_ODI9_13JUN1983.html ; Pakistan v Sri Lanka, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_SL_WC83_ODI15_16JUN1983.html ; Pakistan v England, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_ENG_WC83_ODI17_18JUN1983.html ; Pakistan v New Zealand, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_NZ_WC83_ODI22_20JUN1983.html ; semi-final, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/PAK_WI_WC83_ODI-SEMI2_22JUN1983.html. Accessed 3 December 2026.
+6. Dawn, on the 1981–82 captaincy revolt; The Press (Papers Past), 2 March 1982 (via search results). https://www.dawn.com/news/990996 ; https://dynamic-rsnz.natlib.govt.nz/newspapers/CHP19820302.2.117. Accessed 29 December 2026.
+7. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Wasim Bari", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Wasim_Bari and https://en.wikipedia.org/wiki/Wasim_Bari. Measured 2026-12-29.

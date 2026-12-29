@@ -127,6 +127,35 @@ Notes on the tables:
 | Durability | 7/10 | Regular since 2021 with few injury absences reported |
 | Leadership | 6/10 | Seven wins, six defeats and a no-result as Delhi captain in 2025; India T20I vice-captain |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **53** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **56** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [10]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 24,154 views a month, December 2025 to November 2026 | 45% | 65 | 29.2 |
+| Sustained attention | 9,926 views in the median month since July 2015 | 30% | 54 | 16.3 |
+| Global reach | 17 Wikipedia language editions | 25% | 28 | 7.1 |
+| **Total** |  | 100% |  | **53** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Bowling 8, Match impact and balance 8, Versatility 8, Fielding 7 | 35% | 78 | 27.1 |
+| Career weight | 15 Tests, 79 ODIs, 116 T20Is | 25% | 80 | 20.0 |
+| Honours | winner's squad, 2024 T20 World Cup, 2025 Champions Trophy, 2026 T20 World Cup (20) | 25% | 20 | 5.0 |
+| Leadership and service | India T20I vice-captain; Delhi Capitals captain | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **56** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **First Indian spinner to 100 T20I wickets:** at Old Trafford, July 2026, in 98 matches [6]. Wikipedia dates this to July 2025, but the reports of the match date it to July 2026 [1][6].
@@ -167,6 +196,10 @@ Notes on the tables:
 - **The 2021 World Cup switch.** The BCCI said the selectors moved him from the 15 to the standby list after talking with the team management. Reports said he was not injured [3][4].
 - **Personal:** he married Meha Patel in Vadodara on 26 January 2023. Their son, Haksh, was born on 19 December 2024 [1].
 
+## Controversies
+
+- **No major controversy was found.** His only sanctions found were routine Rs 12 lakh fines for slow over-rates as Delhi Capitals captain, against Mumbai Indians in April 2025 and Punjab Kings in May 2026 [9].
+
 ## Sources
 
 All accessed 26 November 2026. "Snippet" means the page refused automated access, or was not opened, and the fact was read from search results.
@@ -179,3 +212,5 @@ All accessed 26 November 2026. "Snippet" means the page refused automated access
 6. Tribune India, "Axar Patel becomes first Indian spinner to take 100 T20I wickets"; MyKhel, "India vs England: Axar Patel becomes 4th Indian cricketer to take 100 wickets in T20Is"; NewsBytes, "Axar Patel gets to 300 wickets in T20s", 2026 (snippets). https://www.tribuneindia.com/news/sports/axar-patel-becomes-first-indian-spinner-to-take-100-t20i-wickets/ and https://www.mykhel.com/cricket/india-vs-england-axar-patel-becomes-4th-indian-cricketer-to-take-100-wickets-in-t20is-445223.html and https://www.newsbytesapp.com/news/sports/axar-patel-gets-to-300-wickets-in-t20s/story
 7. CricketAddictor, "Why Ravindra Jadeja was not picked in India's ODI squad for England series" and "Revealed: why Ravindra Jadeja and Axar Patel have not been selected in Test and ODI squad for Afghanistan series", 2026 (snippets). https://cricketaddictor.com/cricket-news/why-ravindra-jadeja-was-not-picked-in-indias-odi-squad-for-england-series-460652/ and https://cricketaddictor.com/cricket-news/revealed-why-ravindra-jadeja-and-axar-patel-have-not-been-selected-in-test-and-odi-squad-for-afghanistan-series-454086
 8. IPLT20.com, "Rishabh Pant and Kuldeep Yadav complete high-profile trade between DC and LSG", 23 June 2026. https://www.iplt20.com/news/4379/rishabh-pant-and-kuldeep-yadav-complete-high-profile-trade-between-dc-and-lsg
+9. The Tribune (India), "Axar Patel fined Rs 12 lakh for Delhi Capitals' slow over-rate against Mumbai Indians", April 2025; CricTracker, "Delhi Capitals captain Axar Patel fined for slow over-rate vs Punjab Kings", May 2026 (via search results). https://www.tribuneindia.com/news/cricket/axar-patel-fined-rs-12-lakh-for-delhi-capitals-slow-over-rate-against-mumbai-indians ; https://www.crictracker.com/cricket-news/ipl-2026-delhi-capitals-captain-axar-patel-fined-for-slow-over-rate-vs-punjab-kings/. Accessed 29 December 2026.
+10. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Axar Patel", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Axar_Patel and https://en.wikipedia.org/wiki/Axar_Patel. Measured 2026-12-29.

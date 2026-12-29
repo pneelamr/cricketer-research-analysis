@@ -95,6 +95,35 @@ The vulnerability row is an inference from his record: no source gives a selecto
 | Big-match impact | 4/10 | One wicket in two 1992 World Cup matches, both lost [6]. |
 | Batting and fielding contribution | 5/10 | 25* off 16 balls in a World Cup chase; 3 ODI catches [2][6]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **25** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **31** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [10]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 1,342 views a month, December 2025 to November 2026 | 45% | 31 | 14.0 |
+| Sustained attention | 1,022 views in the median month since July 2015 | 30% | 28 | 8.4 |
+| Global reach | 7 Wikipedia language editions | 25% | 12 | 2.9 |
+| **Total** |  | 100% |  | **25** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Control and economy 6, Wicket-taking threat 5, Durability and workload 5, Batting and fielding contribution 5 | 35% | 52 | 18.4 |
+| Career weight | 1 Test, 6 ODIs | 25% | 34 | 8.6 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | National selector 2023-2025 | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **31** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Shared debut with Shane Warne**, Sydney, 2 January 1992 [4][5].
@@ -105,6 +134,10 @@ The vulnerability row is an inference from his record: no source gives a selecto
 
 - **Coaching:** appointed coach of Jharkhand's Ranji Trophy side in May 2013; V Venkatram replaced him in 2014 after he told the Jharkhand association he was unavailable [8].
 - **National selector, 2023–2025.** Named to the senior men's selection committee on 7 January 2023 alongside Shiv Sundar Das, Salil Ankola and S Sharath, under chairman Chetan Sharma, and kept his place when Ajit Agarkar became chairman. Reports differ on whether he sat for East Zone or Central Zone [9]. He and S Sharath were replaced by Pragyan Ojha and RP Singh at the BCCI's annual general meeting on 28 September 2025 [9].
+
+## Controversies
+
+No notable controversy, sanction or disciplinary case was found, either in the sources used for this dossier or in a web search on 29 December 2026.
 
 ## Sources
 
@@ -117,3 +150,4 @@ The vulnerability row is an inference from his record: no source gives a selecto
 7. Cricinfo archive, "1991/92 World Cup: India averages". https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC92/AVS/WC92_AVS_IND.html. Accessed 2 December 2026.
 8. Business Standard (PTI), "Subroto Banerjee named coach of Jharkhand Ranji team", May 2013, and "V Venkatram to coach Jharkhand Ranji team", August 2014 (via search results). https://www.business-standard.com/article/pti-stories/subroto-banerjee-named-coach-of-jharkhand-ranji-team-113050600396_1.html ; https://www.business-standard.com/article/pti-stories/v-venkatram-to-coach-jharkhand-ranji-team-114083000785_1.html. Accessed 2 December 2026.
 9. ThePrint, "Chetan retained as chairman of selectors; Ankola, Das and Banerjee in panel", January 2023, and reports of the BCCI annual general meeting of 28 September 2025 (via search results). https://theprint.in/sport/chetan-retained-as-chairman-of-selectors-ankola-das-and-banerjee-in-panel/1303382/ ; https://www.insidesport.in/?p=1170045. Accessed 2 December 2026.
+10. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Subroto Banerjee", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Subroto_Banerjee and https://en.wikipedia.org/wiki/Subroto_Banerjee. Measured 2026-12-29.

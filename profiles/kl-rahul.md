@@ -129,6 +129,35 @@ Notes on the tables:
 | Fielding | 7/10 | 89 Test catches in 71 matches [1]. |
 | Leadership | 5/10 | Lost his only Test as captain, and India lost all three ODIs on his first tour as captain [12]. Later ODI series went better, including 2–1 wins in South Africa (2023–24) and against South Africa (2025) [1][13]. He declined the Delhi Capitals captaincy [15]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **66** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **54** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [40]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 61,973 views a month, December 2025 to November 2026 | 45% | 76 | 34.1 |
+| Sustained attention | 66,348 views in the median month since July 2015 | 30% | 77 | 23.0 |
+| Global reach | 22 Wikipedia language editions | 25% | 37 | 9.2 |
+| **Total** |  | 100% |  | **66** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Versatility across formats and conditions 9, Technique and shot range 8, Big-match impact 7, Fielding 7 | 35% | 78 | 27.1 |
+| Career weight | 71 Tests, 104 ODIs, 72 T20Is | 25% | 88 | 22.1 |
+| Honours | winner's squad, 2025 Champions Trophy (10) | 25% | 10 | 2.5 |
+| Leadership and service | Captained India in one Test and in ODI series; IPL captain | 15% | 50 | 7.5 |
+| Conduct | Suspended and fined over remarks on a chat show, 2019 (-3); fines in 2021 (ICC) and 2022 (IPL) (-2) | deduction | - | -5 |
+| **Total** |  | 100% |  | **54** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 Status checked 26 November 2026.
@@ -163,9 +192,16 @@ Status checked 26 November 2026.
 
 ## Off-field and context
 
-- ***Koffee with Karan,* 2019.** The BCCI suspended him and Hardik Pandya over comments on the chat show, and lifted the suspension on 24 January 2019 [1].
 - **Injuries:** a shoulder injury that cost him the 2017 IPL; sports-hernia surgery; the 2023 IPL injury; and an injury that ruled him out of the rest of the 2024 home series against England [1][25].
 - **Family:** he married actor Athiya Shetty on 23 January 2023. Their daughter was born on 24 March 2025 [1].
+
+## Controversies
+
+- ***Koffee with Karan,* 2019.** The BCCI suspended him and Hardik Pandya over comments on the chat show, and lifted the suspension on 24 January 2019 [1].
+- **Fine, 2019.** The BCCI ombudsman later fined him and Hardik Pandya Rs 20 lakh each over the programme [36].
+- **Conduct fines, 2021 and 2022.** The ICC fined him 15% of his match fee for dissent in a Test against England in 2021, and the IPL 20% for a code-of-conduct breach in 2022 [37].
+- **Prasad's criticism, February 2023.** The former India bowler Venkatesh Prasad repeatedly attacked his place in the Test side on social media, leading to a public argument with Aakash Chopra, who defended Rahul [38].
+- **The Goenka exchange, May 2024.** After Lucknow lost by ten wickets to Hyderabad, cameras showed the owner, Sanjiv Goenka, berating him on the field. Goenka was widely criticised; Lucknow's assistant coach, Lance Klusener, called it a "storm in a tea cup" [39].
 
 ## Sources
 
@@ -206,3 +242,8 @@ Accessed 26 November 2026. "(snippet)" means the figures were read from search-r
 33. Wisden, "Time running out for KL Rahul, T20I batter"; Wisden, "On days when Rahul and Rohit are good, they're really good", 2021 (snippets). https://wisden.com/stories/time-running-out-kl-rahul-t20i-batter and https://wisden.com/series-stories/t20-world-cup-2021/on-days-when-rahul-and-rohit-are-good-theyre-really-good
 34. CricTracker, "Like it or not, KL Rahul has to adopt India's aggressive approach" (snippet). https://www.crictracker.com/cricket-analysis/like-it-or-not-kl-rahul-has-to-adopt-indias-aggressive-approach/
 35. Telangana Today, "Pant, Gill drop to eighth and 10th in Test rankings", 11 November 2026; Aaj Tak Test batting rankings table, October 2026 (snippets). https://telanganatoday.com/pant-gill-drop-to-eighth-and-10th-in-test-rankings and https://www.aajtak.in/live-score/cricket/test-batting-player-ranking
+36. The Tribune (India), "Pandya, Rahul slapped Rs 20 lakh fine", 2019 (via search results). https://www.tribuneindia.com/news/archive/sport/pandya-rahul-slapped-rs-20-lakh-fine-761339. Accessed 29 December 2026.
+37. India Blooms, "KL Rahul fined for breaching ICC Code of Conduct", 2021; "KL Rahul fined 20 pct of match fee for breaching IPL Code of Conduct", 2022 (via search results). https://www.indiablooms.com/sports/kl-rahul-fined-for-breaching-icc-code-of-conduct/details ; https://www.indiablooms.com/sports/lucknow-super-giants-skipper-kl-rahul-fined-20-pct-of-match-fee-for-breaching-ipl-code-of-conduct/details. Accessed 29 December 2026.
+38. Wisden, report on the Venkatesh Prasad and Aakash Chopra social media feud over KL Rahul, February 2023 (via search results). https://www.wisden.com/series/australia-in-india-2022/cricket-news/venkatesh-prasad-aakash-chopra-vile-video-social-media-feud-kl-rahul. Accessed 29 December 2026.
+39. The News Minute, "LSG owner Goenka draws flak after video of post-match chat with KL Rahul goes viral"; ETV Bharat, "Klusener downplays Goenka's public outburst", May 2024 (via search results). https://www.thenewsminute.com/news/lsg-owner-goenka-draws-flak-after-video-of-post-match-chat-with-kl-rahul-goes-viral ; https://www.etvbharat.com/en/!sports/its-storm-in-a-tea-cup-klusener-downplays-goenkas-public-outburst-on-kl-rahul-enn24051308151. Accessed 29 December 2026.
+40. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "KL Rahul", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=KL_Rahul and https://en.wikipedia.org/wiki/KL_Rahul. Measured 2026-12-29.

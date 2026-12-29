@@ -88,6 +88,35 @@ Yasir Arafat was called up to the 2007 squad with Mohammad Sami as a replacement
 | Durability | 7/10 | 207 first-class and 256 List A matches [1]. |
 | Domestic record | 8/10 | 790 first-class wickets at 24.08 [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **24** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **41** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [5]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 992 views a month, December 2025 to November 2026 | 45% | 28 | 12.5 |
+| Sustained attention | 1,071 views in the median month since July 2015 | 30% | 29 | 8.6 |
+| Global reach | 8 Wikipedia language editions | 25% | 13 | 3.3 |
+| **Total** |  | 100% |  | **24** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Versatility 8, Domestic record 8, Durability 7, Bowling 5 | 35% | 70 | 24.5 |
+| Career weight | 3 Tests, 11 ODIs, 13 T20Is | 25% | 50 | 12.5 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | Surrey bowling coach | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **41** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Five wickets in six balls**, Rawalpindi v Faisalabad, 2004, the fourth such instance in first-class cricket according to Wikipedia [1].
@@ -100,8 +129,14 @@ Yasir Arafat was called up to the 2007 squad with Mohammad Sami as a replacement
 - **ECB Level 4.** The first former Pakistan Test cricketer to complete the ECB's level 4 coaching course, reported by Geo Super in January 2023 [1].
 - **South Africa, 2025.** Wikipedia says he joined South Africa's men's team as a mentor for the 2025 Champions Trophy; no news report of it was found, so this is unconfirmed [1].
 
+## Controversies
+
+- **Criticism of the PCB.** In 2020 he said Pakistan selection had favoured players with connections and that seniors made newcomers feel unwelcome. In September 2024 he called the board "a circus" over its scheduling [4]. No sanction or dispute over his own conduct was found.
+
 ## Sources
 
 1. Wikipedia, "Yasir Arafat (cricketer)" (infobox cites CricInfo, 9 November 2019). https://en.wikipedia.org/wiki/Yasir_Arafat_(cricketer). Accessed 25 December 2026.
 2. CricketCountry, "Yasir Arafat: a bright Pakistani talent who turned to T20 leagues"; ESPNcricinfo profile (via search results). https://www.cricketcountry.com/articles/yasir-arafat-a-bright-pakistani-talent-who-turned-to-t20-leagues-110106 ; https://www.espncricinfo.com/player/yasir-arafat-43654. Accessed 25 December 2026.
 3. cricketweb.net StatsSpider scorecards of Pakistan's 2007 World Cup matches. https://www.cricketweb.net/statsspider/oneday/2531.php ; https://www.cricketweb.net/statsspider/oneday/2539.php ; https://www.cricketweb.net/statsspider/oneday/2547.php. Accessed 25 December 2026.
+4. Wisden, "Other cricketers were fast-tracked: Yasir Arafat on favouritism in Pakistan cricket", 2020; Cricket Pakistan, "'PCB is a circus'", September 2024 (via search results). https://www.wisden.com/cricket-news/other-cricketers-were-fast-tracked-yasir-arafat-favouritism-pakistan-cricket ; https://cricketpakistan.com.pk/en/news/amp/pcb-is-a-circus-former-pakistan-pacer-slams-board-ahead-of-champions-c. Accessed 29 December 2026.
+5. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Yasir Arafat (cricketer)", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Yasir_Arafat_(cricketer) and https://en.wikipedia.org/wiki/Yasir_Arafat_(cricketer). Measured 2026-12-29.

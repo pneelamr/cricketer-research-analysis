@@ -71,7 +71,7 @@ Notes on the tables:
 - **IPL arrival, 2016–2017.** Mumbai Indians bought him for Rs 2 crore at the 2016 auction [1]. In the 2017 final against Rising Pune Supergiant at Hyderabad he top-scored with 47 in a total of 129/8. Mumbai won by one run, and he was Player of the Match [16].
 - **India call-up, 2018.** He made his T20I debut against West Indies at Kolkata in November 2018 [1]. Later that month, in the third T20I in Australia, he took 4/36 and was Player of the Match [1].
 - **Mumbai's titles.** He won the IPL with Mumbai Indians in 2017, 2019 and 2020 [13].
-- **January 2021.** His father died during the Syed Mushtaq Ali Trophy, and he left Baroda's bio-bubble mid-tournament [28]. Earlier in the same tournament, vice-captain Deepak Hooda walked out of the squad after a dispute with him (see Off-field) [21]. In the Vijay Hazare Trophy a few weeks later, as captain, he made 133 not out against Chhattisgarh [25].
+- **January 2021.** His father died during the Syed Mushtaq Ali Trophy, and he left Baroda's bio-bubble mid-tournament [28]. Earlier in the same tournament, vice-captain Deepak Hooda walked out of the squad after a dispute with him (see Controversies) [21]. In the Vijay Hazare Trophy a few weeks later, as captain, he made 133 not out against Chhattisgarh [25].
 - **ODI debut, March 2021.** Against England at Pune he made 58 not out from 31 balls, reaching fifty in 26. That was then the fastest fifty on ODI debut [17]. India won by 66 runs [17]. He broke down in his post-match interview and dedicated the innings to his late father [19].
 - **Sri Lanka, July 2021.** On a tour by a second-string India side, he tested positive for Covid-19 on 27 July. The second T20I was put back a day, and eight close contacts were isolated [20]. He has not played for India since [1].
 - **Lucknow, 2022–2024.** Lucknow Super Giants bought him for Rs 8.25 crore in 2022 [1]. When KL Rahul was injured on 1 May 2023 he took over as captain for the rest of the season [22]. He was out first ball in his first match as captain, which was washed out [22]. LSG reached the playoffs but lost the Eliminator to Mumbai by 81 runs, and he took the blame for the collapse [23].
@@ -119,6 +119,36 @@ Notes on the tables:
 | Durability | 7/10 | 158 IPL matches over eleven seasons [6]. Injuries delayed his first-class career and cost him the 2017–18 Ranji season [26]. |
 | Leadership | 6/10 | Long-serving Baroda captain [1][30]. Took LSG to the 2023 playoffs, where they lost the Eliminator by 81 runs [23]. The 2021 Hooda dispute happened under his captaincy [21]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **50** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **39** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [36]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 17,090 views a month, December 2025 to November 2026 | 45% | 61 | 27.3 |
+| Sustained attention | 15,692 views in the median month since July 2015 | 30% | 60 | 17.9 |
+| Global reach | 12 Wikipedia language editions | 25% | 20 | 5.0 |
+| **Total** |  | 100% |  | **50** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Match impact and balance 8, Bowling 7, Durability 7, Batting 6 | 35% | 70 | 24.5 |
+| Career weight | 5 ODIs, 19 T20Is | 25% | 43 | 10.7 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | Captain of Baroda | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **39** |
+
+- **Not counted against the player:** the 2020 customs seizure, for which no finding against him was found.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 Status checked 25 November 2026.
@@ -146,14 +176,18 @@ Status checked 25 November 2026.
 
 ## Off-field and context
 
+- **Covid-19, July 2021.** His positive test in Sri Lanka delayed the second T20I and sent eight close contacts into isolation [20].
+- **Family.** His father died in January 2021 [28]. He married Pankhuri Sharma on 27 December 2017. They have two sons: Kavir, born 18 July 2022, and Vayu, born 21 April 2024 [1].
+- **Account hack, January 2022.** His Twitter account was hacked and used to post Bitcoin-scam tweets. He later apologised [1].
+
+## Controversies
+
+- **Mumbai airport, November 2020.** Returning from the IPL in the UAE on 12 November 2020, he was stopped by the Directorate of Revenue Intelligence over undeclared valuables. Luxury watches, reported as worth about Rs 1 crore, were seized and the case passed to airport customs [35]. Reports differ on whether he paid a fine that night, and no final customs ruling was found.
 - **Deepak Hooda dispute, January 2021.** Vice-captain Hooda walked out of Baroda's Syed Mushtaq Ali Trophy squad on 9 January 2021.
   - In an email to the Baroda Cricket Association he accused Pandya of abusive language and of threatening his career [1][21]. These were allegations; no finding against Pandya was reported.
   - The BCA sought explanations from Pandya, the head coach and the team manager, then suspended Hooda for the rest of the 2020–21 season for indiscipline [21].
   - Irfan Pathan called the BCA's initial response "shocking and disheartening" [21].
   - The BCA said Hooda could return for 2021–22 [21]. Hooda is in the Baroda squad that Pandya captains in the 2026–27 Syed Mushtaq Ali Trophy [30].
-- **Covid-19, July 2021.** His positive test in Sri Lanka delayed the second T20I and sent eight close contacts into isolation [20].
-- **Family.** His father died in January 2021 [28]. He married Pankhuri Sharma on 27 December 2017. They have two sons: Kavir, born 18 July 2022, and Vayu, born 21 April 2024 [1].
-- **Account hack, January 2022.** His Twitter account was hacked and used to post Bitcoin-scam tweets. He later apologised [1].
 
 ## Sources
 
@@ -193,3 +227,5 @@ Accessed 25 November 2026. "(snippet)" means the figures were read from search-r
 32. NewsBytes, "Krunal Pandya completes 100 wickets in IPL: decoding his stats" and "Krunal Pandya hammers his 3rd half-century in IPL: key stats", 2026 (snippets). https://www.newsbytesapp.com/news/sports/krunal-pandya-gets-to-this-bowling-milestone-in-ipl/story and https://www.newsbytesapp.com/news/sports/krunal-pandya-shines-with-half-century-versus-mi-in-ipl-2026/story
 33. Asianet Newsable, "Krunal Pandya's great IPL run fuels his ambition for 2027 World Cup", 2026 (snippet). https://newsable.asianetnews.com/sports/krunal-pandyas-great-ipl-run-fuels-his-ambition-for-2027-world-cup-articleshow-kczoxgg
 34. Outlook India, "MI vs RCB, IPL 2026: Krunal Pandya opens up on surprise bouncers, credits gut feeling for success" (snippet). https://www.outlookindia.com/sports/cricket/ipl-2026-mi-vs-rcb-krunal-pandya-bouncer-strategy
+35. ThePrint (PTI), "Cricketer Krunal Pandya detained at Mumbai airport for allegedly carrying undisclosed gold"; The Free Press Journal, on the seized watches, November 2020 (via search results). https://theprint.in/sport/cricketer-krunal-pandya-detained-at-mumbai-airport-for-allegedly-carrying-undisclosed-gold/543121 ; https://www.freepressjournal.in/sports/luxury-watches-worth-rs-1-crore-seized-from-krunal-pandya-at-mumbai-airport-here-is-how-much-he-will-have-to-pay-in-customs-duty-fine. Accessed 29 December 2026.
+36. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Krunal Pandya", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Krunal_Pandya and https://en.wikipedia.org/wiki/Krunal_Pandya. Measured 2026-12-29.

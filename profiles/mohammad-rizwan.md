@@ -102,6 +102,35 @@ Totals: 395 runs at 65.83, strike rate 95.41, one hundred and one fifty; 11 catc
 | Fitness and durability | 7/10 | 256 internationals; played the 2021 semi-final straight from intensive care [5][6]. |
 | Leadership and tactical input | 6/10 | 2021 PSL title; series win in Australia; removed in 2025 [1][2][4]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **47** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **66** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [11]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 11,740 views a month, December 2025 to November 2026 | 45% | 56 | 25.4 |
+| Sustained attention | 7,535 views in the median month since July 2015 | 30% | 51 | 15.4 |
+| Global reach | 14 Wikipedia language editions | 25% | 23 | 5.8 |
+| **Total** |  | 100% |  | **47** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Batting in white-ball cricket 8, Glovework 7, Fitness and durability 7, Batting in Tests 6 | 35% | 70 | 24.5 |
+| Career weight | 47 Tests, 103 ODIs, 106 T20Is | 25% | 86 | 21.6 |
+| Honours | ICC annual or decade award (20); Wisden Cricketer of the Year (20) | 25% | 40 | 10.0 |
+| Leadership and service | White-ball captain 2024-25; led Pakistan in two Tests | 15% | 75 | 11.2 |
+| Conduct | PSL fine, 2025 (-1) | deduction | - | -1 |
+| **Total** |  | 100% |  | **66** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Most T20I runs in a calendar year:** 1,326 in 2021 [1].
@@ -121,8 +150,14 @@ Totals: 395 runs at 65.83, strike rate 95.41, one hundred and one fifty; 11 catc
 ## Off-field and context
 
 - **Captaincy changes, 2024–2025.** The PCB's statement removing him as ODI captain did not mention him by name or give a reason [4].
+
+## Controversies
+
 - **Brisbane, November 2019.** He was involved in a no-ball dispute over a third-umpire decision in the first Test against Australia, then made 95 in the second innings [1].
-- No sanctions are recorded in the sources consulted.
+- **Prayer and the Gaza dedication, October 2023.** At the World Cup in India a lawyer complained to the ICC about his praying on the field at Hyderabad. He also dedicated his hundred against Sri Lanka to the people of Gaza. The ICC was reported to have decided the dedication was outside its remit [7].
+- **PSL fine, April 2025.** He and Colin Munro were each fined 30% of their match fees for an argument after Munro appeared to accuse Iftikhar Ahmed of throwing [8].
+- **Central contract, October 2025.** He was reported to have declined to sign after being moved from Category A to B, and to have asked why he had been dropped from the T20I side [9]. How this ended was not found.
+- **Dressing-room leaks inquiry, 2026.** He and Imam-ul-Haq were among seven players sent home from the England tour after the Lord's Test. Pakistan's National Cyber Crime Investigation Agency then questioned both over alleged dressing-room leaks and examined their phones and finances. Initial checks were reported to have found nothing significant; Rizwan asked in writing why he had been summoned [10]. No final finding was found.
 
 ## Sources
 
@@ -132,3 +167,8 @@ Totals: 395 runs at 65.83, strike rate 95.41, one hundred and one fifty; 11 catc
 4. ESPNcricinfo, October 2025; Dawn; The Star, "Afridi replaces Rizwan as Pakistan ODI captain", 21 October 2025 (via search results). https://www.espncricinfo.com/ci/content/story/1508025.html ; https://www.dawn.com/news/1950184 ; https://www.thestar.com.my/sport/cricket/2025/10/21/cricket-afridi-replaces-rizwan-as-pakistan-odi-captain. Accessed 25 December 2026.
 5. ESPNcricinfo player profile; Wisden, "Dropped Pakistan stalwart Mohammad Rizwan continues fine T20 form with match-winning 85 in CPL", 2025; cricket.one; India TV (via search results). https://www.espncricinfo.com/player/mohammad-rizwan-323389 ; https://www.wisden.com/amp/series/cpl-2025/cricket-news/dropped-pakistan-stalwart-mohammad-rizwan-continues-fine-t20-form-with-match-winning-85-in-cpl ; https://cricket.one/cricket-analysis/analysing-mohammad-rizwans-t20i-numbers-the-data-which-justifies-his-asia-cup-snub/68b04bc87da7f77e4c996e3b ; https://www.indiatvnews.com/topic/mohammad-rizwan. Accessed 25 December 2026.
 6. Dawn, "'Massive respect': Rizwan the 'warrior' went from ICU to half-century in Pak vs Aus semi-final", November 2021; ESPN (via search results). https://www.dawn.com/news/1657658 ; https://africa.espn.com/cricket/story/_/id/32611944/t20-world-cup-pakistan-mohammad-rizwan-spent-two-nights-icu-semi-final-australia. Accessed 25 December 2026.
+7. Arab News, "Indian lawyer calls for 'strict action' against Pakistan's Rizwan for praying during match, supporting Palestine", October 2023 (via search results). https://www.arabnews.pk/node/2392111. Accessed 29 December 2026.
+8. ESPNcricinfo, "Colin Munro, Mohammad Rizwan fined after chucking gesture at Iftikhar Ahmed sparks altercation", April 2025 (via search results). https://global.espn.com/cricket/story/_/id/44834500/psl-2025-colin-munro-mohammad-rizwan-fined-chucking-gesture-iftikhar-ahmed-sparks-altercation. Accessed 29 December 2026.
+9. Geo News, "Rizwan yet to sign central contract, makes 'certain demands'", October 2025 (via search results). https://www.geo.tv/latest/630947-rizwan-yet-to-sign-central-contract-makes-certain-demands. Accessed 29 December 2026.
+10. Yahoo Sports, "Pakistan dressing-room leaks probe: Mohammad Rizwan and Imam-ul-Haq questioned by NCCIA"; Khaleej Times, "From dressing-room leaks to phone checks", 2026 (via search results). https://sports.yahoo.com/articles/pakistan-dressing-room-leaks-probe-075639352.html ; https://www.khaleejtimes.com/sports/cricket/from-dressing-room-leaks-to-phone-checks-more-trouble-for-imam-rizwan. Accessed 29 December 2026.
+11. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Mohammad Rizwan", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Mohammad_Rizwan and https://en.wikipedia.org/wiki/Mohammad_Rizwan. Measured 2026-12-29.

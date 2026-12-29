@@ -88,6 +88,35 @@ Totals: 112 runs at 37.33, strike rate 123; 9 catches [4].
 | Fitness and durability | 5/10 | 32 Tests across nine years [2]. |
 | Leadership and tactical input | 4/10 | No captaincy; later a selector [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **22** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **46** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [8]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 946 views a month, December 2025 to November 2026 | 45% | 27 | 12.2 |
+| Sustained attention | 653 views in the median month since July 2015 | 30% | 23 | 6.8 |
+| Global reach | 7 Wikipedia language editions | 25% | 12 | 2.9 |
+| **Total** |  | 100% |  | **22** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Glovework 7, Keeping to spin 7, Keeping to pace 6, Batting 6 | 35% | 65 | 22.8 |
+| Career weight | 32 Tests, 86 ODIs | 25% | 78 | 19.6 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | National selector | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **46** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Three stumpings in an ODI innings**, 1990, the first wicketkeeper to do it; joint record [1].
@@ -100,6 +129,10 @@ Totals: 112 runs at 37.33, strike rate 123; 9 catches [4].
 - **Customs.** Wikipedia says he serves as a principal appraiser in the Pakistan Customs Service [1].
 - **Karachi Kings.** A member of the PSL franchise's advisory board, according to Wikipedia, citing a 2016 source [1].
 
+## Controversies
+
+- **Headingley, 1987.** In the third Test against England he claimed a catch off Ian Botham after dropping the ball and picking it up from the ground. His captain, Imran Khan, remonstrated with him [7].
+
 ## Sources
 
 1. Wikipedia, "Saleem Yousuf". https://en.wikipedia.org/wiki/Saleem_Yousuf. Accessed 3 December 2026.
@@ -108,3 +141,5 @@ Totals: 112 runs at 37.33, strike rate 123; 9 catches [4].
 4. Cricinfo archive scorecards of Pakistan's 1987 World Cup matches, for example West Indies v Pakistan, Lahore, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC87/GROUP-B/WI_PAK_WC87_ODI9_16OCT1987.html , and the semi-final, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC87/AUS_PAK_WC87_ODI-SEMI1_04NOV1987.html ; tournament averages, https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC87/AVS/WC87_AVS_PAK.html. Accessed 3 December 2026.
 5. Cricinfo archive scorecards of Pakistan's 1992 World Cup matches, for example the final, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC92/PAK_ENG_WC92_ODI-FINAL_25MAR1992.html. Accessed 3 December 2026.
 6. Gulf News, "Saleem Yousuf bats for India-Pakistan action in Sharjah" (via search results). https://gulfnews.com/sport/cricket/saleem-yousuf-bats-for-india-pakistan-action-in-sharjah-1.1399408. Accessed 3 December 2026.
+7. ESPNcricinfo, photograph caption, England v Pakistan, third Test, Headingley, 2 July 1987 (via search results). https://www.espncricinfo.com/cricketers/saleem-yousuf-42626/photos. Accessed 29 December 2026.
+8. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Saleem Yousuf", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Saleem_Yousuf and https://en.wikipedia.org/wiki/Saleem_Yousuf. Measured 2026-12-29.

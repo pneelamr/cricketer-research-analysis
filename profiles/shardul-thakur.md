@@ -153,6 +153,35 @@ Notes on the tables:
 | Durability and workload | 6/10 | Injured on Test debut and during the 2021 England tour, but a regular since |
 | Leadership | 5/10 | Mumbai Ranji captain 2025–26; no record of results found |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **44** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **44** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [12]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 7,127 views a month, December 2025 to November 2026 | 45% | 51 | 22.8 |
+| Sustained attention | 9,183 views in the median month since July 2015 | 30% | 54 | 16.1 |
+| Global reach | 13 Wikipedia language editions | 25% | 22 | 5.4 |
+| **Total** |  | 100% |  | **44** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Big-match impact 8, Wicket-taking threat 7, Batting 6, Durability and workload 6 | 35% | 68 | 23.6 |
+| Career weight | 13 Tests, 47 ODIs, 25 T20Is | 25% | 70 | 17.4 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | Mumbai Ranji Trophy captain, 2025-26 | 15% | 25 | 3.8 |
+| Conduct | IPL fine, 2022 (-1) | deduction | - | -1 |
+| **Total** |  | 100% |  | **44** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Best Test figures:** 7 for 61 against South Africa at Johannesburg, January 2022 (8 for 108 in the match) [1].
@@ -182,6 +211,11 @@ Notes on the tables:
   - His Test debut ended after 10 balls with a groin injury, and he missed two Tests of the 2021 England series through injury [1].
 - **Personal:** he married Mittali Parulkar on 27 February 2023, after an engagement in November 2021 [1].
 
+## Controversies
+
+- **The No. 10 shirt, 2017.** He made his India debut in the number associated with Sachin Tendulkar and was criticised by fans. He said a numerologist had suggested it, and changed to 54; the BCCI unofficially retired the number that November [1][10].
+- **IPL fine, April 2022.** Fined 50% of his match fee for his part in Delhi Capitals' protest over a no-ball against Rajasthan Royals [11].
+
 ## Sources
 
 All accessed 26 November 2026. "Snippet" means the page refused automated access, or was not opened, and the fact was read from search results.
@@ -195,3 +229,6 @@ All accessed 26 November 2026. "Snippet" means the page refused automated access
 7. Cricket.com, "Miyan magic, sublime Shubman and end of road for Shardul: key takeaways from India's thrilling England tour", August 2025; CricTracker, "'I wasn't utilised properly in England' - Shardul Thakur feels he deserved more opportunities", July 2026 (snippets). https://www.cricket.com/news/miyan-magic-sublime-shubman-and-end-of-road-for-shardul-key-takeaways-from-indias-thrilling-england-tour-852025-1754412965189 and https://www.crictracker.com/cricket-news/i-wasnt-utilised-properly-in-england-shardul-thakur-feels-he-deserved-more-opportunities-5346/
 8. Gulf News, "Shardul Thakur's redemption arc: from IPL reject to Purple Cap holder", 2025 (snippet). https://gulfnews.com/sport/cricket/ipl/shardul-thakur-s-redemption-arc-from-ipl-reject-to-purple-cap-holder-1.500075750
 9. CricketAddictor, "Shardul Thakur breaks silence on Hardik Pandya MI fallout rumours with stunning 'some discussions are right' comment", 2026 (snippet). https://cricketaddictor.com/cricket-news/shardul-thakur-breaks-silence-on-hardik-pandya-mi-fallout-rumours-with-stunning-some-discussions-are-right-comment-451799/
+10. Deccan Chronicle, "Shardul Thakur debuts with Sachin Tendulkar's iconic no.10 jersey, bashed on Twitter", 1 September 2017 (via search results). https://www.deccanchronicle.com/sports/cricket/010917/shardul-thakur-faces-the-wrath-of-fans-on-twitter-due-to-sachin-tendulkar-heres-why.html. Accessed 29 December 2026.
+11. Deccan Herald, "Pant, Thakur penalised over no-ball controversy", 23 April 2022 (via search results). https://www.deccanherald.com/sports/pant-thakur-penalised-over-no-ball-controversy-1103216.html. Accessed 29 December 2026.
+12. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Shardul Thakur", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Shardul_Thakur and https://en.wikipedia.org/wiki/Shardul_Thakur. Measured 2026-12-29.

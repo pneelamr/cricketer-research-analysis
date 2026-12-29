@@ -103,6 +103,36 @@ Totals: 51 runs; no wickets for 46 runs; 3 catches [3].
 | Fielding | 7/10 | 88 international catches, 42 of them in Tests [1]. |
 | Leadership | 5/10 | A series win in West Indies; replaced in October 2026 [1][2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **36** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **53** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [8]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 12,722 views a month, December 2025 to November 2026 | 45% | 57 | 25.8 |
+| Sustained attention | 443 views in the median month since July 2015 | 30% | 18 | 5.5 |
+| Global reach | 10 Wikipedia language editions | 25% | 17 | 4.2 |
+| **Total** |  | 100% |  | **36** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Batting 7, Match impact and balance 7, Fielding 7, Versatility 6 | 35% | 68 | 23.6 |
+| Career weight | 28 Tests, 55 ODIs, 52 T20Is | 25% | 77 | 19.3 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | T20I captain from late 2024 to October 2026 | 15% | 75 | 11.2 |
+| Conduct | ICC reprimand, 2026 (-1) | deduction | - | -1 |
+| **Total** |  | 100% |  | **53** |
+
+- **Not counted against the player:** a 2024 PCB fine for returning late to the hotel, which was reported to have been refunded.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **134 in Pakistan's highest successful ODI chase** (352), v South Africa, February 2025 [1].
@@ -119,7 +149,12 @@ Totals: 51 runs; no wickets for 46 runs; 3 catches [3].
 ## Off-field and context
 
 - **Captaincy confusion:** the Wikipedia article's lead says both that he "previously captained" the T20I side and that he "is currently captain"; reports from October 2026 confirm the change [1][2].
-- No sanctions are recorded in the sources consulted.
+
+## Controversies
+
+- **Late return to the team hotel, November 2024.** Reports in March 2025 said the PCB had fined him, Abdullah Shafique and Saim Ayub Rs 500,000 each on the white-ball tour of Australia, and later returned the money [5].
+- **Asia Cup, September 2025.** He was Pakistan's captain when India declined to shake hands and, after the final, refused the trophy from the PCB chairman, Mohsin Naqvi. He said India had disrespected cricket, and was reported to have flung down his runners-up cheque [6].
+- **Dhaka run-out, March 2026.** In the second ODI he was run out by Mehidy Hasan Miraz while out of his ground and about to pick up the ball. He threw down his gloves and helmet, and the ICC reprimanded him and gave him a demerit point [7].
 
 ## Sources
 
@@ -127,3 +162,7 @@ Totals: 51 runs; no wickets for 46 runs; 3 catches [3].
 2. Al Jazeera, "Sahibzada Farhan named Pakistan's T20 captain as Naseem Shah returns", 6 October 2026; Khaleej Times, "Pakistan replace Agha as T20I skipper ahead of Sri Lanka match" (via search results). https://www.aljazeera.com/sports/2026/10/6/sahibzada-farhan-named-pakistans-t20-captain-as-naseem-shah-returns ; https://www.khaleejtimes.com/sports/cricket/pakistan-replace-agha-t20i-skipper-sri-lanka-match. Accessed 25 December 2026.
 3. ESPN scorecards of Pakistan's 2023 World Cup matches. https://www.espn.com/cricket/series/8039/scorecard/1384422/utils , /1384426/utils , /1384435/utils. Accessed 25 December 2026.
 4. ICC, "Pakistan knocked out of T20WC despite thrilling win over Sri Lanka", 28 February 2026 (via search results). https://www.icc-cricket.com/tournaments/mens-t20-world-cup-2026/news/live-pakistan-shoot-for-semi-finals-in-sri-lanka-clash. Accessed 25 December 2026.
+5. The News, "Eight cricketers fined for violating code of conduct"; Cricket.com, "Why did PCB collect fines from Pakistan players and then return it?", March 2025 (via search results). https://thenews.com.pk/amp/1291863-eight-cricketers-fined-for-violating-code-of-conduct ; https://cricket.com/news/why-did-pcb-collect-fines-from-pakistan-players-and-then-return-it-3152025-1742040637743. Accessed 29 December 2026.
+6. Wisden, "Salman Ali Agha: India disrespecting cricket", September 2025; Business Today, "They are disrespecting cricket", 29 September 2025 (via search results). https://www.wisden.com/series/asia-cup-2025/cricket-news/salman-ali-agha-india-disrespecting-cricket-asia-cup-trophy-controversy ; https://www.businesstoday.in/sports/story/they-are-disrespecting-cricket-pak-captain-salman-agha-flings-cheque-in-frustration-after-india-snubs-pcb-chief-496062-2025-09-29. Accessed 29 December 2026.
+7. Dawn, "ICC reprimands Salman Ali Agha for breaching code of conduct in Bangladesh ODI", March 2026 (via search results). https://www.dawn.com/news/1981999. Accessed 29 December 2026.
+8. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Salman Ali Agha", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Salman_Ali_Agha and https://en.wikipedia.org/wiki/Salman_Ali_Agha. Measured 2026-12-29.

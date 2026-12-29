@@ -47,7 +47,7 @@ Notes on the tables:
 - **Kanpur, 1994.** In an ODI against West Indies he and Manoj Prabhakar added runs so slowly in a lost chase that both were investigated; Jayawant Lele's book records Mongia making 16 in nine overs, and Mongia denied Lele's allegations [1].
 - **Delhi, October 1996.** Sent in to open in the one-off Test against Australia, he made 152 on a slow, low turner; Ian Chappell praised its "skill, patience and concentration" [1].
 - **World Cups, 1996 and 1999.** He kept in 14 of India's 15 matches. See the section below.
-- **CBI report, 2000.** Named in the CBI's report on match-fixing, he was suspended by the BCCI pending its inquiry and later cleared (see Off-field and context) [3][4].
+- **CBI report, 2000.** Named in the CBI's report on match-fixing, he was suspended by the BCCI pending its inquiry and later cleared (see Controversies) [3][4].
 - **Last Test, March 2001.** He kept in the Calcutta Test that India won after following on against Australia. Wikipedia says he was then dropped amid dissent and match-fixing allegations [1].
 
 ## Azharuddin's World Cups
@@ -96,19 +96,51 @@ Total runs: 69 + 46 = 115; total dismissals: 16 [5].
 | Fitness and durability | 7/10 | 184 internationals in seven years [2]. |
 | Leadership and tactical input | 4/10 | No captaincy role recorded at international level. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **40** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **52** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [6]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 3,681 views a month, December 2025 to November 2026 | 45% | 43 | 19.3 |
+| Sustained attention | 5,364 views in the median month since July 2015 | 30% | 47 | 14.2 |
+| Global reach | 15 Wikipedia language editions | 25% | 25 | 6.2 |
+| **Total** |  | 100% |  | **40** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Glovework 8, Keeping to spin 8, Keeping to pace 7, Fitness and durability 7 | 35% | 75 | 26.2 |
+| Career weight | 44 Tests, 140 ODIs | 25% | 85 | 21.2 |
+| Honours | Arjuna Award (5) | 25% | 5 | 1.2 |
+| Leadership and service | Coached Thailand's national team | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **52** |
+
+- **Not counted against the player:** the match-fixing claim recorded in 2000, of which the BCCI's inquiry exonerated him.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **152 v Australia at Delhi**, October 1996, as a stand-in opener [1].
 - **Five catches in an ODI innings**, twice [1].
 - **1999 World Cup:** five dismissals v Zimbabwe at Leicester [5].
 - **Asia Cup winner** with India, 1995 [1].
+- **Also listed** in Wikipedia's award categories: the Arjuna Award [6].
 
 ## After playing
 
 - **Coaching:** coach of Thailand's national team, including at the 2004 ACC Trophy in Malaysia, and of Thailand's Under-19 side [1]. Wikipedia's categories also list him as a coach of Singapore, without detail [1].
 
-## Off-field and context
+## Controversies
 
+- **Kanpur, 1994.** He and Manoj Prabhakar were investigated for scoring too slowly in a lost chase against West Indies; Mongia has denied Jayawant Lele's later allegations about it [1].
 - **Match-fixing:** the CBI's report of November 2000 recorded Mohammad Azharuddin as saying Ajay Jadeja and Mongia had helped him fix matches; a source close to the matter called the claim "totally false" [3]. Mongia denied it, pointing out that he had not played in the two matches the report described as fixed [3]. The BCCI suspended him with four other players pending an inquiry by K Madhavan, a former CBI joint director, who exonerated him; the BCCI imposed no penalty on him [3][4].
 
 ## Sources
@@ -118,3 +150,4 @@ Total runs: 69 + 46 = 115; total dismissals: 16 [5].
 3. ESPNcricinfo, "Mongia denies match-fixing charges" and "CBI report on match-fixing tabled in Lok Sabha", 2000 (via search results). https://www.espncricinfo.com/story/mongia-denies-match-fixing-charges-91593 ; https://www.espncricinfo.com/story/cbi-report-on-match-fixing-tabled-in-lok-sabha-102145. Accessed 2 December 2026.
 4. ESPNcricinfo, "How the match-fixing drama unfolded", parts 9 and 10, and Cricinfo India news, July 2001 (via search results). https://espncricinfo.com/story/how-the-match-fixing-drama-unfolded-part-9-93747 ; https://www.espncricinfo.com/story/how-the-match-fixing-drama-unfolded-part-10-91958 ; https://i.imgci.com/link_to_database/ARCHIVE/CRICKET_NEWS/2001/JUL/229084_IND_31JUL2001.html. Accessed 2 December 2026.
 5. Cricinfo archive scorecards of India's World Cup matches, 1996 and 1999, for example India v Zimbabwe, Leicester, 1999: https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC99/SCORECARDS/GROUP-A/IND_ZIM_WC99_ODI8_19MAY1999.html ; India v Sri Lanka, Taunton, 1999: https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC99/SCORECARDS/GROUP-A/IND_SL_WC99_ODI21_26MAY1999.html. Accessed 2 December 2026.
+6. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Nayan Mongia", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Nayan_Mongia and https://en.wikipedia.org/wiki/Nayan_Mongia. Measured 2026-12-29.

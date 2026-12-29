@@ -105,6 +105,37 @@ He also took 6 catches. As captain Pakistan won 14 of his 22 World Cup matches: 
 | Durability | 6/10 | A 21-year career, but the shin fracture took out most of 1983 to 1984 [1]. |
 | Leadership | 10/10 | 1992 World Cup; Pakistan's first series wins in India and England; 48 Tests and 139 ODIs as captain [1][5]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **90** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **92** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [16]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 164,799 views a month, December 2025 to November 2026 | 45% | 87 | 39.2 |
+| Sustained attention | 142,109 views in the median month since July 2015 | 30% | 85 | 25.6 |
+| Global reach | 87 Wikipedia language editions | 25% | 100 | 25.0 |
+| **Total** |  | 100% |  | **90** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Bowling 9, Match impact and balance 9, Versatility 8, Batting 7 | 35% | 82 | 28.9 |
+| Career weight | 88 Tests, 175 ODIs | 25% | 92 | 22.9 |
+| Honours | ICC Hall of Fame (50); Wisden Cricketer of the Year (20); Hilal-i-Imtiaz (20); Pride of Performance (10); PCB Hall of Fame (10); Wisden Leading Cricketer in the World (25); winner's squad, 1992 World Cup (10); 145 in all, capped at 100 | 25% | 100 | 25.0 |
+| Leadership and service | Pakistan captain for most of 1982-1992; won the 1992 World Cup | 15% | 100 | 15.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **92** |
+
+- **Not counted against the player:** the prison sentences passed since 2023, because some were overturned, others are under appeal, and the cases are politically contested; and the 1977-78 World Series Cricket ban, a contract dispute that the board lifted.
+- **Reading the popularity score:** much of this traffic comes from his time as prime minister, his imprisonment and the politics around it, not cricket.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **1992 World Cup winner**, Pakistan's first [1].
@@ -114,6 +145,7 @@ He also took 6 catches. As captain Pakistan won 14 of his 22 World Cup matches: 
 - **6 for 14 v India at Sharjah, 1985**, his best ODI figures and, per Wikipedia, the best ODI figures in a defeat [1].
 - **First World Cup century by a Pakistan batter:** 102* v Sri Lanka, Headingley, 16 June 1983 [4].
 - **Honours:** Wisden Cricketer of the Year 1983; International Cricketer of the Year 1989; ICC Hall of Fame (inducted 2009, ceremony at Lord's in 2010) [1][6].
+- **Also listed** in Wikipedia's award categories: the Pride of Performance, the Hilal-i-Imtiaz and Wisden's Leading Cricketer in the World (from its retrospective list) [16].
 
 ## After playing
 
@@ -124,12 +156,17 @@ He also took 6 catches. As captain Pakistan won 14 of his 22 World Cup matches: 
 
 ## Off-field and context
 
-- **Arrest and imprisonment.** Arrested in May 2023 and again in August 2023, he has been held in Adiala Jail, Rawalpindi, since then [1]. Convictions in the cypher and iddat cases in 2024 were later overturned [1].
-- **Al-Qadir Trust case.** On 17 January 2025 an accountability court sentenced him to 14 years for corrupt practices [7].
-- **Toshakhana-II case.** On 20 December 2025 a special court sentenced him and his wife, Bushra Bibi, to 17 years each over a jewellery set given by the Saudi crown prince [8]. The Islamabad High Court accepted their appeals for hearing in February 2026 [9].
 - **Health, 2026.** His family said he had lost most of the sight in his right eye, which the government disputed. In August 2026 the Supreme Court ordered a hospital examination, after which he was returned to jail [10].
 - **Former captains' appeals.** In February 2026, 14 former international captains, among them Michael Atherton, Nasser Hussain and Steve Waugh, wrote to Prime Minister Shehbaz Sharif about his health. A second letter in August 2026, signed by 21 or 22 former captains including Sunil Gavaskar, Kapil Dev and Clive Lloyd, asked for an independent medical assessment. No former Pakistan player signed either letter [11].
 - **Political standoff, October 2026.** Talks between PTI and the government collapsed over access to him, and on 11 October the federal government imposed emergency rule in Khyber Pakhtunkhwa, the province PTI governed [12].
+
+## Controversies
+
+- **World Series Cricket, 1977–78.** He was one of five Pakistan players banned after signing for Kerry Packer's competition, with Mushtaq Mohammad, Asif Iqbal, Majid Khan and Zaheer Abbas. They missed the 1978 tour of England; the board then lifted the ban, and they returned for the home series against India later that year [14].
+- **Ball-tampering and the 1996 libel case.** After he said he had occasionally scratched the ball and lifted the seam in county cricket [1], Ian Botham and Allan Lamb sued him for libel over an India Today interview, and Botham also over a newspaper report on ball-tampering. In July 1996 a London jury found for Imran, leaving the two with costs estimated at £500,000 [15].
+- **Arrest and imprisonment.** Arrested in May 2023 and again in August 2023, he has been held in Adiala Jail, Rawalpindi, since then [1]. Convictions in the cypher and iddat cases in 2024 were later overturned [1].
+- **Al-Qadir Trust case.** On 17 January 2025 an accountability court sentenced him to 14 years for corrupt practices [7].
+- **Toshakhana-II case.** On 20 December 2025 a special court sentenced him and his wife, Bushra Bibi, to 17 years each over a jewellery set given by the Saudi crown prince [8]. The Islamabad High Court accepted their appeals for hearing in February 2026 [9].
 - He says his imprisonment is politically motivated; the government denies this [1].
 
 ## Sources
@@ -147,3 +184,6 @@ He also took 6 catches. As captain Pakistan won 14 of his 22 World Cup matches: 
 11. Al Jazeera, "Imran Khan must be given immediate medical attention, cricket legends say", 17 February 2026, and "Give Imran Khan proper medical care, cricket legends urge Pakistani govt", 24 August 2026; Khaleej Times, "21 former cricket captains appeal to Pakistan over jailed Imran Khan's health care" (via search results). https://www.aljazeera.com/sports/2026/2/17/imran-khan-must-be-given-immediate-medical-attention-cricket-legends-say ; https://www.aljazeera.com/sports/2026/8/24/give-imran-khan-proper-medical-care-cricket-legends-urge-pakistani-govt ; https://www.khaleejtimes.com/world/asia/21-former-cricket-captains-appeal-pakistan-jailed-imran-khan-health-care. Accessed 3 December 2026.
 12. Al Jazeera, "Pakistan imposes emergency rule in province governed by Imran Khan's party", 11 October 2026, and The Nation, "PTI says no decision possible without Imran Khan as talks with govt collapse", 5 October 2026 (via search results). https://www.aljazeera.com/news/2026/10/11/pakistan-imposes-emergency-rule-in-khyber-pakhtunkhwa ; https://www.nation.com.pk/05-Oct-2026/pti-says-decision-possible-without-imran-khan-talks-govt-collapse. Accessed 3 December 2026.
 13. CricketArchive, article on Imran Khan and the 1992 World Cup, and cricket.com.au, 1992 World Cup feature (via search results). https://cricketarchive.com/Archive/Articles/6/6362.html ; https://www.cricket.com.au/news/3289622. Accessed 3 December 2026.
+14. Dawn, "After the 17-year-itch: The historic 1978 Indo-Pak cricket series"; ESPNcricinfo, "A Packer timeline" (via search results). https://www.dawn.com/news/1222441 ; https://www.espncricinfo.com/story/a-packer-timeline-233643. Accessed 29 December 2026.
+15. ESPNcricinfo, "Botham, Lamb lose libel case", 2 August 1996; "Imran pulls off great escape in libel case", 1 August 1996 (via search results). https://www.espncricinfo.com/story/botham-lamb-lose-libel-case-2-aug-1996-72087 ; https://www.espncricinfo.com/story/imran-pulls-off-great-escape-in-libel-case-1-aug-1996-72088. Accessed 29 December 2026.
+16. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Imran Khan", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Imran_Khan and https://en.wikipedia.org/wiki/Imran_Khan. Measured 2026-12-29.

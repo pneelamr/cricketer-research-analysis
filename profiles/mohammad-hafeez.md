@@ -53,7 +53,7 @@ Notes on the tables:
 - **2011 World Cup.** Opened in all eight matches: 215 runs and 8 wickets, including 61* in the quarter-final (see below) [2].
 - **Peak, 2011–2014.** Thirteen Player of the Match awards between 2011 and early 2013, according to Wikipedia; 105 v India at the 2012 Asia Cup in a 224 opening stand with Nasir Jamshed; three hundreds in one ODI series against Sri Lanka in December 2013 (122, 140*, 113*) [1].
 - **T20I captain, 2012–2014.** Appointed in May 2012 when Misbah-ul-Haq stood down; semi-finalist at the 2012 World Twenty20; resigned on 3 April 2014 after the group-stage exit at the 2014 World Twenty20, taking "the whole responsibility" [4].
-- **Bowling-action reports, 2014–2020.** Suspended in December 2014, 12 months in July 2015, again in 2017, and in county cricket in 2019; he was cleared each time (see Off-field) [5].
+- **Bowling-action reports, 2014–2020.** Suspended in December 2014, 12 months in July 2015, again in 2017, and in county cricket in 2019; he was cleared each time (see Controversies) [5].
 - **2015 World Cup.** Ruled out on 8 February 2015 with a calf injury and replaced by Nasir Jamshed [1].
 - **Tests, 2014–2018.** 178* against New Zealand at Sharjah in 2014 and a career-best 224 against Bangladesh at Khulna in 2015; he retired from Tests in December 2018 [1].
 - **Champions Trophy, 2017.** 57* off 37 balls in the final against India as Pakistan won [1].
@@ -112,7 +112,7 @@ Across all three: 483 runs at 28.41 (strike rate 82.71), 13 wickets at 33.54 (ec
 ## Playing style and technical profile
 
 - **Batting:** "a methodical top-order batter", according to Wikipedia; his early technique against seam in England had to adjust to playing "later and closer to the body" [1].
-- **Bowling:** off-spin, described as tight and flat in the part of the Wikipedia article read only through an automated summary. His action was reported repeatedly from 2014 to 2019 and remodelled (see Off-field) [1][5].
+- **Bowling:** off-spin, described as tight and flat in the part of the Wikipedia article read only through an automated summary. His action was reported repeatedly from 2014 to 2019 and remodelled (see Controversies) [1][5].
 - **Running:** the nickname "Snake of Sargodha", from his zigzag running between the wickets, dates from 2012 [1].
 - **Range:** his best format by average was Tests (37.64); his bowling was most effective in T20Is (61 wickets at 22.75) [1].
 
@@ -140,6 +140,36 @@ Across all three: 483 runs at 28.41 (strike rate 82.71), 13 wickets at 33.54 (ec
 | Durability | 7/10 | 18 years and 392 internationals, with injuries such as the one that cost him the 2015 World Cup [1]. |
 | Leadership | 4/10 | A semi-final in 2012, a group-stage exit in 2014; Pakistan lost every Test and four of five T20Is in his 2023–24 tours as team director [4][6]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **39** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **64** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [8]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 3,127 views a month, December 2025 to November 2026 | 45% | 41 | 18.5 |
+| Sustained attention | 6,294 views in the median month since July 2015 | 30% | 49 | 14.7 |
+| Global reach | 15 Wikipedia language editions | 25% | 25 | 6.2 |
+| **Total** |  | 100% |  | **39** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Batting 7, Match impact and balance 7, Versatility 7, Durability 7 | 35% | 70 | 24.5 |
+| Career weight | 55 Tests, 218 ODIs, 119 T20Is | 25% | 93 | 23.3 |
+| Honours | ICC Team of the Year (10); winner's squad, 2017 Champions Trophy (10) | 25% | 20 | 5.0 |
+| Leadership and service | T20I captain 2012-2014; team director and head coach 2023-24 | 15% | 75 | 11.2 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **64** |
+
+- **Not counted against the player:** suspensions for an illegal bowling action, which is a technical matter and not misconduct.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Three hundreds in one ODI series**, v Sri Lanka, December 2013 [1].
@@ -153,14 +183,15 @@ Across all three: 483 runs at 28.41 (strike rate 82.71), 13 wickets at 33.54 (ec
 - **Team director and head coach, 2023–24.** After the 2023 World Cup the PCB combined the roles of team director and head coach in him for the tours of Australia and New Zealand. Pakistan lost the Tests 3–0 and the T20Is 4–1; his role ended in mid-February 2024, described variously as a contract not renewed and as a resignation [6].
 - **Commentary:** Wikipedia lists a commentary career; it was read only through an automated summary [1].
 
-## Off-field and context
+## Controversies
 
+- **2012 friction:** after the 2012 World Twenty20 he was criticised over his part in selection, and the PCB set up a committee to monitor him on later tours [1].
 - **Bowling action** [5]:
   - December 2014: suspended after a report in the Tests against New Zealand; cleared on reassessment in April 2015.
   - July 2015: suspended for 12 months after a second report within 24 months; cleared again in November 2016.
   - 2017: reported again; cleared after reassessment at Loughborough in April 2018, on condition he reproduced the remodelled action.
   - August 2019: reported in the T20 Blast, which barred him from bowling in ECB competitions; cleared in February 2020 after a test in Lahore.
-- **2012 friction:** after the 2012 World Twenty20 he was criticised over his part in selection, and the PCB set up a committee to monitor him on later tours [1].
+- **Refusal to train with Mohammad Amir, December 2015.** He and Azhar Ali stayed away from a training camp because Amir, back from his spot-fixing ban, was there. Hafeez had already turned down a Bangladesh Premier League side that had signed Amir. The PCB chairman, Shaharyar Khan, warned of disciplinary action but expected them to return [7].
 
 ## Sources
 
@@ -170,3 +201,5 @@ Across all three: 483 runs at 28.41 (strike rate 82.71), 13 wickets at 33.54 (ec
 4. ESPNcricinfo, report of Hafeez's resignation as T20I captain, April 2014; Dawn, "Hafeez resigns from T20 captaincy" (via search results). https://www.espncricinfo.com/pakistan/content/story/733903.html ; https://www.dawn.com/news/1097508/hafeez-resigns-from-t20-captaincy. Accessed 25 December 2026.
 5. Dawn, "Hafeez free to bowl in ECB contests after action cleared", February 2020; ICC, "Mohammad Hafeez cleared to bowl in international cricket"; ESPNcricinfo, "Hafeez cleared to bowl in international cricket" (via search results). https://www.dawn.com/news/amp/1534071 ; https://www.icc-cricket.com/news/mohammad-hafeez-cleared-to-bowl-in-international-cricket ; https://www.espncricinfo.com/pakistan/content/story/864647.html. Accessed 25 December 2026.
 6. ESPNcricinfo, "Mohammad Hafeez stint as Pakistan team in charge cut short"; Dawn, "Hafeez out as team director", February 2024 (via search results). https://www.espncricinfo.com/story/mohammad-hafeez-stint-as-pakistan-team-in-charge-cut-short-1421436 ; https://www.dawn.com/news/1814532. Accessed 25 December 2026.
+7. Dawn, "Azhar, Hafeez 'boycott' training camp over Amir's inclusion", 24 December 2015; Sky Sports (via search results). https://www.dawn.com/news/1228533 ; https://www.skysports.com/cricket/news/12123/10109419/azhar-ali-and-mohammad-hafeez-unhappy-with-mohammad-amir-inclusion. Accessed 29 December 2026.
+8. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Mohammad Hafeez", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Mohammad_Hafeez and https://en.wikipedia.org/wiki/Mohammad_Hafeez. Measured 2026-12-29.

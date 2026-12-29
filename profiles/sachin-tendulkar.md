@@ -109,6 +109,35 @@ Notes on the tables:
 | Fielding | 6/10 | 256 catches in 664 internationals [2]. |
 | Captaincy and leadership | 4/10 | 4 wins in 25 Tests and 23 in 73 ODIs, and he resigned in 2000 [1][5]. His later influence counts in his favour: in 2007 he recommended MS Dhoni as captain [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **90** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **97** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [34]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 130,016 views a month, December 2025 to November 2026 | 45% | 84 | 38.0 |
+| Sustained attention | 210,194 views in the median month since July 2015 | 30% | 90 | 27.0 |
+| Global reach | 74 Wikipedia language editions | 25% | 100 | 25.0 |
+| **Total** |  | 100% |  | **90** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Technique and shot range 10, Longevity and durability 10, Consistency 9, Versatility across formats and conditions 9 | 35% | 95 | 33.2 |
+| Career weight | 200 Tests, 463 ODIs, 1 T20I | 25% | 100 | 25.0 |
+| Honours | ICC Hall of Fame (50); ICC annual or decade award (20); Wisden Leading Cricketer in the World x2 (50); Wisden Cricketer of the Year (20); player of the tournament at a world event (15); Bharat Ratna (20); Padma Vibhushan (20); Padma Shri (10); Khel Ratna (10); Arjuna Award (5); winner's squad, 2002 Champions Trophy (shared), 2011 World Cup (20); 240 in all, capped at 100 | 25% | 100 | 25.0 |
+| Leadership and service | Captained India in 25 Tests and 73 ODIs | 15% | 100 | 15.0 |
+| Conduct | Suspended one-Test ban for cleaning the ball without telling the umpires, 2001 (-1) | deduction | - | -1 |
+| **Total** |  | 100% |  | **97** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 Status checked 17 November 2026.
@@ -141,6 +170,7 @@ Status checked 17 November 2026.
 - **ICC:** Sir Garfield Sobers Trophy, 2010; Hall of Fame, 2019 [1].
 - **Other:** Laureus Best Sporting Moment 2000–2020, awarded in 2020; ESPNcricinfo Cricketer of the Generation, 2014; ESPNcricinfo greatest batter of the 21st century, 2026 [1].
 - **Honorary roles:** Honorary Group Captain in the Indian Air Force from 2010; Honorary Member of the Order of Australia, year not confirmed [1].
+- **Champions Trophy, 2002:** in the India squad that shared the title with Sri Lanka after the final was washed out [35].
 
 ## After playing
 
@@ -153,13 +183,16 @@ Status checked 17 November 2026.
 
 ## Off-field and context
 
+- **Injuries.** The 2004–05 tennis elbow is covered in the career arc. A right-foot injury first suffered in 2001 flared up again in 2011 and kept him out of an ODI series [1].
+
+## Controversies
+
 - **Port Elizabeth, 2001.** During the second Test against South Africa, match referee Mike Denness gave him a one-Test ban, suspended until 31 December 2001, for "acting on the ball" [29][30].
   - The ICC declined at the time to overrule Denness [29].
   - Wisden records that Denness and the ICC later clarified the offence: Tendulkar had cleaned the seam without telling the umpires, under Law 42.3, rather than tampering with the ball [30].
 - **The Ferrari duty waiver, 2002–03.** Fiat gave him a Ferrari 360 Modena in 2002 when he equalled Bradman's 29 Test hundreds [31].
   - The government agreed to waive the import duty and amended customs rules to allow it [31].
   - After criticism and objections from the Delhi High Court, Fiat agreed to pay the duty [31].
-- **Injuries.** The 2004–05 tennis elbow is covered in the career arc. A right-foot injury first suffered in 2001 flared up again in 2011 and kept him out of an ODI series [1].
 - **Pandora Papers, 2021.** He was named in the Pandora Papers in October 2021. His representatives said his investments were legitimate and fully taxed [1].
 
 ## Sources
@@ -199,3 +232,5 @@ Accessed 16–17 November 2026. "(snippet)" means the figures were read from sea
 31. ESPNcricinfo, "Fiat agrees to pay duty on Sachin's Ferrari" and "High court objects to duty waiver on Sachin's Ferrari", 2003 (snippet). https://www.espncricinfo.com/story/fiat-agrees-to-pay-duty-on-sachin-s-ferrari-124935 and https://www.espncricinfo.com/story/high-court-objects-to-duty-waiver-on-sachin-s-ferrari-124915
 32. Free Press Journal, "On this day: young prodigy Sachin Tendulkar makes Ranji Trophy debut for Mumbai against Gujarat at Wankhede Stadium" (snippet). https://www.freepressjournal.in/sports/on-this-day-young-prodigy-sachin-tendulkar-makes-ranji-trophy-debut-for-mumbai-against-gujarat-at-wankhede-stadium
 33. Onmanorama, "Arjun Tendulkar emulates Sachin, scores century on Ranji debut", December 2022 (snippet). https://www.onmanorama.com/sports/cricket/2022/12/14/arjun-tendulkar-emulates-sachin-scores-century-on-ranji-debut.html
+34. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Sachin Tendulkar", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Sachin_Tendulkar and https://en.wikipedia.org/wiki/Sachin_Tendulkar. Measured 2026-12-29.
+35. Wikipedia, "2002 ICC Champions Trophy squads" (via search results). https://en.wikipedia.org/wiki/2002_ICC_Champions_Trophy_squads. Accessed 29 December 2026.

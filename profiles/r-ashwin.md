@@ -150,6 +150,36 @@ Notes on the tables:
 | Big-match impact | 8/10 | 11 Test Player of the Series awards, joint-most in history |
 | Batting and fielding | 6/10 | Six Test hundreds at an average of 25.75; 77 international catches |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **58** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **78** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [11]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 18,192 views a month, December 2025 to November 2026 | 45% | 61 | 27.7 |
+| Sustained attention | 41,480 views in the median month since July 2015 | 30% | 71 | 21.3 |
+| Global reach | 21 Wikipedia language editions | 25% | 35 | 8.8 |
+| **Total** |  | 100% |  | **58** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Wicket-taking threat 10, Variation and skill range 10, Control and economy 9, Durability and workload 8 | 35% | 92 | 32.4 |
+| Career weight | 106 Tests, 116 ODIs, 65 T20Is | 25% | 92 | 23.0 |
+| Honours | ICC annual or decade award x2 (30); ICC Team of the Decade (15); Padma Shri (10); Arjuna Award (5); winner's squad, 2011 World Cup, 2013 Champions Trophy (20) | 25% | 80 | 20.0 |
+| Leadership and service | Tamil Nadu and Punjab captain | 15% | 25 | 3.8 |
+| Conduct | TNPL fine, 2025 (-1) | deduction | - | -1 |
+| **Total** |  | 100% |  | **78** |
+
+- **Not counted against the player:** the 2025 ball-tampering accusation, of which the league cleared him.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **537 Test wickets:** second for India, behind Anil Kumble [4].
@@ -194,9 +224,14 @@ Notes on the tables:
 
 ## Off-field and context
 
-- **The Buttler run-out, 2019.** His run-out of Jos Buttler at the non-striker's end in IPL 2019 split opinion and prompted a change to the MCC's Laws [1].
 - **The 2024 retirement.** He announced it in the middle of the series in Australia, at the end of the Brisbane Test [1][4].
 - **Personal:** he married Prithi Narayanan on 13 November 2011. They have two daughters and live in West Mambalam, Chennai [1].
+
+## Controversies
+
+- **The Buttler run-out, 2019.** His run-out of Jos Buttler at the non-striker's end in IPL 2019 split opinion and prompted a change to the MCC's Laws [1].
+- **TNPL fine, June 2025.** He was fined 30% of his match fee for dissent and misuse of equipment after being given out lbw in the Tamil Nadu Premier League [9].
+- **Ball-tampering allegation, June 2025.** Madurai Panthers accused his Dindigul Dragons side of treating the ball with chemically prepared towels. The league cleared him and the team [10].
 
 ## Sources
 
@@ -210,3 +245,6 @@ All accessed 26 November 2026. "Snippet" means the page refused automated access
 6. The Star (Reuters), "Ashwin becomes first India international to join US Major League", 28 March 2026; Wisden, "Ravichandran Ashwin set for maiden overseas franchise stint after missing out on BBL"; San Francisco Unicorns, "San Francisco Unicorns bounce back with commanding win against Texas Super Kings"; ESPN, MLC 2026 injury report (snippets). https://www.thestar.com.my/sport/cricket/2026/03/28/cricket-ashwin-becomes-first-india-international-to-join-us-major-league and https://www.wisden.com/cricket-news/ravichandran-ashwin-set-for-maiden-overseas-franchise-stint-after-missing-out-on-bbl and https://www.sfunicorns.com/san-francisco-unicorns-bounce-back-with-commanding-win-against-texas-super-kings/ and https://www.espn.in/cricket/team/_/id/1381357/sf/
 7. ESPNcricinfo, "How R Ashwin tweaked his line, used dip, drift and changes of pace to become the world's best Test spinner"; "Stats: R Ashwin reaches 500 Test wickets, a menace at home and to lefties"; "Left-handers win the battle v R Ashwin"; "R Ashwin's ability to reinvent sets him apart from Nathan Lyon"; Sportskeeda, "Ravichandran Ashwin: analysing the wide gulf between his home and away figures" (snippets). https://www.espn.com/cricket/story/_/id/32158327/how-r-ashwin-tweaked-line-used-dip-drift-changes-pace-become-world-best-test-spinner and https://www.espncricinfo.com/story/stats-r-ashwin-reaches-500-test-wickets-a-menace-at-home-and-to-lefties-1421460 and https://www.espncricinfo.com/story/left-handers-win-the-battle-v-r-ashwin-1085408 and https://www.espn.com/cricket/story/_/id/35636934/r-ashwins-ability-reinvent-sets-apart-nathan-lyon and https://sportskeeda.com/cricket/ravichandran-ashwin-analysing-wide-gulf-between-home-away-figures
 8. CricTracker, "Ravichandran Ashwin joins Dublin Guardians as captain and mentor for inaugural ETPL season" and "[Watch] R Ashwin's carrom ball outfoxes Moises Henriques in ETPL 2026"; Free Press Journal, "Rahul Dravid joins ETPL as co-owner of Dublin Guardians franchise, Ravichandran Ashwin to lead team"; New Kerala, "ETPL: Ashwin stands out as league's most economical", September 2026 (snippets). https://www.crictracker.com/cricket-news/ravichandran-ashwin-joins-dublin-guardians-as-captain-and-mentor-for-inaugural-etpl-season-9264/ and https://www.crictracker.com/social-tracker-cricket/watch-r-ashwins-carrom-ball-outfoxes-moises-henriques-in-etpl-2026/ and https://www.freepressjournal.in/sports/rahul-dravid-joins-etpl-as-co-owner-of-dublin-guardians-franchise-ravichandran-ashwin-to-lead-team and https://www.newkerala.com/news/a/etpl-ashwin-stands-out-as-leagues-most-economical-305.htm
+9. CricTracker, "Ravichandran Ashwin penalised for showing dissent at on-field umpire", June 2025; Sportskeeda (via search results). https://www.crictracker.com/cricket-news/tnpl-2025-ravichandran-ashwin-penalised-for-showing-dissent-at-on-field-umpire ; https://widgets.sportskeeda.com/cricket/news-ravichandran-ashwin-heavily-fined-dissent-outburst-dd-vs-tt-tnpl-2025-game. Accessed 29 December 2026.
+10. ESPNcricinfo, "Ashwin and Dindigul Dragons cleared of ball-tampering allegations in TNPL", June 2025 (via search results). https://www.espncricinfo.com/ci/content/story/1490493.html. Accessed 29 December 2026.
+11. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Ravichandran Ashwin", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Ravichandran_Ashwin and https://en.wikipedia.org/wiki/Ravichandran_Ashwin. Measured 2026-12-29.

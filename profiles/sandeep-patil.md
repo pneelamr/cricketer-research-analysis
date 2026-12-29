@@ -105,6 +105,35 @@ Total: 36 + 50 + 0 + 21 + 1 + 30 + 51 + 27 = 216 runs [4][6].
 | Bowling contribution | 4/10 | 24 international wickets, none in the 1983 World Cup [2][4]. |
 | Longevity | 3/10 | Last Test at 28 and last ODI at 29 [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **41** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **53** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [11]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 6,771 views a month, December 2025 to November 2026 | 45% | 50 | 22.5 |
+| Sustained attention | 5,603 views in the median month since July 2015 | 30% | 48 | 14.3 |
+| Global reach | 10 Wikipedia language editions | 25% | 17 | 4.2 |
+| **Total** |  | 100% |  | **41** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Hitting and tempo 9, Big-match impact 8, Technique against pace 7, Consistency 4 | 35% | 70 | 24.5 |
+| Career weight | 29 Tests, 45 ODIs | 25% | 73 | 18.1 |
+| Honours | winner's squad, 1983 World Cup (10) | 25% | 10 | 2.5 |
+| Leadership and service | Chief selector 2012-2016; coached India and Kenya | 15% | 50 | 7.5 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **53** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **174 v Australia, Adelaide, 1981:** at the time the highest Test score by an Indian in Australia [1][5]. It stayed the highest by an Indian at Adelaide until Rahul Dravid's 233 in 2003 [5].
@@ -125,6 +154,10 @@ Total: 36 + 50 + 0 + 21 + 1 + 30 + 51 + 27 = 216 runs [4][6].
 - **Film:** he starred in the 1985 Hindi film *Kabhie Ajnabi The* opposite Poonam Dhillon and Debashree Roy, with his teammate Syed Kirmani as the villain. It failed at the box office, and reviewers criticised his acting [1].
 - **Family:** his sons are Chirag and Prateek. Chirag Patil played him in the 2021 film *83* [1].
 
+## Controversies
+
+- **Selection disclosures, September 2016.** Just after his term as chief selector ended he said the panel would have dropped Sachin Tendulkar had he not retired, and had considered removing MS Dhoni as captain. The BCCI president, Anurag Thakur, called the disclosures unethical [10].
+
 ## Sources
 
 1. Wikipedia, "Sandeep Patil" (infobox source: ESPNcricinfo, 4 February 2006). https://en.wikipedia.org/wiki/Sandeep_Patil. Accessed 27 November 2026.
@@ -136,3 +169,5 @@ Total: 36 + 50 + 0 + 21 + 1 + 30 + 51 + 27 = 216 runs [4][6].
 7. Wikipedia, "1983 Cricket World Cup final". https://en.wikipedia.org/wiki/1983_Cricket_World_Cup_final. Accessed 27 November 2026.
 8. Onmanorama, "Sandeep Patil", 24 May 2020 (via search results). https://onmanorama.com/sports/vantage-point/2020/05/24/sandeep-patil-team-india-test-cricket-world-cup-bcci.html. Accessed 27 November 2026.
 9. ThePrint, "Sandeep Patil appointed Mumbai team's mentor for 2026-27 season", June 2026. https://theprint.in/sport/sandeep-patil-appointed-mumbai-teams-mentor-for-2026-27-season/2968400/. Accessed 27 November 2026.
+10. ESPNcricinfo, "Thakur slams Sandeep Patil for comments on Tendulkar, Dhoni", September 2016 (via search results). https://www.espncricinfo.com/story/thakur-slams-sandeep-patil-for-comments-on-tendulkar-dhoni-1059389. Accessed 29 December 2026.
+11. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Sandeep Patil", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Sandeep_Patil and https://en.wikipedia.org/wiki/Sandeep_Patil. Measured 2026-12-29.

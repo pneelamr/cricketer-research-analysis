@@ -90,6 +90,35 @@ Chopra played one match at the 1999 World Cup [3].
 | Big-match impact | 4/10 | 1 for 33 in his only World Cup match [3]. |
 | Batting and fielding contribution | 5/10 | ODI fifty; 16 ODI catches [2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **27** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **34** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [4]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 1,211 views a month, December 2025 to November 2026 | 45% | 30 | 13.5 |
+| Sustained attention | 1,615 views in the median month since July 2015 | 30% | 33 | 10.0 |
+| Global reach | 8 Wikipedia language editions | 25% | 13 | 3.3 |
+| **Total** |  | 100% |  | **27** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Control and economy 7, Wicket-taking threat 5, Variation and skill range 5, Batting and fielding contribution 5 | 35% | 55 | 19.2 |
+| Career weight | 1 Test, 39 ODIs | 25% | 58 | 14.6 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **34** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **5 for 21 v West Indies**, Toronto, September 1999, his best ODI figures [1][2].
@@ -99,8 +128,13 @@ Chopra played one match at the 1999 World Cup [3].
 
 - **Broadcasting:** a regular guest on ESPN-Star programmes including *Cricket Crazy*, *Timed Out* and *Cricket Extra*; now a cricket expert for Aaj Tak and India Today and a Hindi commentator on the IPL [1].
 
+## Controversies
+
+No notable controversy, sanction or disciplinary case was found, either in the sources used for this dossier or in a web search on 29 December 2026.
+
 ## Sources
 
 1. Wikipedia, "Nikhil Chopra". https://en.wikipedia.org/wiki/Nikhil_Chopra. Accessed 2 December 2026.
 2. cricketweb.net StatsSpider, Nikhil Chopra. https://www.cricketweb.net/statsspider/player/998724.php. Accessed 2 December 2026.
 3. Cricinfo archive scorecards, 1999 World Cup: India v Kenya, Bristol, https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC99/SCORECARDS/GROUP-A/IND_KENYA_WC99_ODI15_23MAY1999.html ; India v New Zealand, Trent Bridge, https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC99/SCORECARDS/SUPSIX/IND_NZ_WC99_ODI-SUPSIX8_12JUN1999.html. Accessed 2 December 2026.
+4. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Nikhil Chopra", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Nikhil_Chopra and https://en.wikipedia.org/wiki/Nikhil_Chopra. Measured 2026-12-29.

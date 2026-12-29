@@ -73,6 +73,35 @@ Khurasiya was in India's 15-man squad for the 1999 World Cup but did not play in
 | Fielding | 4/10 | 3 catches in 12 ODIs [2]. |
 | Coaching influence | 8/10 | Took Kerala to their first Ranji Trophy final [8]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **28** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **30** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [9]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 1,482 views a month, December 2025 to November 2026 | 45% | 32 | 14.6 |
+| Sustained attention | 1,900 views in the median month since July 2015 | 30% | 35 | 10.6 |
+| Global reach | 8 Wikipedia language editions | 25% | 13 | 3.3 |
+| **Total** |  | 100% |  | **28** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Longevity and durability 6, Technique and shot range 5, Fielding 4, Consistency 3 | 35% | 45 | 15.7 |
+| Career weight | 12 ODIs | 25% | 40 | 10.0 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | Head coach of Kerala | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **30** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **57 off 45 balls on ODI debut**, v Sri Lanka, Pune, 30 March 1999 [1][5].
@@ -82,6 +111,10 @@ Khurasiya was in India's 15-man squad for the 1999 World Cup but did not play in
 
 - **Coaching:** a level-three coach; he has coached in Madhya Pradesh [1]. Named Kerala head coach in October 2024 in place of M Venkataramana, he took Kerala to their first Ranji Trophy final in 2024–25 [8]. After two seasons Swapnil Asnodkar replaced him for 2026–27 [8].
 - **Employment:** an inspector in the Indian Customs and Central Excise department [1][4].
+
+## Controversies
+
+No notable controversy, sanction or disciplinary case was found, either in the sources used for this dossier or in a web search on 29 December 2026.
 
 ## Sources
 
@@ -93,3 +126,4 @@ Khurasiya was in India's 15-man squad for the 1999 World Cup but did not play in
 6. Wikipedia, "1999 Cricket World Cup squads". https://en.wikipedia.org/wiki/1999_Cricket_World_Cup_squads. Accessed 2 December 2026.
 7. Cricinfo archive scorecards of India's eight matches at the 1999 World Cup, for example India v South Africa, Hove: https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC99/SCORECARDS/GROUP-A/IND_RSA_WC99_ODI2_15MAY1999.html. Accessed 2 December 2026.
 8. CricTracker, "Amay Khurasiya becomes new Kerala head coach", October 2024, and MyKhel, "Swapnil Asnodkar appointed as Kerala senior men's team head coach" (via search results). https://www.crictracker.com/cricket-news/amay-khurasiya-becomes-new-kerala-head-coach ; https://www.mykhel.com/cricket/swapnil-asnodkar-appointed-as-kerala-senior-mens-team-head-coach-kca-retain-womens-coach-454081.html. Accessed 2 December 2026.
+9. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Amay Khurasiya", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Amay_Khurasiya and https://en.wikipedia.org/wiki/Amay_Khurasiya. Measured 2026-12-29.

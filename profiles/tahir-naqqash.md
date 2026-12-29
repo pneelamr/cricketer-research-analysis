@@ -90,6 +90,35 @@ Totals: 1 wicket for 49 runs; 1 catch [4].
 | Big-match impact | 4/10 | 5 for 40 in a lost Test at Edgbaston [3]. |
 | Batting and fielding contribution | 5/10 | A fifty in each format; 11 ODI catches [2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **9** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **32** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [5]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 188 views a month, December 2025 to November 2026 | 45% | 8 | 3.8 |
+| Sustained attention | 216 views in the median month since July 2015 | 30% | 10 | 3.0 |
+| Global reach | 6 Wikipedia language editions | 25% | 10 | 2.5 |
+| **Total** |  | 100% |  | **9** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Batting and fielding contribution 5, Wicket-taking threat 4, Control and economy 4, Variation and skill range 4 | 35% | 42 | 14.9 |
+| Career weight | 15 Tests, 40 ODIs | 25% | 67 | 16.7 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **32** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Best Test figures:** 5 for 40 v England, Edgbaston, 1982 [3].
@@ -99,9 +128,14 @@ Totals: 1 wicket for 49 runs; 1 catch [4].
 
 - No documented coaching, umpiring or administrative career was found in reachable sources.
 
+## Controversies
+
+No notable controversy, sanction or disciplinary case was found, either in the sources used for this dossier or in a web search on 29 December 2026.
+
 ## Sources
 
 1. Wikipedia, "Tahir Naqqash". https://en.wikipedia.org/wiki/Tahir_Naqqash. Accessed 3 December 2026.
 2. cricketweb.net StatsSpider, Tahir Naqqash. https://www.cricketweb.net/statsspider/player/445388.php. Accessed 3 December 2026.
 3. ESPNcricinfo, scorecard, England v Pakistan, 1st Test, Birmingham, 29 July 1982; CricketArchive, Tahir Naqqash Test bowling by season (via search results). https://espncricinfo.com/ci/engine/match/63317.html ; https://cricketarchive.com/Archive/Players/1/1673/t_Bowling_by_Season.html. Accessed 3 December 2026.
 4. Cricinfo archive scorecard, Pakistan v Sri Lanka, Swansea, 1983 World Cup. https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_SL_WC83_ODI2_09JUN1983.html. Accessed 3 December 2026.
+5. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Tahir Naqqash", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Tahir_Naqqash and https://en.wikipedia.org/wiki/Tahir_Naqqash. Measured 2026-12-29.

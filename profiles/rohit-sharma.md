@@ -184,6 +184,35 @@ Notes on the tables:
 | Leadership | 9/10 | 2024 T20 World Cup, 2025 Champions Trophy and five IPL titles; Test record weaker at 12 wins in 24 |
 | Fielding | 6/10 | 245 international catches; no documented standing as an exceptional fielder |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **76** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **91** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [35]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 99,985 views a month, December 2025 to November 2026 | 45% | 81 | 36.6 |
+| Sustained attention | 135,385 views in the median month since July 2015 | 30% | 85 | 25.4 |
+| Global reach | 34 Wikipedia language editions | 25% | 57 | 14.2 |
+| **Total** |  | 100% |  | **76** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Power and six-hitting 10, Big-match impact 9, Technique and shot range 8, Longevity and durability 8 | 35% | 88 | 30.6 |
+| Career weight | 67 Tests, 295 ODIs, 159 T20Is | 25% | 97 | 24.4 |
+| Honours | ICC annual or decade award (20); Wisden Cricketer of the Year (20); Padma Shri (10); Khel Ratna (10); Arjuna Award (5); winner's squad, 2007 World Twenty20, 2024 T20 World Cup, 2025 Champions Trophy (20) | 25% | 85 | 21.2 |
+| Leadership and service | Captained India in 142 internationals; won the 2024 T20 World Cup and 2025 Champions Trophy | 15% | 100 | 15.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **91** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Highest ODI score:** 264 against Sri Lanka at Kolkata, 13 November 2014. It still stands as of November 2026 [31].
@@ -221,6 +250,7 @@ Notes on the tables:
   - ICC ODI Cricketer of the Year (2019)
   - Khel Ratna (2020)
   - Padma Shri, received on 23 June 2026
+- **Wisden Cricketer of the Year**, 2022 edition [36].
 
 ## Recent form and current context
 
@@ -277,10 +307,6 @@ Sources: Tests [1]; ODIs [15]; T20Is [17]; IPL matches and wins [1]. The IPL los
   - *ODIs:* Ajit Agarkar's selection panel gave the ODI captaincy to Gill in October 2025 [15][16].
     - Agarkar said the decision had been communicated to Rohit, and declined to discuss the 2027 World Cup [16].
     - A PTI report the same day said, citing unnamed sources, that he and Kohli were not in head coach Gautam Gambhir's and Agarkar's plans for 2027 [16].
-- **Sydney, January 2025.**
-  - He stood down from the fifth Test against Australia after scoring 31 runs in five innings in the series. Jasprit Bumrah captained [26].
-  - He said "this decision is not a retirement decision" [26].
-  - Mark Taylor criticised a captain standing down for a deciding Test [26].
 - **Injuries and fitness.**
   - An injury in the 2018–19 Adelaide Test kept him out at Perth [1].
   - A hamstring injury in IPL 2026 left him doubtful for the June ODIs against Afghanistan until the BCCI cleared him [11][12].
@@ -288,6 +314,15 @@ Sources: Tests [1]; ODIs [15]; T20Is [17]; IPL matches and wins [1]. The IPL los
   - He married Ritika Sajdeh on 13 December 2015.
   - Their daughter was born on 30 December 2018 and their son on 15 November 2024.
   - He missed the first Test of the 2024–25 series in Australia on paternity leave.
+
+## Controversies
+
+- **Sydney, January 2025.**
+  - He stood down from the fifth Test against Australia after scoring 31 runs in five innings in the series. Jasprit Bumrah captained [26].
+  - He said "this decision is not a retirement decision" [26].
+  - Mark Taylor criticised a captain standing down for a deciding Test [26].
+- **Remark about his weight, March 2025.** During the Champions Trophy a Congress party spokesperson, Shama Mohamed, wrote that he was "fat for a sportsman" and an unimpressive captain. After an outcry, including from the sports minister, her party told her to delete the posts [34].
+- **Losing the captaincies, 2024–2025.** See Off-field and context.
 
 ## Sources
 
@@ -326,3 +361,6 @@ All accessed 26 November 2026. "Snippet" means the page refused automated access
 31. Guinness World Records, "Most runs scored by a player in a One-Day International (male)"; NewsBytes, "Highest individual scores in ODI cricket", 1 October 2026; Sunday Guardian, "Can anyone break this Rohit Sharma record? ODI retirement talks pull focus back to his three 200s" (snippets). https://www.guinnessworldrecords.com/world-records/64447-most-runs-scored-by-a-player-in-a-one-day-international-male and https://www.newsbytesapp.com/news/sports/highest-individual-scores-in-odi-cricket/story and https://sundayguardianlive.com/sports/can-anyone-break-this-rohit-sharma-record-odi-retirement-talks-pull-focus-back-to-his-three-200s-239405/
 32. Brandsynario, "Top five batters with most centuries in T20I cricket"; CricTracker, "Abhishek Sharma surpasses Virat Kohli's tally for most T20 centuries by an Indian cricketer", October 2026 (snippets). https://www.brandsynario.com/sports/top-five-batters-with-most-centuries-in-t20i-cricket/ and https://www.crictracker.com/cricket-news/abhishek-sharma-surpasses-virat-kohlis-tally-for-most-t20-centuries-by-an-indian-cricketer/
 33. CricketAddictor, "Rohit Sharma set to play 2027 World Cup despite retirement speculation", June 2026 (snippet). https://cricketaddictor.com/cricket-news/rohit-sharma-set-to-play-2027-world-cup-despite-retirement-speculation-460593/
+34. Business Standard, "Shama Mohamed faces backlash for fat-shaming Rohit Sharma", 3 March 2025 (via search results). https://www.business-standard.com/india-news/shama-mohamed-rohit-sharma-controversy-125030300883_1.html. Accessed 29 December 2026.
+35. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Rohit Sharma", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Rohit_Sharma and https://en.wikipedia.org/wiki/Rohit_Sharma. Measured 2026-12-29.
+36. Hindustan Times, "Rohit, Bumrah among Wisden's Cricketers of the Year", April 2022 (via search results). https://www.pressreader.com/india/hindustan-times-st-noida/20220422/282110640161119. Accessed 29 December 2026.

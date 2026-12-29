@@ -52,7 +52,7 @@ Notes on the table:
 - **South Africa, 2013.** Test debut at Cape Town in February 2013, and three wickets in the first innings; Wikipedia says he was called "the surprise package" of the tour. His fourth and last Test was in October 2013 [1].
 - **2015 World Cup.** Eight wickets in five matches before a pelvic stress fracture ruled him out (see below) [3][4].
 - **Last ODI, September 2016**, against England [1].
-- **PSL ban, 2017.** Banned for a year for failing to report two approaches during the 2017 PSL, with six months suspended (see Off-field) [6].
+- **PSL ban, 2017.** Banned for a year for failing to report two approaches during the 2017 PSL, with six months suspended (see Controversies) [6].
 - **CPL, August 2018.** 4-3-1-2 for Barbados Tridents against St Kitts and Nevis Patriots, which Wikipedia calls the most economical four-over spell in T20 cricket [1].
 - **Last T20I, November 2019**, against Australia at Canberra [2].
 - **Retirement, December 2024.** He announced it on 14 December 2024, after Imad Wasim and Mohammad Amir had done the same that week [2].
@@ -104,6 +104,36 @@ Totals: 8 wickets at 23.25, economy 4.54; 4 runs without being dismissed; no cat
 | Big-match impact | 5/10 | 8 wickets at 23.25 in the 2015 World Cup, then missed the knockout [3][4]. |
 | Batting and fielding contribution | 1/10 | ODI batting average 4.00 [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **38** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **24** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [8]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 3,382 views a month, December 2025 to November 2026 | 45% | 42 | 18.9 |
+| Sustained attention | 5,106 views in the median month since July 2015 | 30% | 47 | 14.0 |
+| Global reach | 13 Wikipedia language editions | 25% | 22 | 5.4 |
+| **Total** |  | 100% |  | **38** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Wicket-taking threat 6, Control and economy 6, Variation and skill range 5, Big-match impact 5 | 35% | 55 | 19.2 |
+| Career weight | 4 Tests, 60 ODIs, 22 T20Is | 25% | 68 | 17.1 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | One-year ban for failing to report two approaches, 2017 (-12) | deduction | - | -12 |
+| **Total** |  | 100% |  | **24** |
+
+- **Not counted against the player:** being named in 2026 reports about the unsanctioned Asian Legends League in Zambia, on which no final decision was found.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Tallest player in first-class and international cricket**, at 7 ft 1 in, according to Wikipedia [1].
@@ -115,9 +145,10 @@ Totals: 8 wickets at 23.25, economy 4.54; 4 runs without being dismissed; no cat
 - He kept playing franchise cricket after his last international, including for Quetta Gladiators in 2022 and Durdanto Dhaka in 2024 [1].
 - No playing or coaching role after his December 2024 retirement was found in the sources consulted.
 
-## Off-field and context
+## Controversies
 
 - **PSL corruption case, 2017.** Provisionally suspended on 14 March 2017, he pleaded guilty to two breaches of Article 2.4.4 of the PCB's anti-corruption code: failing to report two approaches. On 29 March he was banned for a year, backdated to 14 March, and fined PKR 1 million. Six months could be suspended if he helped the PCB's investigation and committed no further breach [1][6].
+- **Asian Legends League, July–August 2026.** Reports named him among former Pakistan players who took part in a league in Zambia that the ICC had not sanctioned. The PCB said participants faced a two-year ban from its roles and the PSL [7]. No final decision was found.
 
 ## Sources
 
@@ -127,3 +158,5 @@ Totals: 8 wickets at 23.25, economy 4.54; 4 runs without being dismissed; no cat
 4. cricketweb.net StatsSpider scorecards of Pakistan's 2015 World Cup matches. https://www.cricketweb.net/statsspider/oneday/3602.php , /3608.php , /3620.php , /3622.php , /3626.php. Accessed 25 December 2026.
 5. cricketweb.net StatsSpider, Mohammad Irfan (records to 2015). https://www.cricketweb.net/statsspider/player/100173.php. Accessed 25 December 2026.
 6. Dawn, "Irfan banned, fined in PSL spot-fixing scam", March 2017; cricket.com.au, "Irfan banned, fined for role in PSL corruption" (via search results). https://www.dawn.com/news/1323652/irfan-banned-fined-in-psl-spot-fixing-scam ; https://www.cricket.com.au/news/3282654/irfan-banned-fined-for-role-in-psl-corruption. Accessed 25 December 2026.
+7. The Tribune (India), "Former Pak players like Mohd Irfan stare at ban for playing in unauthorised league: PCB"; Yahoo Sports, "Pakistan cricketers face two-year PCB ban after playing in 'unsanctioned' Zambia T20 league", August 2026 (via search results). https://www.tribuneindia.com/news/sports/former-pak-players-like-mohd-irfan-stare-at-ban-for-playing-in-unauthorised-league-pcb ; https://sports.yahoo.com/articles/pakistan-cricketers-face-two-pcb-071200811.html. Accessed 29 December 2026.
+8. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Mohammad Irfan", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Mohammad_Irfan and https://en.wikipedia.org/wiki/Mohammad_Irfan. Measured 2026-12-29.

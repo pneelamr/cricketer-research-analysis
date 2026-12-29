@@ -147,6 +147,35 @@ Notes on the tables:
 | Fitness and durability | 8/10 | No significant injuries reported; his absences were his own choice and selection |
 | Leadership | 7/10 | Led Jharkhand and East Zone to titles; stand-in Sunrisers captain |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **60** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **51** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [12]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 71,834 views a month, December 2025 to November 2026 | 45% | 77 | 34.9 |
+| Sustained attention | 21,994 views in the median month since July 2015 | 30% | 64 | 19.1 |
+| Global reach | 14 Wikipedia language editions | 25% | 23 | 5.8 |
+| **Total** |  | 100% |  | **60** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: T20 batting 9, Big-match impact 8, Fitness and durability 8, One-day and first-class batting 7 | 35% | 80 | 28.0 |
+| Career weight | 2 Tests, 34 ODIs, 69 T20Is | 25% | 67 | 16.8 |
+| Honours | winner's squad, 2026 T20 World Cup (10) | 25% | 10 | 2.5 |
+| Leadership and service | Led India at the 2016 Under-19 World Cup; Jharkhand captain | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **51** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **ODI double hundred:** 210 off 131 balls against Bangladesh, 10 December 2022 [1]:
@@ -187,12 +216,15 @@ Notes on the tables:
 
 ## Off-field and context
 
+- **Family:** his father, Pranav Kumar Pandey, is a builder in Patna, and his mother is Suchitra Singh [1].
+
+## Controversies
+
 - **The 2023–24 break and central contract.**
   - After asking for a break from the India tour of South Africa in December 2023, citing mental fatigue, he did not return for Jharkhand's Ranji Trophy matches [7].
   - The BCCI's 2023–24 contract list on 28 February 2024 left him and Shreyas Iyer out [7].
   - Irfan Pathan questioned the board for applying the rule unevenly. Ravi Shastri publicly backed both to come back [7].
   - Kishan later said he had turned to the Bhagavad Gita during that period [1].
-- **Family:** his father, Pranav Kumar Pandey, is a builder in Patna, and his mother is Suchitra Singh [1].
 
 ## Sources
 
@@ -209,3 +241,4 @@ All accessed 26 November 2026. "Snippet" means the page refused automated access
 9. Business Standard, "Captain Kishan continues T20 World Cup form, slams 80 runs off 38 balls", 28 March 2026; Outlook India, "SRH vs RR, IPL 2026: Ishan Kishan's fiery 91" and "SRH vs RCB, IPL 2026: Ishan Kishan racks up fourth straight fifty-plus score against Bengaluru" (snippets). https://www.business-standard.com/cricket/ipl/captain-kishan-continues-t20-world-cup-form-slams-80-runs-off-38-balls-126032800830_1.html and https://www.outlookindia.com/sports/cricket/sunrisers-hyderabad-vs-rajasthan-royals-indian-premier-league-2026-ishan-kishan-knock and https://www.outlookindia.com/sports/cricket/srh-vs-rcb-ipl-2026-ishan-kishan-knock-hyderabad
 10. LatestLY, "Ishan Kishan completes 3000 Indian Premier League runs, achieves milestone during RCB vs SRH IPL 2026 match" (snippet). https://www.latestly.com/socially/sports/cricket/ishan-kishan-completes-3000-indian-premier-league-runs-achieves-milestone-during-rcb-vs-srh-ipl-2026-match-7371086.html
 11. Free Press Journal, "Ishan Kishan tops India's T20I run-scoring charts in 2026 as left-handed batters dominate the list" (snippet). https://www.freepressjournal.in/sports/ishan-kishan-tops-indias-t20i-run-scoring-charts-in-2026-as-left-handed-batters-dominate-the-list
+12. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Ishan Kishan", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Ishan_Kishan and https://en.wikipedia.org/wiki/Ishan_Kishan. Measured 2026-12-29.

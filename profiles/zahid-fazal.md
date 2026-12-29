@@ -86,6 +86,35 @@ Totals: 13 runs at 6.50; 1 catch, plus one as substitute. He did not bowl [3].
 | Longevity and durability | 5/10 | Domestic career from 1990 to 2004 [1]. |
 | Fielding | 4/10 | 7 international catches [2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **13** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **32** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [5]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 276 views a month, December 2025 to November 2026 | 45% | 13 | 5.8 |
+| Sustained attention | 260 views in the median month since July 2015 | 30% | 12 | 3.6 |
+| Global reach | 8 Wikipedia language editions | 25% | 13 | 3.3 |
+| **Total** |  | 100% |  | **13** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Big-match impact 5, Longevity and durability 5, Technique and shot range 4, Fielding 4 | 35% | 45 | 15.7 |
+| Career weight | 9 Tests, 19 ODIs | 25% | 57 | 14.2 |
+| Honours | winner's squad, 1992 World Cup (10) | 25% | 10 | 2.5 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **32** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Test debut at 17**, v West Indies, Karachi, November 1990 [2].
@@ -96,9 +125,14 @@ Totals: 13 runs at 6.50; 1 catch, plus one as substitute. He did not bowl [3].
 
 - No documented coaching or administrative career was found in reachable sources.
 
+## Controversies
+
+No notable controversy, sanction or disciplinary case was found, either in the sources used for this dossier or in a web search on 29 December 2026.
+
 ## Sources
 
 1. Wikipedia, "Zahid Fazal". https://en.wikipedia.org/wiki/Zahid_Fazal. Accessed 3 December 2026.
 2. cricketweb.net StatsSpider, Zahid Fazal. https://www.cricketweb.net/statsspider/player/666243.php. Accessed 3 December 2026.
 3. Cricinfo archive scorecards, 1992 World Cup: India v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC92/LEAGUE/IND_PAK_WC92_ODI16_04MAR1992.html ; South Africa v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC92/LEAGUE/RSA_PAK_WC92_ODI22_08MAR1992.html ; Sri Lanka v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC92/LEAGUE/SL_PAK_WC92_ODI33_15MAR1992.html. Accessed 3 December 2026.
 4. ESPNcricinfo, scorecard, India v Pakistan, Wills Trophy final, Sharjah, 25 October 1991 (via search results). https://www.espncricinfo.com/series/8541/game/65946. Accessed 3 December 2026.
+5. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Zahid Fazal", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Zahid_Fazal and https://en.wikipedia.org/wiki/Zahid_Fazal. Measured 2026-12-29.

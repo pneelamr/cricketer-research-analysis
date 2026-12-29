@@ -105,6 +105,35 @@ Totals: 16 wickets at 19.44, economy 3.99, best 3 for 41; 27 runs at 9.00; 2 cat
 | Big-match impact | 9/10 | 16 wickets in 1992, including a match award and three wickets in the final [1][3]. |
 | Batting and fielding contribution | 3/10 | Test batting average 11.71 [2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **34** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **50** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [7]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 3,429 views a month, December 2025 to November 2026 | 45% | 42 | 18.9 |
+| Sustained attention | 2,964 views in the median month since July 2015 | 30% | 40 | 12.1 |
+| Global reach | 8 Wikipedia language editions | 25% | 13 | 3.3 |
+| **Total** |  | 100% |  | **34** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Big-match impact 9, Wicket-taking threat 8, Variation and skill range 8, Durability and workload 8 | 35% | 82 | 28.9 |
+| Career weight | 52 Tests, 144 ODIs | 25% | 86 | 21.6 |
+| Honours | Wisden Cricketer of the Year (20); winner's squad, 1992 World Cup (10) | 25% | 30 | 7.5 |
+| Leadership and service | Spin-bowling coach of England, Pakistan and Bangladesh | 15% | 25 | 3.8 |
+| Conduct | Fined by the Qayyum inquiry and barred from the captaincy, 2000 (-12) | deduction | - | -12 |
+| **Total** |  | 100% |  | **50** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **1992 World Cup winner**, with 16 wickets [1][3].
@@ -119,7 +148,7 @@ Totals: 16 wickets at 19.44, economy 3.99, best 3 for 41; 27 runs at 9.00; 2 cat
 - **Bangladesh.** Appointed spin-bowling coach in April 2024 on a short contract to the T20 World Cup, and later rejoined; his status after 2024 was not confirmed from a reachable source [1][4].
 - **Autobiography:** *Twenty20 Vision: My Life and Inspiration* (2006, with Andrew Sibson) [1].
 
-## Off-field and context
+## Controversies
 
 - **Grenada, 1993.** He was one of four Pakistan players, with Wasim Akram, Waqar Younis and Aaqib Javed, arrested and charged with possession of marijuana on the tour of the West Indies; the outcome was not found in reachable sources [5].
 - **Match-fixing inquiry, 2000.** Saleem Pervez alleged that he paid Mushtaq and Saleem Malik to lose a match against Australia in September 1994. Justice Qayyum's report found "sufficient grounds to cast strong doubt" on him, fined him (Wikipedia gives £3,500; other reports Rs 300,000) and recommended that he never captain Pakistan [1][6].
@@ -132,3 +161,4 @@ Totals: 16 wickets at 19.44, economy 3.99, best 3 for 41; 27 runs at 9.00; 2 cat
 4. Dawn, "Mushtaq Ahmed appointed spin bowling coach for Bangladesh squad ahead of T20 World Cup", April 2024; Express Tribune, "Mushtaq Ahmed rejoins Bangladesh cricket team as spin bowling coach" (via search results). https://dawn.com/news/1827819 ; https://tribune.com.pk/story/2503930/entertainment. Accessed 3 December 2026.
 5. Wikipedia, "Wasim Akram". https://en.wikipedia.org/wiki/Wasim_Akram. Accessed 3 December 2026.
 6. ESPNcricinfo, report on the Qayyum findings; Irish Times, "Malik given ban for life" (via search results). https://www.espncricinfo.com/ci/content/story/91154.html ; https://www.irishtimes.com/sport/malik-given-ban-for-life-1.274975. Accessed 3 December 2026.
+7. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Mushtaq Ahmed (cricketer)", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Mushtaq_Ahmed_(cricketer) and https://en.wikipedia.org/wiki/Mushtaq_Ahmed_(cricketer). Measured 2026-12-29.

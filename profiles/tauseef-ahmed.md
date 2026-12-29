@@ -100,6 +100,35 @@ Totals: 1 run; 5 wickets at 46.00, economy 3.83; 1 catch [3].
 | Big-match impact | 7/10 | Bangalore 1987; Kandy 1986; ten overs in every 1987 World Cup match [1][3]. |
 | Batting and fielding contribution | 5/10 | Stubborn tail-ender; described as a brilliant fielder [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **18** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **46** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [8]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 566 views a month, December 2025 to November 2026 | 45% | 21 | 9.5 |
+| Sustained attention | 451 views in the median month since July 2015 | 30% | 19 | 5.6 |
+| Global reach | 7 Wikipedia language editions | 25% | 12 | 2.9 |
+| **Total** |  | 100% |  | **18** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Control and economy 8, Big-match impact 7, Wicket-taking threat 6, Versatility across formats and conditions 5 | 35% | 65 | 22.8 |
+| Career weight | 34 Tests, 70 ODIs | 25% | 77 | 19.3 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | PCB regional head coach | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **46** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Best Test figures:** 6 for 45, and 9 for 77 in the match, v Sri Lanka, Kandy, 1986 [1].
@@ -110,6 +139,11 @@ Totals: 1 run; 5 wickets at 46.00, economy 3.83; 1 catch [3].
 - **Coaching.** An ESPNcricinfo photo caption identifies him as the PCB's regional head coach for Hyderabad; the dates were not found [4].
 - **Commentary on spin.** In 2012 he spoke publicly about the management of Saeed Ajmal [5].
 
+## Controversies
+
+- **Junior selection dispute, April 2024.** Dawn reported that the PCB's domestic department moved to issue show-cause notices to him and a coach over players left out of regional Under-19 squads. He disputed the directive in writing [6].
+- **Remarks on Shadab Khan's selection.** He accused Saqlain Mushtaq of lobbying for Shadab to be picked. Saqlain denied it [7]. The report's date could not be confirmed.
+
 ## Sources
 
 1. Wikipedia, "Tauseef Ahmed". https://en.wikipedia.org/wiki/Tauseef_Ahmed. Accessed 3 December 2026.
@@ -117,3 +151,6 @@ Totals: 1 run; 5 wickets at 46.00, economy 3.83; 1 catch [3].
 3. Cricinfo archive scorecards of Pakistan's 1987 World Cup matches, for example Pakistan v England, Karachi, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC87/GROUP-B/ENG_PAK_WC87_ODI13_20OCT1987.html , and the semi-final, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC87/AUS_PAK_WC87_ODI-SEMI1_04NOV1987.html ; tournament averages, https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC87/AVS/WC87_AVS_PAK.html. Accessed 3 December 2026.
 4. ESPNcricinfo, Tauseef Ahmed photos (via search results). https://www.espncricinfo.com/cricketers/tauseef-ahmed-43277/photos. Accessed 3 December 2026.
 5. Express Tribune, 2012 (via search results). https://tribune.com.pk/story/409082/entertainment. Accessed 3 December 2026.
+6. Dawn, report on show-cause notices over Under-19 selection, April 2024 (via search results). https://www.dawn.com/news/amp/1827244. Accessed 29 December 2026.
+7. ARY News, "Saqlain Mushtaq clarifies lobbying claims over Shadab Khan's selection" (via search results). https://arynews.tv/saqlain-mushtaq-clarifies-lobbying-claims-over-shadab-khans-selection. Accessed 29 December 2026.
+8. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Tauseef Ahmed", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Tauseef_Ahmed and https://en.wikipedia.org/wiki/Tauseef_Ahmed. Measured 2026-12-29.

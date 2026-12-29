@@ -147,6 +147,35 @@ Notes on the tables:
 | Big-match impact | 7/10 | 2013 Champions Trophy and 2016 IPL title; 45 wickets in Bengaluru's two title seasons |
 | Batting and fielding | 5/10 | Three Test fifties and a first-class hundred |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **58** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **53** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [7]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 33,817 views a month, December 2025 to November 2026 | 45% | 69 | 30.9 |
+| Sustained attention | 23,438 views in the median month since July 2015 | 30% | 64 | 19.3 |
+| Global reach | 20 Wikipedia language editions | 25% | 33 | 8.3 |
+| **Total** |  | 100% |  | **58** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Control and economy 8, Wicket-taking threat 7, Variation and skill range 7, Versatility across formats and conditions 7 | 35% | 72 | 25.4 |
+| Career weight | 21 Tests, 121 ODIs, 92 T20Is | 25% | 84 | 20.9 |
+| Honours | winner's squad, 2013 Champions Trophy (10) | 25% | 10 | 2.5 |
+| Leadership and service | India vice-captain in white-ball series, 2021 and 2022 | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **53** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **First Indian with five-wicket hauls in Tests, ODIs and T20Is** [1].
@@ -186,6 +215,10 @@ Notes on the tables:
   - Their daughter, Acsah, was born on 24 November 2021.
   - In October 2026 he changed his India shirt number from 15 to 78.
 
+## Controversies
+
+No notable controversy, sanction or disciplinary case was found, either in the sources used for this dossier or in a web search on 29 December 2026.
+
 ## Sources
 
 All accessed 26 November 2026. "Snippet" means the page refused automated access, or was not opened, and the fact was read from search results.
@@ -196,3 +229,4 @@ All accessed 26 November 2026. "Snippet" means the page refused automated access
 4. Tribune India, "Kagiso Rabada becomes fourth bowler to win IPL Purple Cap multiple times"; MyKhel, "Explained: how Kagiso Rabada won the IPL 2026 Purple Cap in the final"; ESPNcricinfo, "Four-for gives Bhuvneshwar big lead at the top of IPL 2026 Purple Cap table"; SuperSport, "IPL 2026 wrap: Kohli's double crown", May–June 2026 (snippets). https://www.tribuneindia.com/news/sports/kagiso-rabada-becomes-fourth-bowler-to-win-ipl-purple-cap-multiple-times/ and https://www.mykhel.com/cricket/explained-how-kagiso-rabada-won-the-ipl-2026-purple-cap-in-the-final-436843.html and https://africa.espn.com/cricket/story/_/id/48733093/ipl-2026-rcb-vs-mi-csk-vs-lsg-bhuvneshwar-kumar-leads-purple-cap-table and https://supersport.com/cricket/news/f556ff9c-fba9-4f1c-9f0c-a1229bc77e14/ipl-2026-wrap-kohlis-double-crown-teen-sensation-stuns
 5. The Daily Star, "Why is Bhuvneshwar back in India's squad after four years?", 7 October 2026. https://www.thedailystar.net/sports/cricket/news/why-bhuvneshwar-back-indias-squad-after-four-years-4292911
 6. Gulf News, "Bhuvneshwar Kumar concedes 49 runs in first T20I since 2022"; CricTracker, "Tim Southee backs Bhuvneshwar Kumar to bounce back after tough T20I return"; News24, "IND vs NZ: Morne Morkel backs Bhuvneshwar Kumar after expensive T20I return", October 2026 (snippets). https://gulfnews.com/sport/bhuvneshwar-kumar-concedes-49-runs-in-first-t20i-since-2022-1.500719643 and https://www.crictracker.com/cricket-news/tim-southee-backs-bhuvneshwar-kumar-to-bounce-back-after-tough-t20i-return/ and https://news24online.com/sports/ind-vs-nz-morne-morkel-backs-bhuvneshwar-kumar-after-expensive-t20i-return/947064/
+7. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Bhuvneshwar Kumar", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Bhuvneshwar_Kumar and https://en.wikipedia.org/wiki/Bhuvneshwar_Kumar. Measured 2026-12-29.

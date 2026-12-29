@@ -84,6 +84,36 @@ Mohammad Hasnain was in Pakistan's 2019 World Cup squad but did not appear in an
 | Durability and workload | 4/10 | 43 internationals; suspended for four months in 2022 [1]. |
 | Big-match impact | 5/10 | Player of the 2019 PSL final [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **27** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **32** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [5]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 1,139 views a month, December 2025 to November 2026 | 45% | 29 | 13.2 |
+| Sustained attention | 1,674 views in the median month since July 2015 | 30% | 34 | 10.1 |
+| Global reach | 8 Wikipedia language editions | 25% | 13 | 3.3 |
+| **Total** |  | 100% |  | **27** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Pace 8, Wicket-taking threat 5, Big-match impact 5, Control and economy 4 | 35% | 55 | 19.2 |
+| Career weight | 15 ODIs, 28 T20Is | 25% | 53 | 13.3 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **32** |
+
+- **Not counted against the player:** the 2022 suspension for an illegal bowling action, which is a technical matter and not misconduct.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Youngest bowler to take a T20I hat-trick**, 19 years 183 days, v Sri Lanka, 2019 [1].
@@ -97,12 +127,15 @@ Mohammad Hasnain was in Pakistan's 2019 World Cup squad but did not appear in an
 - **Selection:** Geo News reported that he hoped to earn a recall with strong PSL performances; no recall was found in the sources consulted [3].
 - **Domestic:** in February 2026 he said he had not taken the number of wickets he wanted in the first-class season, as reported by Cricket Pakistan [3].
 
-## Off-field and context
+## Controversies
 
 - **Illegal action, 2022.** Reported on 15 January 2022 in the Big Bash, suspended from international bowling by the ICC in February, and cleared on 9 June 2022 [1].
+- **Stoinis's gesture, August 2022.** Two months after Hasnain's action was cleared, Marcus Stoinis appeared to mimic a throw after being dismissed by him in The Hundred. The match referee spoke to Stoinis, who was not charged [4].
 
 ## Sources
 
 1. Wikipedia, "Mohammad Hasnain" (infobox cites ESPNcricinfo, 15 March 2025; page last edited 16 December 2026). https://en.wikipedia.org/wiki/Mohammad_Hasnain. Accessed 25 December 2026.
 2. ESPN scorecards of Pakistan's 2019 World Cup matches (Pakistan XIs). https://www.espn.com/cricket/series/8039/scorecard/1144484/utils , /1144488/utils , /1144499/utils , /1144504/utils , /1144512/utils , /1144515/utils , /1144518/utils , /1144525/utils. Accessed 25 December 2026.
 3. ESPNcricinfo player profile; Geo News, "Pakistani pacer hopes for strong performance in PSL to earn national recall"; Batting with Bimal (citing Cricket Pakistan), 21 February 2026 (via search results). https://www.espncricinfo.com/ci/content/player/1158100.html ; https://www.geo.tv/latest/599241-pakistani-pacer-hopes-for-strong-performance-in-psl-to-earn-national-recall ; https://battingwithbimal.com/2026/02/21/didnt-get-the-number-of-wickets-i-wanted-pakistan-fast-bowler-seen-as-a-bright-prospect-felt-he-was-bowling-well/. Accessed 25 December 2026.
+4. ESPNcricinfo, "Stoinis to avoid formal sanctions after appearing to question Hasnain's bowling action", August 2022 (via search results). https://africa.espn.com/cricket/story/_/id/34402500/no-formal-sanctions-marcus-stoinis-incident-mohammad-hasnain. Accessed 29 December 2026.
+5. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Mohammad Hasnain", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Mohammad_Hasnain and https://en.wikipedia.org/wiki/Mohammad_Hasnain. Measured 2026-12-29.

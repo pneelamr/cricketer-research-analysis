@@ -91,6 +91,35 @@ Ankola played one match at the 1996 World Cup [3].
 | Big-match impact | 3/10 | 0 for 28 in his one World Cup match [3]. |
 | Batting and fielding contribution | 3/10 | ODI batting average 3.77 [2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **44** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **30** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [6]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 7,736 views a month, December 2025 to November 2026 | 45% | 52 | 23.2 |
+| Sustained attention | 8,357 views in the median month since July 2015 | 30% | 52 | 15.7 |
+| Global reach | 13 Wikipedia language editions | 25% | 22 | 5.4 |
+| **Total** |  | 100% |  | **44** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Control and economy 5, Wicket-taking threat 4, Variation and skill range 4, Versatility across formats 3 | 35% | 40 | 14.0 |
+| Career weight | 1 Test, 20 ODIs | 25% | 49 | 12.3 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | National selector; chief selector of Mumbai | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **30** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Test debut alongside Sachin Tendulkar and Waqar Younis**, Karachi, 15 November 1989 [1].
@@ -106,6 +135,10 @@ Ankola played one match at the 1996 World Cup [3].
 
 - **Personal:** in 2008 he was reported to be in treatment at a rehabilitation centre in Pune; he and his first wife divorced in 2011 [1].
 
+## Controversies
+
+No notable controversy, sanction or disciplinary case was found, either in the sources used for this dossier or in a web search on 29 December 2026.
+
 ## Sources
 
 1. Wikipedia, "Salil Ankola". https://en.wikipedia.org/wiki/Salil_Ankola. Accessed 2 December 2026.
@@ -113,3 +146,4 @@ Ankola played one match at the 1996 World Cup [3].
 3. Cricinfo archive scorecard, India v Sri Lanka, Delhi, 2 March 1996. https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC96/WC96-MATCHES/GROUP-A/IND_SL_WC96_ODI24_02MAR1996.html. Accessed 2 December 2026.
 4. ThePrint, "Chetan retained as chairman of selectors; Ankola, Das and Banerjee in panel", January 2023 (via search results). https://theprint.in/sport/chetan-retained-as-chairman-of-selectors-ankola-das-and-banerjee-in-panel/1303382/. Accessed 2 December 2026.
 5. Wisden, "Ajay Ratra replaces Salil Ankola: who are part of the BCCI men's selection committee", 2024 (via search results). https://wisden.com/cricket-news/ajay-ratra-replaces-salil-ankola-who-are-part-of-the-bcci-mens-selection-committee. Accessed 2 December 2026.
+6. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Salil Ankola", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Salil_Ankola and https://en.wikipedia.org/wiki/Salil_Ankola. Measured 2026-12-29.

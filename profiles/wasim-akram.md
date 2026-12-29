@@ -54,7 +54,7 @@ Notes on the tables:
 - **Lancashire, 1988–98.** He opened the bowling in one-day cricket and captained the county to the NatWest Trophy and Sunday League in 1998 [1].
 - **Injury and rebuilding.** A groin injury in the late 1980s needed two operations; he returned in the 1990s bowling with more emphasis on swing and accuracy [1].
 - **1992 World Cup.** 18 wickets and Man of the Match in the final (see below).
-- **Captaincy, from 1992–93.** His first tour as captain, to the West Indies in 1993, included his arrest in Grenada with three teammates (see Off-field). He was Wisden Cricketer of the Year in 1993 [1].
+- **Captaincy, from 1992–93.** His first tour as captain, to the West Indies in 1993, included his arrest in Grenada with three teammates (see Controversies). He was Wisden Cricketer of the Year in 1993 [1].
 - **Peak, 1992–97.** 198 ODI wickets at 21.86 in 131 matches, including 46 in 1993 [1].
 - **1999 World Cup.** He led Pakistan to the final, lost to Australia by eight wickets [1].
 - **End, 2003.** Pakistan's best bowler at the 2003 World Cup with 12 wickets in six matches, he was among eight senior players dropped after the team's first-round exit, and had no farewell match [1].
@@ -109,6 +109,36 @@ Wasim Akram played 17 matches across the 1987 and 1992 World Cups, including all
 | Big-match impact | 9/10 | Man of the Match in the 1992 final; 17 Test match awards [1][4]. |
 | Batting and fielding contribution | 6/10 | 257* and three Test hundreds; ODI average 16.52 [1][2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **59** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **86** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [11]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 29,887 views a month, December 2025 to November 2026 | 45% | 67 | 30.3 |
+| Sustained attention | 33,584 views in the median month since July 2015 | 30% | 69 | 20.6 |
+| Global reach | 20 Wikipedia language editions | 25% | 33 | 8.3 |
+| **Total** |  | 100% |  | **59** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Wicket-taking threat 10, Variation and skill range 10, Control and economy 9, Versatility across formats and conditions 9 | 35% | 95 | 33.2 |
+| Career weight | 104 Tests, 356 ODIs | 25% | 99 | 24.8 |
+| Honours | ICC Hall of Fame (50); Wisden Leading Cricketer in the World (25); Wisden Cricketer of the Year (20); Hilal-i-Imtiaz (20); Pride of Performance (10); PCB Hall of Fame (10); winner's squad, 1992 World Cup (10); 145 in all, capped at 100 | 25% | 100 | 25.0 |
+| Leadership and service | Captained Pakistan in 25 Tests and 109 ODIs | 15% | 100 | 15.0 |
+| Conduct | Fined by the Qayyum inquiry, which recommended he not captain again, 2000 (-12) | deduction | - | -12 |
+| **Total** |  | 100% |  | **86** |
+
+- **Not counted against the player:** the 1993 marijuana charge in Grenada, for which no outcome was found, and the 1992 ball-tampering accusations, for which no evidence was found.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **First bowler to 500 ODI wickets**, at the 2003 World Cup; 502 in all, the most by a seam bowler and second only to Muttiah Muralitharan [1].
@@ -119,6 +149,7 @@ Wasim Akram played 17 matches across the 1987 and 1992 World Cups, including all
 - **Four wickets in an over** in a Test, v West Indies, Lahore, 1990–91 [1].
 - **Most ODI wickets as captain:** 158 [1].
 - **Honours:** Wisden Cricketer of the Year 1993; ICC Hall of Fame, 30 September 2009; Hilal-e-Imtiaz, 23 March 2019; PCB Hall of Fame [1][6].
+- **Also listed** in Wikipedia's award categories: the Pride of Performance and Wisden's Leading Cricketer in the World (from its retrospective list) [11].
 
 ## After playing
 
@@ -129,11 +160,14 @@ Wasim Akram played 17 matches across the 1987 and 1992 World Cups, including all
 
 ## Off-field and context
 
-- **Grenada, 1993.** On his first tour as captain he was arrested with Waqar Younis, Aaqib Javed and Mushtaq Ahmed and charged with possession of marijuana; the outcome was not found in reachable sources [1].
-- **Ball-tampering accusations, 1992.** English media accused Pakistan's bowlers of tampering after the 1992 tour of England; no video evidence was found, and reverse swing was then little understood outside Pakistan [1].
-- **Match-fixing inquiry, 2000.** Justice Qayyum's report fined him Rs 300,000, recommended that he not captain Pakistan again, and said he "cannot be said to be above suspicion", having escaped a guilty finding only on "the benefit of the doubt" after Ata-ur-Rehman changed his testimony. He denied wrongdoing and in 1998 had briefly retired to fight the allegations [1][8].
 - **Cocaine addiction.** In his 2022 memoir he disclosed an addiction to cocaine after his playing career, which he said ended after his first wife's death in 2009 [9].
 - **Diabetes.** Diagnosed at 30, he has campaigned on diabetes awareness [1].
+
+## Controversies
+
+- **Ball-tampering accusations, 1992.** English media accused Pakistan's bowlers of tampering after the 1992 tour of England; no video evidence was found, and reverse swing was then little understood outside Pakistan [1].
+- **Grenada, 1993.** On his first tour as captain he was arrested with Waqar Younis, Aaqib Javed and Mushtaq Ahmed and charged with possession of marijuana; the outcome was not found in reachable sources [1].
+- **Match-fixing inquiry, 2000.** Justice Qayyum's report fined him Rs 300,000, recommended that he not captain Pakistan again, and said he "cannot be said to be above suspicion", having escaped a guilty finding only on "the benefit of the doubt" after Ata-ur-Rehman changed his testimony. He denied wrongdoing and in 1998 had briefly retired to fight the allegations [1][8].
 
 ## Sources
 
@@ -147,3 +181,4 @@ Wasim Akram played 17 matches across the 1987 and 1992 World Cups, including all
 8. Cricinfo archive, the Qayyum report; ESPNcricinfo, "Match-fixing judge reveals 'soft corner' for Akram" (via search results). https://i.imgci.com/link_to_database/NATIONAL/PAK/NEWS/qayyumreport/qayyum_report.html ; https://www.espncricinfo.com/print/story/232548. Accessed 3 December 2026.
 9. ESPNcricinfo, "Wasim Akram reveals he was addicted to cocaine after playing career ended", October 2022 (via search results). https://www.espncricinfo.com/story/wasim-akram-reveals-he-was-addicted-to-cocaine-after-playing-career-ended-1342329. Accessed 3 December 2026.
 10. Wikipedia, "Mushtaq Ahmed (cricketer)". https://en.wikipedia.org/wiki/Mushtaq_Ahmed_(cricketer). Accessed 3 December 2026.
+11. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Wasim Akram", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Wasim_Akram and https://en.wikipedia.org/wiki/Wasim_Akram. Measured 2026-12-29.

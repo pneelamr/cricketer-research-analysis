@@ -146,6 +146,35 @@ Notes on the tables:
 | Durability | 3/10 | Back surgery, an ankle injury and two quadriceps injuries; no cricket since May 2026 |
 | Leadership | 7/10 | IPL title in his first season as captain and a final the next year, but Mumbai last and ninth in two of his three seasons |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **68** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **56** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [14]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 75,415 views a month, December 2025 to November 2026 | 45% | 78 | 35.1 |
+| Sustained attention | 72,557 views in the median month since July 2015 | 30% | 78 | 23.3 |
+| Global reach | 22 Wikipedia language editions | 25% | 37 | 9.2 |
+| **Total** |  | 100% |  | **68** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Match impact and balance 9, Batting 7, Bowling 7, Fielding 7 | 35% | 75 | 26.2 |
+| Career weight | 11 Tests, 94 ODIs, 138 T20Is | 25% | 82 | 20.4 |
+| Honours | winner's squad, 2024 T20 World Cup, 2025 Champions Trophy, 2026 T20 World Cup (20) | 25% | 20 | 5.0 |
+| Leadership and service | Led India in T20Is in 2022-23; IPL-winning captain | 15% | 50 | 7.5 |
+| Conduct | Suspended and fined over remarks on a chat show, 2019; he apologised (-3) | deduction | - | -3 |
+| **Total** |  | 100% |  | **56** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **First Indian to be No. 1 in the ICC T20I all-rounder rankings,** during the 2024 T20 World Cup [1].
@@ -187,10 +216,6 @@ Notes on the tables:
 
 ## Off-field and context
 
-- ***Koffee with Karan,* 2019.**
-  - He made sexist and crude remarks on the chat show in January 2019 and apologised [1].
-  - The BCCI suspended him pending an inquiry, and Gillette suspended an endorsement. The suspension was lifted on 24 January 2019 [1].
-- **The 2024 Mumbai captaincy.** His appointment in place of Rohit Sharma, after a trade from Gujarat, made him the target of booing at Mumbai's home matches that season [1].
 - **Injuries** [7][8][9]:
   - Back injury at the 2018 Asia Cup, followed by surgery in London in October 2019.
   - Left ankle injury at the 2023 World Cup.
@@ -200,6 +225,14 @@ Notes on the tables:
   - His father died in January 2021.
   - He became engaged to the actor Nataša Stanković on 1 January 2020. Their son was born on 30 July 2020.
   - They announced their separation by mutual agreement in July 2024.
+
+## Controversies
+
+- ***Koffee with Karan,* 2019.**
+  - He made sexist and crude remarks on the chat show in January 2019 and apologised [1].
+  - The BCCI suspended him pending an inquiry, and Gillette suspended an endorsement. The suspension was lifted on 24 January 2019 [1].
+- **Fine, 2019.** The BCCI ombudsman later fined him and KL Rahul Rs 20 lakh each over the programme [13].
+- **The 2024 Mumbai captaincy.** His appointment in place of Rohit Sharma, after a trade from Gujarat, made him the target of booing at Mumbai's home matches that season [1].
 
 ## Sources
 
@@ -217,3 +250,5 @@ All accessed 26 November 2026. "Snippet" means the page refused automated access
 10. Asianet Newsable, "IPL 2027: Arshdeep Singh joins MI as Hardik Pandya moves to the PBKS"; Outlook India, "Mumbai Indians: full list of retained and released players ahead of IPL 2027", November 2026 (snippets). https://newsable.asianetnews.com/sports/ipl-2027-arshdeep-singh-joins-mi-as-hardik-pandya-moves-to-the-pbks-articleshow-kz5ygeq and https://www.outlookindia.com/sports/cricket/mumbai-indians-retained-released-players-full-list-ipl-2027
 11. CricketAddictor, "Hardik Pandya, the most hated indispensable man: why India cannot win T20 World Cup 2026 without him" (snippet). https://cricketaddictor.com/cricket-news/hardik-pandya-the-most-hated-indispensable-man-why-india-cannot-win-t20-world-cup-2026-without-him-384093
 12. InsideSport, Hardik Pandya's 2026 T20 World Cup match-by-match figures; India TV, "For first time in his career, Hardik Pandya achieves major unwanted record in IND vs PAK T20 World Cup clash", 15 February 2026 (snippets). https://www.insidesport.in/?p=1204304 and https://www.indiatvnews.com/sports/cricket/for-first-time-in-his-career-hardik-pandya-achieves-major-unwanted-record-in-ind-vs-pak-t20-world-cup-clash-2026-02-15-1030399
+13. The Tribune (India), "Pandya, Rahul slapped Rs 20 lakh fine", 2019 (via search results). https://www.tribuneindia.com/news/archive/sport/pandya-rahul-slapped-rs-20-lakh-fine-761339. Accessed 29 December 2026.
+14. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Hardik Pandya", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Hardik_Pandya and https://en.wikipedia.org/wiki/Hardik_Pandya. Measured 2026-12-29.

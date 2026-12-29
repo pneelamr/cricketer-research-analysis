@@ -113,6 +113,35 @@ Notes on the tables:
 | Captaincy | 7/10 | 8 wins and 6 losses in 25 Tests, with firsts in the West Indies, South Africa and England [9][11]. The 2007 World Cup group-stage exit and a two-year full-time tenure cap the score [1]. |
 | Coaching and influence | 8/10 | Won the 2018 Under-19 World Cup and the 2024 T20 World Cup as coach [1]. India's white-ball World Cup record under him was 21 wins and 3 defeats, but they lost both the 2023 ODI World Cup and WTC finals [27]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **65** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **91** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [37]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 29,923 views a month, December 2025 to November 2026 | 45% | 67 | 30.3 |
+| Sustained attention | 54,239 views in the median month since July 2015 | 30% | 74 | 22.3 |
+| Global reach | 30 Wikipedia language editions | 25% | 50 | 12.5 |
+| **Total** |  | 100% |  | **65** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Technique and defence 10, Consistency 9, Big-match impact 9, Longevity and durability 9 | 35% | 92 | 32.4 |
+| Career weight | 164 Tests, 344 ODIs, 1 T20I | 25% | 100 | 25.0 |
+| Honours | ICC Hall of Fame (50); ICC annual or decade award x2 (30); Wisden Cricketer of the Year (20); Padma Bhushan (20); Padma Shri (10); Arjuna Award (5); C K Nayudu Award (10); winner's squad, 2002 Champions Trophy (shared) (10); 155 in all, capped at 100 | 25% | 100 | 25.0 |
+| Leadership and service | India captain, including 25 Tests; head coach of the 2024 T20 World Cup winners | 15% | 100 | 15.0 |
+| Conduct | Fined 50% of his match fee for ball-tampering, 2004 (-6) | deduction | - | -6 |
+| **Total** |  | 100% |  | **91** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 Status checked 17 November 2026.
@@ -139,6 +168,7 @@ Status checked 17 November 2026.
 - **ICC:** Cricketer of the Year and Test Player of the Year, 2004; captain of the ICC Test Team of the Year, 2006; Hall of Fame, July 2018, the fifth Indian inducted [1].
 - **BCCI:** Col. C. K. Nayudu Lifetime Achievement Award, presented at the Naman Awards in New Delhi on 15 March 2026 [34].
 - **Other:** first non-Australian to deliver the Bradman Oration, Canberra, December 2011; Don Bradman Award, 2012 [1].
+- **Champions Trophy, 2002:** in the India squad that shared the title with Sri Lanka after the final was washed out [38].
 
 ## After playing
 
@@ -149,14 +179,18 @@ Status checked 17 November 2026.
 
 ## Off-field and context
 
+- **Leaving the captaincy, 2007.** He met BCCI president Sharad Pawar on 13 September 2007 to resign, months after the World Cup exit and soon after the series win in England [1].
+- **Personal.** He married Vijeta Pendharkar, a surgeon from Nagpur, on 4 May 2003. They have two sons, Samit (born 2005) and Anvay (born 2009) [1].
+- **Social work.** He has supported UNICEF, an AIDS awareness campaign and the Children's Movement for Civic Awareness [1].
+
+## Controversies
+
+- **Ball-tampering fine, January 2004.** In a one-day match against Zimbabwe at Brisbane, television showed him applying a lozenge to the ball. The match referee, Clive Lloyd, fined him 50% of his match fee and said it was no accident; Dravid, the coach John Wright and the captain Sourav Ganguly said it was [36].
 - **Multan declaration, 2004.** As stand-in captain against Pakistan, he declared at 675/5 with Tendulkar on 194 not out [23].
   - India won by an innings and 52 runs [23].
   - In his autobiography Tendulkar wrote that he was "shocked" by the decision [23].
   - Coach John Wright later wrote that he should have persuaded Dravid to declare earlier [23].
   - Dravid said there was no lasting rift and later admitted he regretted the timing: "We respect each other too much to let it linger on" [23].
-- **Leaving the captaincy, 2007.** He met BCCI president Sharad Pawar on 13 September 2007 to resign, months after the World Cup exit and soon after the series win in England [1].
-- **Personal.** He married Vijeta Pendharkar, a surgeon from Nagpur, on 4 May 2003. They have two sons, Samit (born 2005) and Anvay (born 2009) [1].
-- **Social work.** He has supported UNICEF, an AIDS awareness campaign and the Children's Movement for Civic Awareness [1].
 
 ## Sources
 
@@ -197,3 +231,6 @@ Accessed 17 November 2026. "(snippet)" means the figures were read from search-r
 33. Sky Sports, "Joe Root reappointed England Test captain as Stephen Fleming named head coach following Brendon McCullum's departure", 2026 (snippet). https://www.skysports.com/cricket/news/13568100/joe-root-reappointed-england-test-captain-as-stephen-fleming-named-head-coach-following-brendon-mccullums-departure
 34. BCCI, "BCCI to honour Roger Binny, Rahul Dravid and Mithali Raj with Lifetime Achievement Awards at Naman Awards 2026" (snippet). https://www.bcci.tv/articles/2026/news/55556330/bcci-to-honour-roger-binny-rahul-dravid-and-mithali-raj-with-lifetime-achievement-awards-at-naman-awards-2026
 35. Guinness World Records, "Rahul Dravid retires: India cricket legend calls time on record-breaking career", March 2012 (snippet). https://www.guinnessworldrecords.com/news/2012/3/rahul-dravid-retires-india-cricket-legend-calls-time-on-record-breaking-career
+36. ESPNcricinfo, "Lloyd: Dravid's tampering was no accident"; "Wright defends Dravid in ball-tampering case", January 2004 (via search results). https://www.espncricinfo.com/story/lloyd-dravid-s-tampering-was-no-accident-137763 ; https://www.espncricinfo.com/story/wright-defends-dravid-in-ball-tampering-case-137724. Accessed 29 December 2026.
+37. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Rahul Dravid", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Rahul_Dravid and https://en.wikipedia.org/wiki/Rahul_Dravid. Measured 2026-12-29.
+38. Wikipedia, "2002 ICC Champions Trophy squads" (via search results). https://en.wikipedia.org/wiki/2002_ICC_Champions_Trophy_squads. Accessed 29 December 2026.

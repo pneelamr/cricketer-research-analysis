@@ -104,6 +104,35 @@ Total: 1 + 12 + 0 + 24 + 10 + 14 = 61 runs [4][5][6]. The dismissals listed are 
 | Fitness and durability | 7/10 | 88 Tests over ten years; a leg injury ended his career in 1986 [1]. |
 | Big-match impact | 8/10 | 14 dismissals and the record ninth-wicket stand at the 1983 World Cup [4][5]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **42** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **66** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [11]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 5,259 views a month, December 2025 to November 2026 | 45% | 47 | 21.2 |
+| Sustained attention | 5,880 views in the median month since July 2015 | 30% | 48 | 14.5 |
+| Global reach | 15 Wikipedia language editions | 25% | 25 | 6.2 |
+| **Total** |  | 100% |  | **42** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Keeping to spin 9, Glovework 8, Big-match impact 8, Keeping to pace 7 | 35% | 80 | 28.0 |
+| Career weight | 88 Tests, 49 ODIs | 25% | 85 | 21.2 |
+| Honours | Padma Shri (10); Arjuna Award (5); C K Nayudu Award (10); winner's squad, 1983 World Cup (10) | 25% | 35 | 8.8 |
+| Leadership and service | Chairman of selectors 2003-04 | 15% | 50 | 7.5 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **66** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Six dismissals in a Test innings** in his second Test (1976), equalling the world record at the time [1].
@@ -111,6 +140,7 @@ Total: 1 + 12 + 0 + 24 + 10 + 14 = 61 runs [4][5][6]. The dismissals listed are 
 - **Ninth-wicket ODI record:** 126* with Kapil Dev, 1983, which stood for 27 years [5][8].
 - **235 for the seventh wicket with Ravi Shastri** v England, Bombay, 1984–85, then an Indian record [1].
 - **Awards:** Padma Shri (1982); Col C K Nayudu Lifetime Achievement Award for 2015, presented in 2016 [1].
+- **Also listed** in Wikipedia's award categories: the Arjuna Award [11].
 
 ## After playing
 
@@ -120,6 +150,10 @@ Total: 1 + 12 + 0 + 24 + 10 + 14 = 61 runs [4][5][6]. The dismissals listed are 
 ## Off-field and context
 
 - **Family:** his son Sadiq Kirmani keeps wicket for Karnataka. His eldest daughter, Nishat Fatima, is married to the son of the former India cricketer Syed Abid Ali [1].
+
+## Controversies
+
+- **End of his India career, 1986.** He has said he was dropped on the pretext of a minor injury, without explanation from the board. A rumour that an approach from World Series Cricket had counted against him earlier in his career was never confirmed [10].
 
 ## Sources
 
@@ -132,3 +166,5 @@ Total: 1 + 12 + 0 + 24 + 10 + 14 = 61 runs [4][5][6]. The dismissals listed are 
 7. Wisden Cricketers' Almanack, match report, India v Zimbabwe, Leicester, 1983 (via ESPNcricinfo, search results). https://www.espncricinfo.com/wisdenalmanack/content/story/150415.html. Accessed 27 November 2026.
 8. Wikipedia, "Kapil Dev" (on the ninth-wicket record). https://en.wikipedia.org/wiki/Kapil_Dev. Accessed 27 November 2026.
 9. Wikipedia, "Sandeep Patil" (on *Kabhie Ajnabi The*). https://en.wikipedia.org/wiki/Sandeep_Patil. Accessed 27 November 2026.
+10. Sportskeeda, "Syed Kirmani reveals injustice suffered during playing career"; Wikipedia, "Syed Kirmani" (via search results). https://www.sportskeeda.com/cricket/news-like-me-wriddhiman-saha-dropped-indian-team-peak-syed-kirmani-reveals-injustice-suffered-playing-career ; https://en.wikipedia.org/wiki/Syed_Kirmani. Accessed 29 December 2026.
+11. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Syed Kirmani", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Syed_Kirmani and https://en.wikipedia.org/wiki/Syed_Kirmani. Measured 2026-12-29.

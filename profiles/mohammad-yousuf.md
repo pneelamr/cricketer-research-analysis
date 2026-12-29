@@ -100,6 +100,36 @@ Totals: 55 runs at 18.33 from 113 balls, a strike rate of 48.67; one wicket with
 | Fielding | 6/10 | 124 international catches [2]. |
 | Leadership or influence | 3/10 | 2 wins in 9 Tests and 2 in 8 ODIs as captain [5]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **47** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **72** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [8]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 9,898 views a month, December 2025 to November 2026 | 45% | 54 | 24.5 |
+| Sustained attention | 11,139 views in the median month since July 2015 | 30% | 56 | 16.7 |
+| Global reach | 13 Wikipedia language editions | 25% | 22 | 5.4 |
+| **Total** |  | 100% |  | **47** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Technique and shot range 9, Consistency 9, Versatility across formats and conditions 8, Big-match impact 6 | 35% | 80 | 28.0 |
+| Career weight | 90 Tests, 288 ODIs, 3 T20Is | 25% | 96 | 24.0 |
+| Honours | ICC annual or decade award (20); Wisden Cricketer of the Year (20); Pride of Performance (10); Sitara-i-Imtiaz (10) | 25% | 60 | 15.0 |
+| Leadership and service | Captained Pakistan in 9 Tests and 8 ODIs; national batting coach and selector | 15% | 50 | 7.5 |
+| Conduct | PCB ban after the 2009-10 tour of Australia, ended the same year (-3) | deduction | - | -3 |
+| **Total** |  | 100% |  | **72** |
+
+- **Not counted against the player:** the 2025 remark about Suryakumar Yadav, because reports differ on whether he apologised, and the Indian Cricket League ban, a contract dispute.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Most Test runs in a calendar year:** 1,788 in 2006, still the record; Viv Richards's 1,710 (1976) is second and Joe Root's 1,708 (2021) third [3].
@@ -119,8 +149,13 @@ Totals: 55 runs at 18.33 from 113 balls, a strike rate of 48.67; one wicket with
 
 - **Captaincy record:** 9 Tests (won 2, lost 6, drawn 1), from the Test table of Wikipedia's list of Pakistan captains; 8 ODIs (won 2, lost 6) from the ODI table, read only through an automated summary [5].
 - **Ramadan, 2008.** He declined selection for the 2008 Champions Trophy because it fell during Ramadan, and in 2012 talks with Leicestershire broke down over the same issue [1].
+
+## Controversies
+
+- **Indian Cricket League, 2007–2009.** He withdrew from the unofficial league under PCB pressure, then joined in 2008 and was banned. A Pakistani court suspended the ban in February 2009 [1].
 - **2010 ban:** indefinite, alongside Younis Khan, after the Australia tour; one-year bans went to Shoaib Malik and Rana Naved-ul-Hasan [1].
 - **Shirt, November 2010.** A shirt with his name written on in ink breached ICC rules; the ICC cleared him [1].
+- **Remark about Suryakumar Yadav, September 2025.** On Samaa TV, during the Asia Cup handshake dispute, he repeatedly changed the India captain's name to a word meaning "pig". He later said he had meant no disrespect; one outlet described his statement as an apology, others as a defence [7].
 
 ## Sources
 
@@ -130,3 +165,5 @@ Totals: 55 runs at 18.33 from 113 balls, a strike rate of 48.67; one wicket with
 4. cricketweb.net StatsSpider scorecards of Pakistan's 2007 World Cup matches. https://www.cricketweb.net/statsspider/oneday/2531.php ; https://www.cricketweb.net/statsspider/oneday/2539.php ; https://www.cricketweb.net/statsspider/oneday/2547.php. Accessed 25 December 2026.
 5. Wikipedia, "List of Pakistan national cricket captains" (Test table read in full; ODI table through an automated summary). https://en.wikipedia.org/wiki/List_of_Pakistan_national_cricket_captains. Accessed 25 December 2026.
 6. Dawn, "Yousuf 'voluntarily' resigns from selection committee" and "Mohammad Yousuf resigns from PCB selection committee citing 'personal reasons'", September 2024 (via search results). https://dawn.com/news/1862010 ; https://dawn.com/news/1861911. Accessed 25 December 2026.
+7. The Tribune (India), "Didn't mean disrespect: Yousuf defends derogatory remarks on Suryakumar after facing backlash", 16 September 2025; Cricket.one (via search results). https://www.tribuneindia.com/news/sports/didnt-mean-disrespect-yousuf-defends-derogatory-remarks-on-suryakumar-after-facing-backlash ; https://cricket.one/who-said-what/mohammad-yousuf-apologizes-for-abusive-remark-on-suryakumar-yadav/68c9a4289b295650cc92c8af. Accessed 29 December 2026.
+8. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Mohammad Yousuf (cricketer)", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Mohammad_Yousuf_(cricketer) and https://en.wikipedia.org/wiki/Mohammad_Yousuf_(cricketer). Measured 2026-12-29.

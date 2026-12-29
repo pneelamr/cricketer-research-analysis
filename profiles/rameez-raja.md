@@ -108,6 +108,35 @@ Totals: 698 runs at 53.69, three hundreds and two fifties; 4 catches. He did not
 | Fielding | 5/10 | 33 catches in 198 ODIs [2]. |
 | Leadership or influence | 5/10 | Lost more than he won as captain; later PCB chairman [1][4]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **40** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **59** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [7]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 4,699 views a month, December 2025 to November 2026 | 45% | 46 | 20.6 |
+| Sustained attention | 6,207 views in the median month since July 2015 | 30% | 49 | 14.7 |
+| Global reach | 10 Wikipedia language editions | 25% | 17 | 4.2 |
+| **Total** |  | 100% |  | **40** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Big-match impact 8, Technique and shot range 6, Consistency 6, Longevity and durability 6 | 35% | 65 | 22.8 |
+| Career weight | 57 Tests, 198 ODIs | 25% | 90 | 22.5 |
+| Honours | winner's squad, 1992 World Cup (10) | 25% | 10 | 2.5 |
+| Leadership and service | Captained Pakistan in 5 Tests and 22 ODIs; PCB chairman 2021-22 | 15% | 75 | 11.2 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **59** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Three World Cup hundreds**, 113 in 1987, and 102* and 119* in 1992 [5].
@@ -121,6 +150,10 @@ Totals: 698 runs at 53.69, three hundreds and two fifties; 4 catches. He did not
 - **PCB chairman**, the 35th, from September 2021 to December 2022 [1].
 - **Media.** He runs a YouTube channel, Ramiz Speaks, and in 2024 launched a late-night interview show, *Showtime With Ramiz Raja*, on Suno News [1].
 
+## Controversies
+
+- **Removal as PCB chairman, December 2022.** The government replaced him with a committee under Najam Sethi after 15 months in office, following a 3–0 home defeat by England. He alleged political interference and said he had not been allowed to collect his belongings. The PCB disputed this and threatened legal action over his remarks about Sethi [6].
+
 ## Sources
 
 1. Wikipedia, "Ramiz Raja". https://en.wikipedia.org/wiki/Ramiz_Raja. Accessed 3 December 2026.
@@ -128,3 +161,5 @@ Totals: 698 runs at 53.69, three hundreds and two fifties; 4 catches. He did not
 3. ESPNcricinfo, Ramiz Raja player page (via search results). https://www.espncricinfo.com/cricketers/ramiz-raja-42420. Accessed 3 December 2026.
 4. Wikipedia, "List of Pakistan national cricket captains". https://en.wikipedia.org/wiki/List_of_Pakistan_national_cricket_captains. Accessed 3 December 2026.
 5. Cricinfo archive scorecards of Pakistan's 1987 and 1992 World Cup matches, for example Pakistan v England, Karachi 1987, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC87/GROUP-B/ENG_PAK_WC87_ODI13_20OCT1987.html , New Zealand v Pakistan, Christchurch 1992, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC92/LEAGUE/NZ_PAK_WC92_ODI34_18MAR1992.html , and the 1992 final, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC92/PAK_ENG_WC92_ODI-FINAL_25MAR1992.html ; tournament averages, https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC92/AVS/WC92_AVS_PAK.html. Accessed 3 December 2026.
+6. ESPNcricinfo, "Ramiz Raja removed as PCB chairman", December 2022; Outlook India, "PCB livid at Ramiz Raja's outburst, threatens legal action" (via search results). https://www.espncricinfo.com/story/ramiz-raja-removed-as-pcb-chairman-1350609 ; https://www.outlookindia.com/amp/story/sports/pcb-livid-at-ramiz-raja-s-outburst-threatens-legal-action-news-248990. Accessed 29 December 2026.
+7. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Ramiz Raja", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Ramiz_Raja and https://en.wikipedia.org/wiki/Ramiz_Raja. Measured 2026-12-29.

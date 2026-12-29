@@ -129,6 +129,35 @@ Across both: 794 runs at 52.93 (strike rate 85.75) in 17 matches, with one hundr
 | Fielding | 6/10 | 192 international catches [1]. |
 | Leadership or influence | 5/10 | Ten wins in his first 20 Tests as captain; resigned twice [1][2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **64** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **83** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [7]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 49,317 views a month, December 2025 to November 2026 | 45% | 73 | 32.9 |
+| Sustained attention | 49,493 views in the median month since July 2015 | 30% | 73 | 21.9 |
+| Global reach | 21 Wikipedia language editions | 25% | 35 | 8.8 |
+| **Total** |  | 100% |  | **64** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Technique and shot range 9, Consistency 9, Versatility across formats and conditions 8, Longevity and durability 8 | 35% | 85 | 29.7 |
+| Career weight | 68 Tests, 148 ODIs, 145 T20Is | 25% | 92 | 23.0 |
+| Honours | ICC annual or decade award x3 (40); Sitara-i-Imtiaz (10); winner's squad, 2017 Champions Trophy (10) | 25% | 60 | 15.0 |
+| Leadership and service | Captained Pakistan in all three formats, including 20 Tests in the first spell | 15% | 100 | 15.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **83** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **ICC Men's ODI Cricketer of the Year**, 2021 and 2022, the first Pakistani to win it, and the **Sir Garfield Sobers Trophy**, 2022 [1].
@@ -152,8 +181,11 @@ Across both: 794 runs at 52.93 (strike rate 85.75) in 17 matches, with one hundr
 
 ## Off-field and context
 
-- **Harassment allegations, 2020–2026.** In 2020 a woman, Hamiza Mukhtar, made allegations of sexual harassment against him and sent him a legal notice [6]. In December 2020 police said a harassment complaint against his family had been disproved. A sessions court ordered a case to be registered against him in 2021, and the Lahore High Court stayed that order. In March 2026 the High Court set the order aside, according to Dawn and APP [6]. The court made no finding on the allegations themselves.
 - **Captaincy changes:** he resigned as captain in November 2023 and in October 2024 [1].
+
+## Controversies
+
+- **Harassment allegations, 2020–2026.** In 2020 a woman, Hamiza Mukhtar, made allegations of sexual harassment against him and sent him a legal notice [6]. In December 2020 police said a harassment complaint against his family had been disproved. A sessions court ordered a case to be registered against him in 2021, and the Lahore High Court stayed that order. In March 2026 the High Court set the order aside, according to Dawn and APP [6]. The court made no finding on the allegations themselves.
 
 ## Sources
 
@@ -163,3 +195,4 @@ Across both: 794 runs at 52.93 (strike rate 85.75) in 17 matches, with one hundr
 4. ICC, "Pakistan knocked out of T20WC despite thrilling win over Sri Lanka", 28 February 2026; Gulf Today, "Babar Azam dropped for scoring too slowly, says Pakistan coach Hesson", 21 February 2026; Wisden; Khel Now (via search results). https://www.icc-cricket.com/tournaments/mens-t20-world-cup-2026/news/live-pakistan-shoot-for-semi-finals-in-sri-lanka-clash ; https://www.gulftoday.ae/sport/2026/02/21/babar-azam-dropped-for-scoring-too-slowly-says-pakistan-coach-hesson ; https://khelnow.com/cricket/has-babar-azam-played-his-last-t20i-pak-202602. Accessed 25 December 2026.
 5. Express Tribune, "PCB replaces seven players in Test squad after series loss to England", August 2026 (via search results). https://tribune.com.pk/story/2626749/pcb-replaces-seven-players-in-squad-after-series-loss-to-england. Accessed 25 December 2026.
 6. Dawn, March 2026; APP, "LHC sets aside order to register case against Babar Azam"; Express Tribune, "Police disproves harassment allegation against Babar Azam's family", December 2020 (via search results). https://www.dawn.com/news/1981444 ; https://www.app.com.pk/?p=1177261 ; https://tribune.com.pk/story/2274748/entertainment. Accessed 25 December 2026.
+7. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Babar Azam", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Babar_Azam and https://en.wikipedia.org/wiki/Babar_Azam. Measured 2026-12-29.

@@ -109,6 +109,35 @@ Totals: 225 runs at 22.50 from 241 balls, a strike rate of 93.36; 4 catches. He 
 | Fielding | 6/10 | 194 international catches, mostly at slip [1]. |
 | Leadership or influence | 6/10 | 11 wins in 31 Tests and 51 in 87 ODIs as captain; the 2006 Oval forfeit and the 2007 World Cup exit [1][8]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **50** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **65** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [12]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 11,673 views a month, December 2025 to November 2026 | 45% | 56 | 25.3 |
+| Sustained attention | 15,057 views in the median month since July 2015 | 30% | 59 | 17.8 |
+| Global reach | 17 Wikipedia language editions | 25% | 28 | 7.1 |
+| **Total** |  | 100% |  | **50** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Technique and shot range 9, Consistency 9, Versatility across formats and conditions 8, Big-match impact 8 | 35% | 85 | 29.7 |
+| Career weight | 120 Tests, 378 ODIs, 1 T20I | 25% | 100 | 25.0 |
+| Honours | Sitara-i-Imtiaz (10); PCB Hall of Fame (10); winner's squad, 1992 World Cup (10) | 25% | 30 | 7.5 |
+| Leadership and service | Captained Pakistan in 31 Tests and 87 ODIs; chief selector; Afghanistan coach | 15% | 100 | 15.0 |
+| Conduct | Fined by the Qayyum inquiry, 2000 (-6); four-ODI ban over the Oval forfeit, 2006 (-6) | deduction | - | -12 |
+| **Total** |  | 100% |  | **65** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Most international runs for Pakistan:** 20,541; the next highest, Babar Azam, had 16,038 in October 2026 [4].
@@ -120,19 +149,24 @@ Totals: 225 runs at 22.50 from 241 balls, a strike rate of 93.36; 4 catches. He 
 - **Second to 10,000 ODI runs**, after Tendulkar [1].
 - **Nine consecutive Test fifties against England**, 2001–2006, a record against a single country, according to Wikipedia [1].
 - **1992 World Cup winner**; 1999 World Cup runner-up [1].
+- **PCB Hall of Fame** member [13].
+- **Also listed** in Wikipedia's award categories: the Sitara-i-Imtiaz [12].
 
 ## After playing
 
 - **Indian Cricket League.** He captained Hyderabad Heroes in 2007, scoring 141 runs in five matches, and Lahore Badshahs, a side made up entirely of Pakistan players, in 2008 [1].
 - **Coaching.** Pakistan's batting consultant on a short-term basis in December 2012. He became Afghanistan's head coach in October 2015 and won their first series against a Test-playing nation, in Zimbabwe; at the 2016 World T20 they beat West Indies. He resigned in April 2016 to become Pakistan's chief selector [1].
-- **Chief selector, 2016–2019 and 2023.** Reappointed on 7 August 2023, before the Asia Cup and the World Cup, he resigned on 30 October 2023 (see Off-field). No later PCB role was found [1][10].
+- **Chief selector, 2016–2019 and 2023.** Reappointed on 7 August 2023, before the Asia Cup and the World Cup, he resigned on 30 October 2023 (see Controversies). No later PCB role was found [1][10].
 - **Business.** In 2010 he and Saeed Anwar started Meat One, a chain of meat shops, and in 2017 he opened a clothing store in Lahore [1].
 
 ## Off-field and context
 
 - **Captaincy record:** 31 Tests (won 11, lost 11, drawn 9) and 87 ODIs (won 51, lost 33, 3 no result), from the list of Pakistan captains [8]. Wikipedia's article on him gives ten Test defeats, which does not add up to 31 matches [1].
-- **Match-fixing inquiry, 2000.** Justice Qayyum's report fined him, along with Waqar Younis, Saeed Anwar and Akram Raza [11].
+
+## Controversies
+
 - **Toronto, 1997.** During a Sahara Cup match against India he went into the crowd and attacked a spectator who had been taunting him through a megaphone [1].
+- **Match-fixing inquiry, 2000.** Justice Qayyum's report fined him, along with Waqar Younis, Saeed Anwar and Akram Raza [11].
 - **The Oval, 2006.** After the umpires Darrell Hair and Billy Doctrove ruled that Pakistan had tampered with the ball, his team refused to take the field after tea, and he became the first captain to forfeit a Test. On 28 September 2006 the ball-tampering charge was dismissed, but he was found guilty of bringing the game into disrepute and banned for four ODIs [1].
 - **Religion in the team, 2006–07.** He and other members of the Tablighi Jamaat were accused of pressuring teammates; the PCB told players to stop public displays of religion. He denied forcing his beliefs on others [1].
 - **Resignation, 2023.** After reports that he was a director of the UK company Yazoo International, alongside the player Mohammad Rizwan and a players' agent, he resigned as chief selector, saying it would allow a transparent inquiry. The PCB set up a five-member fact-finding committee [1][10]. Its outcome was not found in reachable sources.
@@ -150,3 +184,5 @@ Totals: 225 runs at 22.50 from 241 balls, a strike rate of 93.36; 4 catches. He 
 9. Javed Miandad dossier in this set, profiles/javed-miandad.md (8,832 Test runs and 23 hundreds, from cricketweb.net and Wikipedia).
 10. PCB, "Inzamam-ul-Haq resigns as chairman of men's selection committees", 30 October 2023; Dawn, report on the PCB's acceptance of the resignation; ICC, "PCB reappoints Inzamam-ul-Haq as chief selector ahead of CWC23" (via search results). https://pcb.com.pk/press-release-detail/inzamam-ul-haq-resigns-as-chairman-of-men-s-selection-committees.html ; https://www.dawn.com/news/1787956 ; https://icc-cricket.com/news/pcb-reappoints-inzamam-ul-haq-as-chief-selector-ahead-of-cwc23. Accessed 3 December 2026.
 11. Cricinfo archive, the Qayyum report; Irish Times, "Malik given ban for life" (via search results). https://i.imgci.com/link_to_database/NATIONAL/PAK/NEWS/qayyumreport/qayyum_report.html ; https://www.irishtimes.com/sport/malik-given-ban-for-life-1.274975. Accessed 3 December 2026.
+12. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Inzamam-ul-Haq", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Inzamam-ul-Haq and https://en.wikipedia.org/wiki/Inzamam-ul-Haq. Measured 2026-12-29.
+13. The News, "PCB names Inzamam, Misbah, Mushtaq, Saeed Anwar for Hall of Fame 2024"; Wikiwand, "PCB Hall of Fame" (via search results). https://thenews.com.pk/latest/1270648-pcb-names-inzamam-misbah-mushtaq-saeed-anwar-for-hall-of-fame-2024 and https://www.wikiwand.com/en/articles/PCB_Hall_of_Fame. Accessed 29 December 2026.

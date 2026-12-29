@@ -90,6 +90,36 @@ Totals: 190 runs at 63.33, strike rate 108.57; 1 catch. He did not bowl [4].
 | Longevity and durability | 3/10 | 112 internationals over 13 years, with long gaps and a serious illness [1][2]. |
 | Fielding | 8/10 | Credited as Pakistan's first truly modern ring fielder [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **34** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **39** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [7]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 2,538 views a month, December 2025 to November 2026 | 45% | 39 | 17.4 |
+| Sustained attention | 2,969 views in the median month since July 2015 | 30% | 40 | 12.1 |
+| Global reach | 10 Wikipedia language editions | 25% | 17 | 4.2 |
+| **Total** |  | 100% |  | **34** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Fielding 8, Big-match impact 6, Technique and shot range 5, Versatility across formats and conditions 5 | 35% | 60 | 21.0 |
+| Career weight | 8 Tests, 79 ODIs, 25 T20Is | 25% | 73 | 18.3 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **39** |
+
+- **Not counted against the player:** the Indian Cricket League ban, a contract dispute that was lifted; and being named in 2026 reports about the unsanctioned Asian Legends League in Zambia, on which no final decision was found.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Highest World Cup score by a Pakistan batter:** 160 v Zimbabwe, 2007 [3].
@@ -102,8 +132,13 @@ Totals: 190 runs at 63.33, strike rate 108.57; 1 catch. He did not bowl [4].
 
 ## Off-field and context
 
-- **ICL ban, 2008–2009:** see Career arc [1].
 - **Injury:** a shoulder fracture in 2006, healed by that September [1].
+
+## Controversies
+
+- **ICL ban, 2008–2009.** The PCB banned him for joining the unofficial Indian Cricket League. A Pakistani court suspended the ban in February 2009, and the board accepted his written apology that July [1].
+- **Poisoning claim.** In a podcast reported in March 2023 he said he had been poisoned with mercury during his career and needed years of joint treatment. He named no one, and no independent confirmation was found [5].
+- **Asian Legends League, July–August 2026.** Reports named him among former Pakistan players who took part in a league in Zambia that the ICC had not sanctioned. The PCB said participants faced a two-year ban from its roles and the PSL [6]. No final decision was found.
 
 ## Sources
 
@@ -111,3 +146,6 @@ Totals: 190 runs at 63.33, strike rate 108.57; 1 catch. He did not bowl [4].
 2. cricketweb.net StatsSpider, Imran Nazir. https://www.cricketweb.net/statsspider/player/118925.php. Accessed 25 December 2026.
 3. ESPNcricinfo, 2007 World Cup reports on Pakistan v Zimbabwe; Cricinfo records, Pakistan's highest World Cup innings (via search results). https://www.espncricinfo.com/wc2007/content/story/286615.html ; https://i.imgci.com/link_to_database/STATS/WC/BY_TEAM/PAK/WC_BAT_HIGH_INNS_SCORES_PAK.html. Accessed 25 December 2026.
 4. cricketweb.net StatsSpider scorecards of Pakistan's 2007 World Cup matches. https://www.cricketweb.net/statsspider/oneday/2531.php ; https://www.cricketweb.net/statsspider/oneday/2539.php ; https://www.cricketweb.net/statsspider/oneday/2547.php. Accessed 25 December 2026.
+5. The Free Press Journal, "I was poisoned with mercury, Shahid Afridi paid 40-50 lakh", March 2023 (via search results). https://www.freepressjournal.in/sports/i-was-poisoned-with-mercury-shahid-afridi-paid-40-50-lakh-former-pakistan-cricketers-shocking-revelation. Accessed 29 December 2026.
+6. The Tribune (India), "Former Pak players like Mohd Irfan stare at ban for playing in unauthorised league: PCB"; Yahoo Sports, "Pakistan cricketers face two-year PCB ban after playing in 'unsanctioned' Zambia T20 league", August 2026 (via search results). https://www.tribuneindia.com/news/sports/former-pak-players-like-mohd-irfan-stare-at-ban-for-playing-in-unauthorised-league-pcb ; https://sports.yahoo.com/articles/pakistan-cricketers-face-two-pcb-071200811.html. Accessed 29 December 2026.
+7. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Imran Nazir (cricketer)", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Imran_Nazir_(cricketer) and https://en.wikipedia.org/wiki/Imran_Nazir_(cricketer). Measured 2026-12-29.

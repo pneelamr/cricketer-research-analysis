@@ -89,6 +89,35 @@ Shafiq Ahmed was a member of Pakistan's 14-man squad for the 1975 World Cup but 
 | Longevity and durability | 8/10 | 266 first-class matches over 24 seasons [1]. |
 | Fielding | 4/10 | 218 first-class catches; none in Tests [1][2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **5** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **31** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [7]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 126 views a month, December 2025 to November 2026 | 45% | 4 | 1.7 |
+| Sustained attention | 123 views in the median month since July 2015 | 30% | 3 | 1.0 |
+| Global reach | 6 Wikipedia language editions | 25% | 10 | 2.5 |
+| **Total** |  | 100% |  | **5** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Longevity and durability 8, Technique and shot range 6, Consistency 5, Fielding 4 | 35% | 58 | 20.1 |
+| Career weight | 6 Tests, 3 ODIs | 25% | 43 | 10.8 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **31** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Most Tests without a win or a loss:** all six of his Tests were drawn, a record he shares with India's Chandrasekhar Gadkari [1][5].
@@ -98,6 +127,10 @@ Shafiq Ahmed was a member of Pakistan's 14-man squad for the 1975 World Cup but 
 
 - **Match referee:** he officiated as referee in 14 first-class and 9 List A matches [1].
 
+## Controversies
+
+No notable controversy, sanction or disciplinary case was found, either in the sources used for this dossier or in a web search on 29 December 2026.
+
 ## Sources
 
 1. Wikipedia, "Shafiq Ahmed". https://en.wikipedia.org/wiki/Shafiq_Ahmed. Accessed 3 December 2026.
@@ -106,3 +139,4 @@ Shafiq Ahmed was a member of Pakistan's 14-man squad for the 1975 World Cup but 
 4. Cricinfo archive scorecards, 1975 World Cup: Australia v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC75/AUS_PAK_WC75_ODI3_07JUN1975.html ; Pakistan v West Indies, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC75/PAK_WI_WC75_ODI8_11JUN1975.html ; Pakistan v Sri Lanka, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC75/PAK_SL_WC75_ODI12_14JUN1975.html. Accessed 3 December 2026.
 5. ESPNcricinfo, Shafiq Ahmed profile, and CricketArchive, Test matches played by Shafiq Ahmed (via search results). https://www.espncricinfo.com/cricketers/shafiq-ahmed-42636 ; https://cricketarchive.com/Archive/Players/1/1432/Test_Matches.html. Accessed 3 December 2026.
 6. cricketweb.net StatsSpider, Mansoor Akhtar. https://www.cricketweb.net/statsspider/player/343740.php. Accessed 3 December 2026.
+7. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Shafiq Ahmed", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Shafiq_Ahmed and https://en.wikipedia.org/wiki/Shafiq_Ahmed. Measured 2026-12-29.

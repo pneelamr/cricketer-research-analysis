@@ -99,6 +99,35 @@ Totals: 189 runs at 31.50 with two fifties; 2 wickets for 20 runs; 3 catches [6]
 | Fielding | 5/10 | 28 catches in 41 Tests [2]. |
 | Leadership or influence | 4/10 | Later coached Pakistan to an Asian Games bronze [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **21** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **44** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [7]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 657 views a month, December 2025 to November 2026 | 45% | 23 | 10.3 |
+| Sustained attention | 692 views in the median month since July 2015 | 30% | 23 | 7.0 |
+| Global reach | 9 Wikipedia language editions | 25% | 15 | 3.8 |
+| **Total** |  | 100% |  | **21** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Longevity and durability 8, Technique and shot range 6, Consistency 6, Big-match impact 5 | 35% | 62 | 21.9 |
+| Career weight | 41 Tests, 19 ODIs | 25% | 72 | 18.1 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | Coached Pakistan at the 2010 Asian Games | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **44** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Three brothers in one Test:** with Hanif and Mushtaq against New Zealand at Karachi in October 1969, one of the few instances in Test history [4].
@@ -110,6 +139,10 @@ Totals: 189 runs at 31.50 with two fifties; 2 wickets for 20 runs; 3 catches [6]
 - **Umpiring:** he stood in one ODI, in 2000 [1].
 - **Coaching:** he coached the Pakistan team that won bronze at the 2010 Asian Games [1].
 
+## Controversies
+
+No notable controversy, sanction or disciplinary case was found, either in the sources used for this dossier or in a web search on 29 December 2026.
+
 ## Sources
 
 1. Wikipedia, "Sadiq Mohammad". https://en.wikipedia.org/wiki/Sadiq_Mohammad. Accessed 3 December 2026.
@@ -118,3 +151,4 @@ Totals: 189 runs at 31.50 with two fifties; 2 wickets for 20 runs; 3 catches [6]
 4. ESPNcricinfo, "The fabulous Mohammad boys", and scorecard, Pakistan v New Zealand, 1st Test, Karachi, 24–27 October 1969 (via search results). https://www.espncricinfo.com/story/the-fabulous-mohammad-boys-133127 ; https://www.espncricinfo.com/ci/engine/match/63048.html. Accessed 3 December 2026.
 5. Wikipedia, "Majid Khan (cricketer)". https://en.wikipedia.org/wiki/Majid_Khan_(cricketer). Accessed 3 December 2026.
 6. Cricinfo archive scorecards: 1975 Australia v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC75/AUS_PAK_WC75_ODI3_07JUN1975.html ; Pakistan v West Indies, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC75/PAK_WI_WC75_ODI8_11JUN1975.html ; Pakistan v Sri Lanka, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC75/PAK_SL_WC75_ODI12_14JUN1975.html ; 1979 Canada v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/CAN_PAK_WC79_ODI4_09JUN1979.html ; Pakistan v Australia, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/PAK_AUS_WC79_ODI7_13-14JUN1979.html ; England v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/ENG_PAK_WC79_ODI12_16JUN1979.html ; semi-final, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/WI_PAK_WC79_ODI-SEMI2_20JUN1979.html. Accessed 3 December 2026.
+7. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Sadiq Mohammad", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Sadiq_Mohammad and https://en.wikipedia.org/wiki/Sadiq_Mohammad. Measured 2026-12-29.

@@ -103,6 +103,35 @@ Total wickets: 8 + 8 + 12 = 28 [4]. The 1992 line matches the Cricinfo archive's
 | Big-match impact | 7/10 | 44 World Cup wickets, jointly the most for India [1]. |
 | Batting and fielding contribution | 4/10 | Test average 14.21 with four fifties [2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **50** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **54** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [8]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 13,515 views a month, December 2025 to November 2026 | 45% | 58 | 26.1 |
+| Sustained attention | 14,815 views in the median month since July 2015 | 30% | 59 | 17.7 |
+| Global reach | 16 Wikipedia language editions | 25% | 27 | 6.7 |
+| **Total** |  | 100% |  | **50** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Wicket-taking threat 8, Versatility across formats 8, Control and economy 7, Variation and skill range 7 | 35% | 75 | 26.2 |
+| Career weight | 67 Tests, 229 ODIs | 25% | 92 | 23.0 |
+| Honours | Arjuna Award (5) | 25% | 5 | 1.2 |
+| Leadership and service | ICC Elite Panel match referee; state association secretary | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **54** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Only Indian fast bowler with 300 ODI wickets**: 315, second for India behind Anil Kumble [1].
@@ -117,6 +146,10 @@ Total wickets: 8 + 8 + 12 = 28 [4]. The 1992 line matches the Cricinfo archive's
 - **Match referee:** he joined the ICC's match referees in April 2006 and the Elite Panel in 2016 [1]. He is the only Indian on the Elite Panel of Match Referees for 2026–27, which the ICC kept unchanged after its annual review [6]. He refereed at the 2026 T20 World Cup and was named for the Australia v England white-ball series of November–December 2026 [6][7].
 - **Administration:** he was elected to office in the Karnataka State Cricket Association in 2010 on Anil Kumble's slate and served as secretary [1].
 
+## Controversies
+
+No notable controversy, sanction or disciplinary case was found, either in the sources used for this dossier or in a web search on 29 December 2026.
+
 ## Sources
 
 1. Wikipedia, "Javagal Srinath". https://en.wikipedia.org/wiki/Javagal_Srinath. Accessed 2 December 2026.
@@ -126,3 +159,4 @@ Total wickets: 8 + 8 + 12 = 28 [4]. The 1992 line matches the Cricinfo archive's
 5. Cricinfo archive, "1991/92 World Cup: India averages". https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC92/AVS/WC92_AVS_IND.html. Accessed 2 December 2026.
 6. ICC, "Emirates ICC Elite Panel of match officials unchanged for 2026–2027 season", and ICC match official panels page (via search results). https://www.icc-cricket.com/media-releases/emirates-icc-elite-panel-of-match-officials-unchanged-for-2026-2027-season ; https://www.icc-cricket.com/about/cricket/match-officials/match-official-panels. Accessed 2 December 2026.
 7. ICC, "Match official appointments confirmed for ICC Men's T20 World Cup 2026 group stage", and SportsDunia, "List of umpires and match referee, Australia v England series 2026" (via search results). https://www.icc-cricket.com/media-releases/match-official-appointments-confirmed-for-icc-men-s-t20-world-cup-2026-group-stage ; https://www.sportsdunia.com/cricket-news/list-of-umpires-match-referee-aus-vs-eng-series-2026. Accessed 2 December 2026.
+8. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Javagal Srinath", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Javagal_Srinath and https://en.wikipedia.org/wiki/Javagal_Srinath. Measured 2026-12-29.

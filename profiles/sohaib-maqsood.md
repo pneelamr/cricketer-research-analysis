@@ -94,6 +94,35 @@ Totals: 153 runs at 25.50, strike rate 86.93, one fifty; 1 wicket; 2 catches [4]
 | Longevity and durability | 3/10 | Back injuries as a youth and in 2021 [1][5]. |
 | Fielding | 4/10 | 17 international catches [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **20** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **31** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [6]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 507 views a month, December 2025 to November 2026 | 45% | 20 | 8.9 |
+| Sustained attention | 666 views in the median month since July 2015 | 30% | 23 | 6.9 |
+| Global reach | 9 Wikipedia language editions | 25% | 15 | 3.8 |
+| **Total** |  | 100% |  | **20** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Technique and shot range 6, Big-match impact 5, Consistency 4, Versatility across formats and conditions 4 | 35% | 48 | 16.6 |
+| Career weight | 29 ODIs, 26 T20Is | 25% | 59 | 14.7 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **31** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Player of the tournament, PSL 2021**, and player of the match in the final [3].
@@ -105,9 +134,9 @@ Totals: 153 runs at 25.50, strike rate 86.93, one fifty; 1 wicket; 2 catches [4]
 - **Leagues:** Islamabad United in 2023 is the latest team in the Wikipedia infobox [1].
 - No later matches or announcements were found in the sources consulted.
 
-## Off-field and context
+## Controversies
 
-- No sanctions or disputes are recorded in the sources consulted.
+No notable controversy, sanction or disciplinary case was found, either in the sources used for this dossier or in a web search on 29 December 2026.
 
 ## Sources
 
@@ -116,3 +145,4 @@ Totals: 153 runs at 25.50, strike rate 86.93, one fifty; 1 wicket; 2 catches [4]
 3. Dawn, "Multan Sultans outclass Peshawar Zalmi to seal maiden PSL title", June 2021; PCB, "Multan Sultans win HBL PSL 6 after Sohaib and Rossouw blitz" (via search results). https://www.dawn.com/news/1631329/multan-sultans-outclass-peshawar-zalmi-to-seal-maiden-psl-title ; https://www.pcb.com.pk/news-detail/multan-sultans-win-hbl-psl-6-after-sohaib-and-rossouw-blitz.html. Accessed 25 December 2026.
 4. cricketweb.net StatsSpider scorecards of Pakistan's 2015 World Cup matches. https://www.cricketweb.net/statsspider/oneday/3602.php , /3608.php , /3620.php , /3622.php , /3626.php , /3639.php , /3642.php. Accessed 25 December 2026.
 5. Dawn, "Shoaib Malik replaces Sohaib Maqsood in T20 World Cup squad", October 2021; Geo, "T20 World Cup: Sohaib Maqsood ruled out due to injury" (via search results). https://dawn.com/news/1651024 ; https://www.geo.tv/latest/374836-t20-world-cup-sohaib-maqsood-ruled-out-due-to-injury. Accessed 25 December 2026.
+6. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Sohaib Maqsood", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Sohaib_Maqsood and https://en.wikipedia.org/wiki/Sohaib_Maqsood. Measured 2026-12-29.

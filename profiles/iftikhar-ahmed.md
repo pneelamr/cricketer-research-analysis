@@ -107,6 +107,35 @@ Totals: 142 runs at 23.67, strike rate 115.45; 4 wickets at 65.50, economy 5.46;
 | Fielding | 6/10 | 45 international and 86 first-class catches [1]. |
 | Big-match impact | 4/10 | 142 runs at the 2023 World Cup [3]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **30** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **36** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [5]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 2,078 views a month, December 2025 to November 2026 | 45% | 36 | 16.3 |
+| Sustained attention | 1,716 views in the median month since July 2015 | 30% | 34 | 10.2 |
+| Global reach | 9 Wikipedia language editions | 25% | 15 | 3.8 |
+| **Total** |  | 100% |  | **30** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Power hitting 6, Fielding 6, Batting 5, Part-time bowling 5 | 35% | 55 | 19.2 |
+| Career weight | 4 Tests, 28 ODIs, 66 T20Is | 25% | 66 | 16.6 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **36** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **109* v Nepal**, 2023 Asia Cup, in a fifth-wicket stand of 214 with Babar Azam [2].
@@ -118,12 +147,14 @@ Totals: 142 runs at 23.67, strike rate 115.45; 4 wickets at 65.50, economy 5.46;
 - **Leagues:** signed by Peshawar Zalmi for PKR 1.8 crore in the 2026 PSL auction [1].
 - **International:** no match since June 2024 [1].
 
-## Off-field and context
+## Controversies
 
-- No sanctions are recorded in the sources consulted.
+- **Munro's throwing gesture, April 2025.** In a PSL match on 23 April 2025 Colin Munro of Islamabad United appeared to signal that Iftikhar was throwing. Iftikhar protested to the umpires, and Munro and Iftikhar's captain, Mohammad Rizwan, were each fined 30% of their match fees for the exchange that followed. No umpire was reported to have cited Iftikhar's action [4].
 
 ## Sources
 
 1. Wikipedia, "Iftikhar Ahmed (cricketer)" (infobox cites ESPNcricinfo, 14 March 2025; page last edited 8 December 2026). https://en.wikipedia.org/wiki/Iftikhar_Ahmed_(cricketer). Accessed 25 December 2026.
 2. Dawn, "Babar, Iftikhar hit hundreds as Pakistan crush Nepal", August 2023; ESPNcricinfo, "When Iftikhar Ahmed stole Multan's hearts" (via search results). https://www.dawn.com/news/1773123 ; https://www.espncricinfo.com/story/asia-cup-2023-when-iftikhar-ahmed-stole-multan-s-hearts-1395212. Accessed 25 December 2026.
 3. ESPN scorecards of Pakistan's 2023 World Cup matches. https://www.espn.com/cricket/series/8039/scorecard/1384393/utils , /1384399/utils , /1384403/utils , /1384409/utils , /1384413/utils , /1384417/utils , /1384422/utils , /1384426/utils , /1384435/utils. Accessed 25 December 2026.
+4. ESPNcricinfo, "Colin Munro, Mohammad Rizwan fined after chucking gesture at Iftikhar Ahmed sparks altercation", April 2025; Pakistan Observer (via search results). https://global.espn.com/cricket/story/_/id/44834500/psl-2025-colin-munro-mohammad-rizwan-fined-chucking-gesture-iftikhar-ahmed-sparks-altercation ; https://dev.pakobserver.net/?p=678885. Accessed 29 December 2026.
+5. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Iftikhar Ahmed (cricketer)", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Iftikhar_Ahmed_(cricketer) and https://en.wikipedia.org/wiki/Iftikhar_Ahmed_(cricketer). Measured 2026-12-29.

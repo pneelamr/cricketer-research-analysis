@@ -99,6 +99,35 @@ Totals: 61 runs at 15.25; 37 overs, no wickets for 125 runs; 1 catch [3].
 | Fielding | 3/10 | 2 catches in 27 ODIs [2]. |
 | Durability | 6/10 | 142 first-class matches, 1973–1991 [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **8** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **34** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [6]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 164 views a month, December 2025 to November 2026 | 45% | 7 | 3.0 |
+| Sustained attention | 156 views in the median month since July 2015 | 30% | 6 | 1.9 |
+| Global reach | 7 Wikipedia language editions | 25% | 12 | 2.9 |
+| **Total** |  | 100% |  | **8** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Durability 6, Batting 5, Match impact and balance 4, Bowling 3 | 35% | 45 | 15.7 |
+| Career weight | 5 Tests, 27 ODIs | 25% | 57 | 14.2 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | Captain of Muslim Commercial Bank | 15% | 25 | 3.8 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **34** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **107 first-class wickets in a season**, 1985–86, a Pakistan record [1].
@@ -108,6 +137,10 @@ Totals: 61 runs at 15.25; 37 overs, no wickets for 125 runs; 1 catch [3].
 
 - No documented coaching or administrative career was found in reachable sources; he has appeared in veterans' matches [5].
 
+## Controversies
+
+No notable controversy, sanction or disciplinary case was found, either in the sources used for this dossier or in a web search on 29 December 2026.
+
 ## Sources
 
 1. Wikipedia, "Ijaz Faqih". https://en.wikipedia.org/wiki/Ijaz_Faqih. Accessed 3 December 2026.
@@ -115,3 +148,4 @@ Totals: 61 runs at 15.25; 37 overs, no wickets for 125 runs; 1 catch [3].
 3. Cricinfo archive scorecards, 1983 World Cup: Pakistan v Sri Lanka, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_SL_WC83_ODI2_09JUN1983.html ; New Zealand v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/NZ_PAK_WC83_ODI6_11-12JUN1983.html ; Pakistan v Sri Lanka, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_SL_WC83_ODI15_16JUN1983.html ; Pakistan v England, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_ENG_WC83_ODI17_18JUN1983.html ; Pakistan v New Zealand, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_NZ_WC83_ODI22_20JUN1983.html ; semi-final, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/PAK_WI_WC83_ODI-SEMI2_22JUN1983.html. Accessed 3 December 2026.
 4. Wikipedia, "1987 Cricket World Cup squads". https://en.wikipedia.org/wiki/1987_Cricket_World_Cup_squads. Accessed 3 December 2026.
 5. ESPNcricinfo, Ijaz Faqih profile and match list (via search results). https://www.espncricinfo.com/cricketers/ijaz-faqih-40556. Accessed 3 December 2026.
+6. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Ijaz Faqih", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Ijaz_Faqih and https://en.wikipedia.org/wiki/Ijaz_Faqih. Measured 2026-12-29.

@@ -98,6 +98,35 @@ Totals: 2 wickets at 31.00, economy 5.17; 15 runs; no catches [3].
 | Big-match impact | 3/10 | 2 wickets at 31.00 at the 2015 World Cup [3]. |
 | Batting and fielding contribution | 3/10 | Three first-class fifties, top score 85 not out [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **25** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **25** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [5]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 2,994 views a month, December 2025 to November 2026 | 45% | 41 | 18.2 |
+| Sustained attention | 277 views in the median month since July 2015 | 30% | 13 | 3.9 |
+| Global reach | 8 Wikipedia language editions | 25% | 13 | 3.3 |
+| **Total** |  | 100% |  | **25** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Durability and workload 5, Wicket-taking threat 4, Control and economy 4, Versatility across formats and conditions 4 | 35% | 42 | 14.9 |
+| Career weight | 3 Tests, 6 ODIs, 1 T20I | 25% | 41 | 10.2 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **25** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Dismissed Graeme Smith with his third ball in international cricket**, Centurion, 2013 [1].
@@ -113,7 +142,10 @@ Totals: 2 wickets at 31.00, economy 5.17; 15 runs; no catches [3].
 ## Off-field and context
 
 - **Move:** he left Pakistan for the United States in July 2023 [1].
-- No sanctions or disputes are recorded in the sources consulted.
+
+## Controversies
+
+No notable controversy, sanction or disciplinary case was found, either in the sources used for this dossier or in a web search on 29 December 2026.
 
 ## Sources
 
@@ -121,3 +153,4 @@ Totals: 2 wickets at 31.00, economy 5.17; 15 runs; no catches [3].
 2. ICC, "Adil approved as replacement for Singh in USA squad", February 2026; ESPNcricinfo report of USA v Pakistan, 10 February 2026 (via search results). https://www.icc-cricket.com/media-releases/adil-approved-as-replacement-for-singh-in-usa-squad ; https://www.espncricinfo.com/ci/content/story/1523301.html. Accessed 25 December 2026.
 3. cricketweb.net StatsSpider scorecards of Pakistan's 2015 World Cup matches. https://www.cricketweb.net/statsspider/oneday/3639.php ; https://www.cricketweb.net/statsspider/oneday/3642.php. Accessed 25 December 2026.
 4. cricketweb.net StatsSpider, Ehsan Adil (records to May 2015). https://www.cricketweb.net/statsspider/player/899838.php. Accessed 25 December 2026.
+5. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Ehsan Adil", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Ehsan_Adil and https://en.wikipedia.org/wiki/Ehsan_Adil. Measured 2026-12-29.

@@ -106,12 +106,43 @@ Totals: 359 runs at 51.29 with five fifties; 7 wickets at 16.71, economy 2.49; 1
 | Fielding | 8/10 | 70 Test catches and 410 first-class catches at slip [1][2]. |
 | Leadership or influence | 6/10 | Captained Cambridge, Glamorgan and Pakistan; later PCB chief executive [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **34** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **61** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [6]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 2,442 views a month, December 2025 to November 2026 | 45% | 38 | 17.2 |
+| Sustained attention | 2,954 views in the median month since July 2015 | 30% | 40 | 12.1 |
+| Global reach | 10 Wikipedia language editions | 25% | 17 | 4.2 |
+| **Total** |  | 100% |  | **34** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Technique and shot range 9, Versatility across formats and conditions 8, Longevity and durability 8, Fielding 8 | 35% | 82 | 28.9 |
+| Career weight | 63 Tests, 23 ODIs | 25% | 78 | 19.6 |
+| Honours | Wisden Cricketer of the Year (20) | 25% | 20 | 5.0 |
+| Leadership and service | Captained Pakistan in two World Cup matches; chief selector; Glamorgan captain | 15% | 50 | 7.5 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **61** |
+
+- **Not counted against the player:** the 1977-78 World Series Cricket ban, a contract dispute that the board lifted.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Pakistan's first ODI hundred:** 109 off 93 balls v England, Trent Bridge, 31 August 1974 [1].
 - **Hundred before lunch on the first day of a Test:** 108* v New Zealand, Karachi, 1976–77; one of six batters to do it [1].
 - **Pakistan's first ODI**, 11 February 1973 [2].
 - **Three generations of Test cricketers** with his father Jahangir Khan and son Bazid Khan, the second family after the Headleys [1].
+- **Also listed** in Wikipedia's award categories: Wisden Cricketer of the Year [6].
 
 ## After playing
 
@@ -119,8 +150,17 @@ Totals: 359 runs at 51.29 with five fifties; 7 wickets at 16.71, economy 2.49; 1
 - **The 1999 allegations.** He resigned as chief executive after alleging match-fixing by the Pakistan team at the 1999 World Cup. Sarfraz Nawaz backed the claims, which led to no prosecutions [1].
 - He lives in Islamabad [1].
 
+## Controversies
+
+- **World Series Cricket, 1977–78.** He was one of five Pakistan players banned after signing for Kerry Packer's competition, with Mushtaq Mohammad, Asif Iqbal, Zaheer Abbas and Imran Khan. They missed the 1978 tour of England; the board then lifted the ban, and they returned for the home series against India later that year [4].
+- **The captaincy revolt, 1982.** Dawn names him as leader of the group of senior players who refused to play under Javed Miandad against Sri Lanka. The board passed over both him and Zaheer Abbas and made Imran Khan captain [5].
+- **The 1999 allegations.** He resigned as the PCB's chief executive after alleging that Pakistan had fixed matches at the 1999 World Cup. The claims led to no prosecutions [1].
+
 ## Sources
 
 1. Wikipedia, "Majid Khan (cricketer)". https://en.wikipedia.org/wiki/Majid_Khan_(cricketer). Accessed 3 December 2026.
 2. cricketweb.net StatsSpider, Majid Khan. https://www.cricketweb.net/statsspider/player/824410.php. Accessed 3 December 2026.
 3. Cricinfo archive scorecards: 1975 Australia v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC75/AUS_PAK_WC75_ODI3_07JUN1975.html ; Pakistan v West Indies, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC75/PAK_WI_WC75_ODI8_11JUN1975.html ; Pakistan v Sri Lanka, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC75/PAK_SL_WC75_ODI12_14JUN1975.html ; 1979 Canada v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/CAN_PAK_WC79_ODI4_09JUN1979.html ; Pakistan v Australia, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/PAK_AUS_WC79_ODI7_13-14JUN1979.html ; England v Pakistan, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/ENG_PAK_WC79_ODI12_16JUN1979.html ; semi-final, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC79/WI_PAK_WC79_ODI-SEMI2_20JUN1979.html. Accessed 3 December 2026.
+4. Dawn, "After the 17-year-itch: The historic 1978 Indo-Pak cricket series"; ESPNcricinfo, "A Packer timeline" (via search results). https://www.dawn.com/news/1222441 ; https://www.espncricinfo.com/story/a-packer-timeline-233643. Accessed 29 December 2026.
+5. Dawn, on the 1981–82 captaincy revolt; The Press (Papers Past), 2 March 1982 (via search results). https://www.dawn.com/news/990996 ; https://dynamic-rsnz.natlib.govt.nz/newspapers/CHP19820302.2.117. Accessed 29 December 2026.
+6. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Majid Khan (cricketer)", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Majid_Khan_(cricketer) and https://en.wikipedia.org/wiki/Majid_Khan_(cricketer). Measured 2026-12-29.

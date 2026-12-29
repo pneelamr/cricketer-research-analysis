@@ -137,6 +137,35 @@ Across 2007–2015: 216 runs at 16.62 (strike rate 131.71) and 26 wickets at 22.
 | Durability | 9/10 | 20 years and 524 internationals [1]. |
 | Leadership | 6/10 | 2011 World Cup semi-final; mixed records as ODI and T20I captain [1][5]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **61** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **65** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [11]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 17,537 views a month, December 2025 to November 2026 | 45% | 61 | 27.5 |
+| Sustained attention | 40,710 views in the median month since July 2015 | 30% | 71 | 21.3 |
+| Global reach | 29 Wikipedia language editions | 25% | 48 | 12.1 |
+| **Total** |  | 100% |  | **61** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Durability 9, Bowling 8, Match impact and balance 8, Batting 6 | 35% | 78 | 27.1 |
+| Career weight | 27 Tests, 398 ODIs, 99 T20Is | 25% | 97 | 24.3 |
+| Honours | player of the tournament at a world event (15); Pride of Performance (10); Sitara-i-Imtiaz (10); Hilal-i-Imtiaz (20); winner's squad, 2009 World Twenty20 (10) | 25% | 65 | 16.2 |
+| Leadership and service | Captained Pakistan in 38 ODIs and 43 T20Is | 15% | 100 | 15.0 |
+| Conduct | Ban for damaging the pitch, Faisalabad 2005 (-6); four-ODI ban for a clash with a spectator, 2007 (-6); two-T20I ban for biting the ball, 2010 (-6) | deduction | - | -18 |
+| **Total** |  | 100% |  | **65** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Fastest ODI hundred:** 37 balls v Sri Lanka, Nairobi, 1996, the record at the time; it has since been beaten [1].
@@ -157,10 +186,15 @@ Across 2007–2015: 216 runs at 16.62 (strike rate 131.71) and 26 wickets at 22.
 ## Off-field and context
 
 - **Captaincy record:** one Test (lost). Wikipedia's list of captains gives 38 ODIs (won 19, lost 18, 1 no result) and 43 T20Is (won 19, lost 23, 1 tied); those tables were read only through an automated summary [5].
+
+## Controversies
+
 - **Faisalabad, 2005.** He scuffed the pitch with his spikes while play was halted by an exploding gas canister during the second Test against England, and was banned for one Test and two ODIs [8].
 - **Centurion, February 2007.** A four-ODI ban for pushing his bat towards a spectator; the match referee Chris Broad counted the spectator's shouting as mitigation [6].
 - **Perth, January 2010.** Caught on camera biting the ball during the fifth ODI against Australia; banned for two T20Is [8].
+- **Dispute with the PCB, 2011.** Removed as ODI captain after falling out with the coach, Waqar Younis, he announced his retirement in protest at the board under Ijaz Butt. The PCB suspended his contract and withdrew his permission to play abroad. He went to the Sindh High Court, then settled: he was fined Rs 4.5 million and his permissions were restored [9].
 - **Age.** His shifting birth year (see Identity header) has been widely reported [1].
+- **Pahalgam remarks and the legends match, 2025.** After the April 2025 Pahalgam attack he accused the Indian government over it. In July, India's players withdrew from a World Championship of Legends match against his Pakistan side in England, and it was cancelled [10].
 
 ## Sources
 
@@ -172,3 +206,6 @@ Across 2007–2015: 216 runs at 16.62 (strike rate 131.71) and 26 wickets at 22.
 6. ESPNcricinfo, report of Afridi's four-ODI ban, February 2007; ICC, "Pakistan's Shahid Afridi banned for four ODIs" (via search results). https://www.espncricinfo.com/ci/content/story/279870.html ; https://www.icc-cricket.com/news/pakistans-shahid-afridi-banned-for-four-odis. Accessed 25 December 2026.
 7. ESPNcricinfo, "Awesome Afridi flattens West Indies", 14 July 2013 (via search results). https://www.espncricinfo.com/print/story/651253. Accessed 25 December 2026.
 8. Dawn, report of the 2010 ball-biting ban; RTE, report of the 2005 Faisalabad ban (via search results). https://www.dawn.com/news/517561 ; https://www.rte.ie/sport/cricket/2005/1121/198478-pakistan1. Accessed 25 December 2026.
+9. ESPNcricinfo and Dawn reports, June 2011; Al Jazeera, "Afridi admits misconduct charges" (via search results). https://www.espncricinfo.com/ci/content/story/517343.html ; https://www.dawn.com/news/634464 ; https://www.aljazeera.com/amp/sports/2011/6/1/afridi-admits-misconduct-charges. Accessed 29 December 2026.
+10. The Express Tribune, "Afridi slams India over cancelled WCL match", July 2025; ThePrint (via search results). https://tribune.com.pk/story/2557144/afridi-slams-india-over-cancelled-wcl-match ; https://theprint.in/go-to-pakistan/india-pakistan-wcl-match-shahid-afridi/2697437. Accessed 29 December 2026.
+11. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Shahid Afridi", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Shahid_Afridi and https://en.wikipedia.org/wiki/Shahid_Afridi. Measured 2026-12-29.

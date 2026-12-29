@@ -131,6 +131,35 @@ Notes on the tables:
 | Fielding | 8/10 | 58 T20I catches, including the decisive catch in the 2024 final |
 | Leadership | 8/10 | Win rate above 80 per cent, two titles and no series lost, but replaced three months after the World Cup |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **60** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **74** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [18]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 70,997 views a month, December 2025 to November 2026 | 45% | 77 | 34.8 |
+| Sustained attention | 20,691 views in the median month since July 2015 | 30% | 63 | 18.9 |
+| Global reach | 15 Wikipedia language editions | 25% | 25 | 6.2 |
+| **Total** |  | 100% |  | **60** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: T20 scoring tempo 10, Technique and shot range 9, Fielding 8, Big-match impact 7 | 35% | 85 | 29.7 |
+| Career weight | 1 Test, 37 ODIs, 113 T20Is | 25% | 71 | 17.9 |
+| Honours | ICC annual or decade award x2 (30); winner's squad, 2024 T20 World Cup, 2026 T20 World Cup (20) | 25% | 50 | 12.5 |
+| Leadership and service | Led India in more than 50 T20Is; won the 2026 T20 World Cup | 15% | 100 | 15.0 |
+| Conduct | ICC fine, Asia Cup 2025 (-1) | deduction | - | -1 |
+| **Total** |  | 100% |  | **74** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **ICC Men's T20I Cricketer of the Year:** 2022 and 2023 [1].
@@ -185,16 +214,19 @@ Notes on the tables:
   - They differ on the exact count, partly because of how Super Over results are treated.
   - Wisden calculated a win-loss ratio of exactly 5 among captains with at least 50 matches, counting Super Over wins as ties [5].
   - Under him India did not lose a T20I series or tournament [5].
-- **Asia Cup 2025.**
-  - After India's group match against Pakistan on 14 September 2025 he dedicated the win to the victims of the Pahalgam attack and to the armed forces. Pakistan's board complained [16].
-  - Match referee Richie Richardson found him guilty of conduct bringing the game into disrepute (Article 2.21). He was fined 30 per cent of his match fee and given two demerit points. He had pleaded not guilty [16].
-  - He said he would donate his tournament match fees to the Indian Army and the victims' families [1].
-  - After the final, India's players refused to accept the trophy from Mohsin Naqvi, president of the Asian Cricket Council [16].
 - **Mumbai captaincy.** He was replaced as Mumbai captain partway through the 2014–15 Ranji Trophy [1]. He was Mumbai captain again in the 2020–21 Syed Mushtaq Ali Trophy and in November 2026 [1][4].
 - **Injuries** [1]:
   - A muscle injury ended his 2022 IPL season on 6 May.
   - He missed the start of IPL 2024 while recovering from injury.
 - **Personal:** he married Devisha Shetty, a dance coach, on 7 July 2016. Their daughter was born on 7 May 2026 [1].
+
+## Controversies
+
+- **Asia Cup 2025.**
+  - After India's group match against Pakistan on 14 September 2025 he dedicated the win to the victims of the Pahalgam attack and to the armed forces. Pakistan's board complained [16].
+  - Match referee Richie Richardson found him guilty of conduct bringing the game into disrepute (Article 2.21). He was fined 30 per cent of his match fee and given two demerit points. He had pleaded not guilty [16].
+  - He said he would donate his tournament match fees to the Indian Army and the victims' families [1].
+  - After the final, India's players refused to accept the trophy from Mohsin Naqvi, president of the Asian Cricket Council [16].
 
 ## Sources
 
@@ -217,3 +249,4 @@ All accessed 26 November 2026. "Snippet" means the page refused automated access
 15. India TV, "5 records broken by Suryakumar Yadav in IPL 2025", May 2025; Mumbai Indians, "Suryakumar Yadav: most runs and sixes for Mumbai Indians in a single IPL season" (snippets). https://www.indiatvnews.com/web-stories/sports/5-records-broken-by-suryakumar-yadav-in-ipl-2025-2025-05-27-992111 and https://www.mumbaiindians.com/news/suryakumar-yadav-most-runs-sixes-mumbai-indians-single-ipl-season-cricket
 16. ESPNcricinfo, "Suryakumar found guilty of breaching ICC Code of Conduct"; Tribune India, "ICC imposes 30% fine on match fees of Suryakumar Yadav, Haris Rauf"; Daily Excelsior, "Asia Cup skirmishes: Haris Rauf gets two-match ban, Surya fined", September–November 2025 (snippets). https://africa.espn.com/cricket/story/_/id/46386138/suryakumar-found-guilty-breaching-icc-code-conduct and https://www.tribuneindia.com/news/cricket/icc-imposes-30-fine-on-match-fees-of-suryakumar-yadav-haris-rauf-pak-pacer-also-suspended-for-two-odis and https://www.dailyexcelsior.com/asia-cup-skirmishes-haris-rauf-gets-two-match-ban-surya-fined-bumrah-handed-demerit-point/
 17. The Cricket Monthly, "360 degrees of Suryakumar Yadav"; Sportskeeda, "'There is disappointment there' - Mohammad Kaif says Suryakumar Yadav is yet to take off in ODIs", "'Suryakumar Yadav is playing in T20 mode in his mind' - Wasim Jaffer" and "AB de Villiers, Tillakaratne Dilshan agree Suryakumar Yadav mastered it"; ESPNcricinfo, "What's gone wrong for India T20 captain Suryakumar Yadav", 2025 (snippets). https://www.thecricketmonthly.com/story/1343976/360-degrees-of-suryakumar-yadav and https://sportskeeda.com/cricket/news-there-disappointment-there-mohammad-kaif-says-suryakumar-yadav-yet-take-odis and https://www.sportskeeda.com/cricket/news-suryakumar-yadav-playing-t20-mode-mind-wasim-jaffer-batter-s-odi-failures and https://www.sportskeeda.com/cricket/news-ab-de-villiers-tillakaratne-dilshan-agree-suryakumar-yadav-mastered-it-rajkumar-sharma-india-batter-s-scoop-shot and https://africa.espn.com/cricket/story/_/id/47359194/ind-vs-sa-2025-gone-wrong-india-t20-captain-suryakumar-yadav
+18. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Suryakumar Yadav", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Suryakumar_Yadav and https://en.wikipedia.org/wiki/Suryakumar_Yadav. Measured 2026-12-29.

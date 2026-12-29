@@ -102,6 +102,36 @@ Totals: 108 runs at 13.50; 2 wickets for 75 runs; 2 catches, plus one as substit
 | Longevity and durability | 7/10 | First-class cricket from 1974–75 to 1997–98 [1]. |
 | Fielding | 6/10 | 167 first-class catches; 14 in ODIs [1][2]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **15** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **36** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [6]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 346 views a month, December 2025 to November 2026 | 45% | 15 | 6.9 |
+| Sustained attention | 360 views in the median month since July 2015 | 30% | 16 | 4.8 |
+| Global reach | 7 Wikipedia language editions | 25% | 12 | 2.9 |
+| **Total** |  | 100% |  | **15** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Longevity and durability 7, Fielding 6, Technique and shot range 5, Consistency 4 | 35% | 55 | 19.2 |
+| Career weight | 19 Tests, 41 ODIs | 25% | 68 | 17.1 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **36** |
+
+- **Not counted against the player:** the 2019 fixing allegation, on which no finding was found.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **561 for the first wicket** with Waheed Mirza, Karachi Whites v Quetta, 7–8 February 1977, the highest opening stand in first-class cricket [1].
@@ -111,7 +141,7 @@ Totals: 108 runs at 13.50; 2 wickets for 75 runs; 2 catches, plus one as substit
 
 - **United States.** He was reported in 2019 to be based in the United States and part of the management of Winnipeg Hawks at the Global T20 Canada [3].
 
-## Off-field and context
+## Controversies
 
 - **Global T20 Canada, 2019.** In August 2019 Umar Akmal reported to the PCB and tournament officials that Mansoor Akhtar had approached him with a fixing offer. Anti-corruption officials told teams to stay away from him. He admitted meeting Akmal but did not admit the fixing allegation; no finding against him was found in reachable sources [1][3].
 
@@ -122,3 +152,4 @@ Totals: 108 runs at 13.50; 2 wickets for 75 runs; 2 catches, plus one as substit
 3. ProPakistani, "Former Test cricketer approaches Umar Akmal for match fixing offer", 7 August 2019; Scoreline, "Mansoor Akhtar not affiliated with US Open: MAQ Qureshi" (via search results). https://propakistani.pk/2019/08/07/former-test-cricketer-approaches-umar-akmal-for-match-fixing-offer/ ; https://scoreline.org/?p=30381. Accessed 3 December 2026.
 4. Cricinfo archive scorecards of Pakistan's 1983 and 1987 World Cup matches, for example Pakistan v England, Lord's 1983, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_ENG_WC83_ODI9_13JUN1983.html , Pakistan v New Zealand, Trent Bridge 1983, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC83/GROUP-A/PAK_NZ_WC83_ODI22_20JUN1983.html , and Pakistan v Sri Lanka, Hyderabad 1987, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC87/GROUP-B/PAK_SL_WC87_ODI1_08OCT1987.html ; tournament averages, https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC87/AVS/WC87_AVS_PAK.html. Accessed 3 December 2026.
 5. Imran Khan dossier in this set, profiles/imran-khan.md, from the same scorecards.
+6. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Mansoor Akhtar", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Mansoor_Akhtar and https://en.wikipedia.org/wiki/Mansoor_Akhtar. Measured 2026-12-29.

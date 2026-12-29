@@ -13,7 +13,7 @@ Taking this as **Saleem Malik** (also spelled Salim), the Lahore middle-order ba
 - **International debuts:**
   - ODI: 12 January 1982 v West Indies at Sydney [2].
   - Test: 5 March 1982 v Sri Lanka at Karachi [2].
-- **Status:** banned for life in 2000 (see Off-field). Last Test 16–20 February 1999 v India at Calcutta, according to cricketweb.net (Wikipedia's text says January 1999); last ODI 8 June 1999 v India at Old Trafford, at the 1999 World Cup [1][2].
+- **Status:** banned for life in 2000 (see Controversies). Last Test 16–20 February 1999 v India at Calcutta, according to cricketweb.net (Wikipedia's text says January 1999); last ODI 8 June 1999 v India at Old Trafford, at the 1999 World Cup [1][2].
 - **Captaincy:** 12 Tests (won 7, lost 3, drawn 2) and 34 ODIs (won 21, tied 2, lost 11), 1992 to 1995 [1][3].
 - **Stats as of:** final career figures from cricketweb.net [2], cross-checked against the Wikipedia infobox, which cites ESPNcricinfo [1]. Retrieved 3 December 2026.
 
@@ -119,14 +119,45 @@ Totals: 439 runs at 36.58, one hundred and three fifties; 1 wicket for 175 runs 
 | Fielding | 6/10 | 146 international catches [2]. |
 | Leadership or influence | 5/10 | Won 7 of 12 Tests as captain; career ended in a life ban [1][3]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **36** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **69** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [7]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 3,252 views a month, December 2025 to November 2026 | 45% | 41 | 18.7 |
+| Sustained attention | 3,893 views in the median month since July 2015 | 30% | 44 | 13.1 |
+| Global reach | 9 Wikipedia language editions | 25% | 15 | 3.8 |
+| **Total** |  | 100% |  | **36** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Technique and shot range 8, Longevity and durability 8, Consistency 7, Versatility across formats and conditions 7 | 35% | 75 | 26.2 |
+| Career weight | 103 Tests, 283 ODIs | 25% | 97 | 24.2 |
+| Honours | Wisden Cricketer of the Year (20); winner's squad, 1992 World Cup (10) | 25% | 30 | 7.5 |
+| Leadership and service | Captained Pakistan in 12 Tests and 34 ODIs | 15% | 75 | 11.2 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **69** |
+
+- **Not counted against the player:** the PCB's 2000 life ban for match-fixing, which a Lahore civil court quashed in 2008. The PCB has continued to treat the matter as unresolved; if the ban were counted, the score would be 40 points lower.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Hundred on Test debut**, 100* v Sri Lanka, Karachi, 1982, aged 18 years 323 days [1].
 - **Highest Test score:** 237 [1][2].
 - **Man of the Match** v Sri Lanka, 1987 World Cup [4].
 - **1992 World Cup winner** [4].
+- **Also listed** in Wikipedia's award categories: Wisden Cricketer of the Year [7].
 
-## Off-field and context
+## Controversies
 
 - **Life ban, 2000.** Justice Malik Qayyum's judicial inquiry recommended a life ban, which the PCB imposed in May 2000 [1][5].
 - **Court ruling, 2008.** A civil judge in Lahore quashed the PCB's ban on 23 October 2008. Malik then said he had accepted a PCB offer to head the National Cricket Academy, which the PCB denied making [1].
@@ -140,3 +171,4 @@ Totals: 439 runs at 36.58, one hundred and three fifties; 1 wicket for 175 runs 
 4. Cricinfo archive scorecards of Pakistan's 1987 and 1992 World Cup matches, for example Pakistan v Sri Lanka, Faisalabad 1987, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC87/GROUP-B/PAK_SL_WC87_ODI17_25OCT1987.html , the 1987 semi-final, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC87/AUS_PAK_WC87_ODI-SEMI1_04NOV1987.html , and the 1992 final, https://i.imgci.com/db/ARCHIVE/WORLD_CUPS/WC92/PAK_ENG_WC92_ODI-FINAL_25MAR1992.html ; tournament averages, https://i.imgci.com/link_to_database/ARCHIVE/WORLD_CUPS/WC87/AVS/WC87_AVS_PAK.html. Accessed 3 December 2026.
 5. Cricinfo archive, the Qayyum report; ESPNcricinfo, "Justice Qayyum of Pakistan's match-fixing scandal dies aged 79" (via search results). https://i.imgci.com/link_to_database/NATIONAL/PAK/NEWS/qayyumreport/qayyum_report.html ; https://www.espncricinfo.com/story/justice-qayyum-of-pakistans-match-fixing-scandal-dies-aged-79-1359434. Accessed 3 December 2026.
 6. ESPNcricinfo, "PCB: Saleem Malik's response unsatisfactory and irrelevant"; Dawn, "Questions related to integrity in Salim Malik's case still unanswered", 2020 (via search results). https://www.espncricinfo.com/print/story/1226554 ; https://dawn.com/news/1551824/questions-related-to-integrity-in-salim-maliks-case-still-unanswered. Accessed 3 December 2026.
+7. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Saleem Malik", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Saleem_Malik and https://en.wikipedia.org/wiki/Saleem_Malik. Measured 2026-12-29.

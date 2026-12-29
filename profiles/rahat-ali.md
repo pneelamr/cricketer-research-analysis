@@ -98,6 +98,36 @@ Totals: 7 wickets at 27.43, economy 4.36; 7 runs; 1 catch [4].
 | Big-match impact | 4/10 | 7 wickets at 27.43 at the 2015 World Cup, and the drop in the quarter-final [3][4]. |
 | Batting and fielding contribution | 1/10 | ODI batting average 2.66; 10 international catches [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **13** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **33** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [8]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 258 views a month, December 2025 to November 2026 | 45% | 12 | 5.4 |
+| Sustained attention | 321 views in the median month since July 2015 | 30% | 15 | 4.4 |
+| Global reach | 8 Wikipedia language editions | 25% | 13 | 3.3 |
+| **Total** |  | 100% |  | **13** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Wicket-taking threat 5, Control and economy 5, Variation and skill range 5, Durability and workload 5 | 35% | 50 | 17.5 |
+| Career weight | 21 Tests, 14 ODIs | 25% | 63 | 15.8 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **33** |
+
+- **Not counted against the player:** being named in 2026 reports about the unsanctioned Asian Legends League in Zambia, on which no final decision was found.
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **Best Test figures:** 6 for 127 [1].
@@ -109,9 +139,10 @@ Totals: 7 wickets at 27.43, economy 4.36; 7 runs; 1 catch [4].
 - Domestic cricket for Southern Punjab from 2019–20, and Peshawar Zalmi in the 2020 PSL [1].
 - No retirement or later role was found in the sources consulted.
 
-## Off-field and context
+## Controversies
 
-- No sanctions or disputes are recorded in the sources consulted.
+- **The Watson catch, March 2015.** He dropped Shane Watson at fine leg off Wahab Riaz in the World Cup quarter-final, and was heavily criticised online as Watson went on to win the match for Australia [6].
+- **Asian Legends League, July–August 2026.** Reports named him among former Pakistan players who took part in a league in Zambia that the ICC had not sanctioned. The PCB said participants faced a two-year ban from its roles and the PSL [7]. No final decision was found.
 
 ## Sources
 
@@ -120,3 +151,6 @@ Totals: 7 wickets at 27.43, economy 4.36; 7 runs; 1 catch [4].
 3. ESPNcricinfo, "Reluctant bails and Rahat's blooper", March 2015; Dawn, "That was some really nasty stuff, Watson says of Wahab's spell"; SBS (Reuters), "Fast man Wahab fires up Pakistan in losing cause" (via search results). https://www.espncricinfo.com/story/reluctant-bails-and-rahat-s-blooper-853215 ; https://www.dawn.com/news/1170836 ; https://www.sbs.com.au/news/article/fast-man-wahab-fires-up-pakistan-in-losing-cause/lk01yb3ki. Accessed 25 December 2026.
 4. cricketweb.net StatsSpider scorecards of Pakistan's 2015 World Cup matches. https://www.cricketweb.net/statsspider/oneday/3620.php , /3622.php , /3626.php , /3639.php , /3642.php. Accessed 25 December 2026.
 5. cricketweb.net StatsSpider, Rahat Ali (records to April 2015). https://www.cricketweb.net/statsspider/player/899757.php. Accessed 25 December 2026.
+6. The Sports Rush, "How Misbah-ul-Haq scolded Rahat Ali for standing at wrong fielding position to grab David Warner's catch in 2015 World Cup"; Sportskeeda, Rahat Ali profile (via search results). https://thesportsrush.com/cricket-news-tu-khada-kithe-si-how-misbah-ul-haq-scolded-rahat-ali-for-standing-at-wrong-fielding-position-to-grab-david-warners-catch-in-2015-world-cup/ ; https://www.sportskeeda.com/player/rahat-ali. Accessed 29 December 2026.
+7. The Tribune (India), "Former Pak players like Mohd Irfan stare at ban for playing in unauthorised league: PCB"; Yahoo Sports, "Pakistan cricketers face two-year PCB ban after playing in 'unsanctioned' Zambia T20 league", August 2026 (via search results). https://www.tribuneindia.com/news/sports/former-pak-players-like-mohd-irfan-stare-at-ban-for-playing-in-unauthorised-league-pcb ; https://sports.yahoo.com/articles/pakistan-cricketers-face-two-pcb-071200811.html. Accessed 29 December 2026.
+8. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Rahat Ali (cricketer)", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Rahat_Ali_(cricketer) and https://en.wikipedia.org/wiki/Rahat_Ali_(cricketer). Measured 2026-12-29.

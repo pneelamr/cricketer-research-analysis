@@ -105,6 +105,35 @@ Totals: 12 wickets at 30.33, economy 5.89; 21 runs; 2 catches. Only Wahab Riaz, 
 | Big-match impact | 6/10 | 5 for 55 against India at a World Cup [2]. |
 | Batting and fielding contribution | 4/10 | Test average 25.20; top score 65 [1]. |
 
+## Popularity and reputation scores (out of 100)
+
+| Score | Result | What it measures |
+|---|---|---|
+| **Popularity** | **22** | How much public attention the player gets now, not whether people like them |
+| **Reputation** | **31** | Standing in the game, less upheld misconduct |
+
+**Popularity breakdown** [6]
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Recent attention | 593 views a month, December 2025 to November 2026 | 45% | 22 | 9.8 |
+| Sustained attention | 1,153 views in the median month since July 2015 | 30% | 29 | 8.8 |
+| Global reach | 7 Wikipedia language editions | 25% | 12 | 2.9 |
+| **Total** |  | 100% |  | **22** |
+
+**Reputation breakdown**
+
+| Parameter | Evidence | Weight | Score | Points |
+|---|---|---|---|---|
+| Playing record | Best four playing ratings above: Big-match impact 6, Wicket-taking threat 5, Durability and workload 5, Control and economy 4 | 35% | 50 | 17.5 |
+| Career weight | 9 Tests, 13 ODIs, 5 T20Is | 25% | 55 | 13.8 |
+| Honours | None of the listed honours documented | 25% | 0 | 0.0 |
+| Leadership and service | None documented | 15% | 0 | 0.0 |
+| Conduct | No upheld case counted | deduction | - | 0 |
+| **Total** |  | 100% |  | **31** |
+
+- Page views and language editions are measured. Honours, leadership and conduct are coded from this dossier's other sections and the player's Wikipedia page, using fixed points; the weights are a judgement, so treat gaps of under about five points as a tie.
+
 ## Records and milestones
 
 - **16 for 189**, SSGC v WAPDA, 2007–08, beating Fazal Mahmood's record for the best match figures by a Pakistani in first-class cricket [1].
@@ -117,9 +146,9 @@ Totals: 12 wickets at 30.33, economy 5.89; 21 runs; 2 catches. Only Wahab Riaz, 
 - He retired from international and first-class cricket in September 2023, saying he would carry on in domestic white-ball and franchise cricket [4].
 - No coaching or other role was found in the sources consulted.
 
-## Off-field and context
+## Controversies
 
-- No sanctions or disputes are recorded in the sources consulted.
+- **Remarks about Virat Kohli, February 2023.** On a podcast he described an exchange of insults with Kohli at the 2015 World Cup, in language many fans criticised [5]. The account is his own.
 
 ## Sources
 
@@ -127,3 +156,5 @@ Totals: 12 wickets at 30.33, economy 5.89; 21 runs; 2 catches. Only Wahab Riaz, 
 2. cricketweb.net StatsSpider scorecards of Pakistan's 2015 World Cup matches. https://www.cricketweb.net/statsspider/oneday/3602.php , /3608.php , /3620.php , /3622.php , /3626.php , /3639.php , /3642.php. Accessed 25 December 2026.
 3. cricketweb.net StatsSpider, Sohail Khan (records to 2015). https://www.cricketweb.net/statsspider/player/999907.php. Accessed 25 December 2026.
 4. CricTracker, "Pakistan's Sohail Khan retires from international cricket"; Free Press Journal, "Pakistan Pacer Sohail Khan, Who Took 5 Wickets vs India In 2015 World Cup, Retires From International Cricket", September 2023 (via search results). https://crictracker.com/cricket-news/pakistans-sohail-khan-retires-from-international-cricket ; https://www.freepressjournal.in/sports/pakistan-pacer-sohail-khan-who-took-5-wickets-vs-india-in-2015-world-cup-retires-from-international-cricket. Accessed 25 December 2026.
+5. Wisden, "Sohail Khan relives run-in with Kohli during 2015 World Cup", February 2023; Sportskeeda (via search results). https://www.wisden.com/cricket-news/son-when-you-were-playing-u19-your-father-was-a-test-cricketer-sohail-khan-relives-run-in-with-kohli-during-2015-world-cup ; https://sportskeeda.com/cricket/news-proves-importance-education-fans-troll-sohail-khan-distasteful-comments-virat-kohli. Accessed 29 December 2026.
+6. Wikimedia Foundation, Pageviews API and Wikipedia language links for the English page "Sohail Khan (cricketer)", user traffic only. https://pageviews.wmcloud.org/?project=en.wikipedia.org&pages=Sohail_Khan_(cricketer) and https://en.wikipedia.org/wiki/Sohail_Khan_(cricketer). Measured 2026-12-29.
